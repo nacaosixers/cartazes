@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 28/11, às 08h15",
+ "atualizado": "sábado, 28/11, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h15."
+  "texto": "Ligado. Última rodada: radar, 17h58."
  },
  "campanha": "16 vitórias e 4 derrotas",
  "hoje": {
@@ -92,9 +92,9 @@ window.CENTRAL = {
   "onde": "NBA League Pass",
   "pontos": [
    "Segunda noite seguida: ontem o 76ers bateu o Pacers por 111 x 87 e foi às quartas da Copa NBA pela primeira vez (AP, NBC Sports Philadelphia).",
-   "Fora: LeBron James (lombar), Joel Embiid (pé direito) e Jaylen Brown (coxa), segundo Kris Rhim, da ESPN; Dean Wade é dúvida (CBS Sports). Maxey e Edgecombe viram as opções de ataque.",
+   "Fora: LeBron James (lombar), Joel Embiid (pé direito) e Jaylen Brown (coxa), segundo Kris Rhim, da ESPN; a ressonância de Brown não mostrou lesão nova e a volta mais cedo é na terça, contra o Grizzlies (ESPN); Dean Wade é dúvida (CBS Sports). Maxey e Edgecombe viram as opções de ataque.",
    "76ers 16-4 e 7 vitórias nos últimos 8 (AP). Ontem: LeBron 21 (8 de 13), Simons 19 do banco, Maxey 14 e 6 assistências, Barlow 12 e 8 rebotes como titular.",
-   "Rockets: Alperen Sengun tem 22,0 pontos, 9,3 rebotes e 7,2 assistências (BasketNews); contra o Suns, em 26/11, Sengun fez 23, 11 e 11, e Kevin Durant passou dos 33 mil pontos na carreira (Beatline).",
+   "Rockets: Alperen Sengun tem 22,0 pontos, 9,3 rebotes e 7,2 assistências (BasketNews); contra o Suns, em 26/11, Sengun fez 23, 11 e 11, e Kevin Durant passou dos 33 mil pontos na carreira (Beatline). Steven Adams está fora (dor no joelho direito), segundo Justin Grasso, da Heavy.",
    "Último duelo: Rockets 113 x 102 em Houston, em 9/4/2026 (Covers)."
   ],
   "roteiro": [
@@ -103,7 +103,7 @@ window.CENTRAL = {
    "Intervalo: placar e quem segura o garrafão sem Embiid",
    "Reta final: placar e, se apertar, o 12-0 no clutch"
   ],
-  "fontes": "AP (Tim Reynolds), Kris Rhim (ESPN) via CBS Sports/RotoWire e Heavy, NBC Sports Philadelphia (Noah Levick), BasketNews, Beatline e Covers"
+  "fontes": "AP (Tim Reynolds), Kris Rhim (ESPN) via CBS Sports/RotoWire e Heavy, NBC Sports Philadelphia (Noah Levick), BasketNews, Beatline, Covers e Heavy (Justin Grasso)"
  },
  "jogos": [
   {
