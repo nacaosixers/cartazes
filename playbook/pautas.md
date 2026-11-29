@@ -23,7 +23,7 @@ Escreva em `estado/registro.json`, chave `plano`, uma linha por post: `{"canal",
 - **História do confronto** (reel ou carrossel): séries de playoff, jogos marcantes, a última vez que algo aconteceu, retrospecto histórico. Duas fontes.
 - **O confronto em números** (`comparativo`): campanha, pontos marcados e sofridos, três pontos, rebotes, retrospecto recente. Barras com dados reais.
 - **O duelo da noite** (`comparativo` ou reel): o destaque do 76ers contra o do adversário, com as médias.
-- **Na Filadélfia** (`manchete` com selo Opinião ou Notícia): o que Inquirer, PhillyVoice, NBC Sports Philadelphia, Crossing Broad, Liberty Ballers e as rádios estão discutindo hoje, com o nome do jornalista.
+- **Na Filadélfia** (`manchete` com selo Opinião ou Notícia): o que Inquirer, PhillyVoice, NBC Sports Philadelphia, Crossing Broad, Liberty Ballers e as rádios estão discutindo hoje, com o nome do jornalista. Conte o que ele viu e explique: o fato, o porquê e o número que prova. Manchete traduzida sozinha não sai (exemplo bom de 29/11: "Como o Rockets furou a defesa por zona do 76ers", com o que é zona e como o Rockets furou).
 - **Reencontro:** ex-jogador que volta à Filadélfia, ou jogador do 76ers contra o ex-time, com números.
 - **Palpite da Nação** (X, texto, marcado como OPINIÃO): placar e o porquê em uma frase.
 - **O que observar** (`lista`): 3 pontos táticos para o jogo.
