@@ -1,128 +1,105 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 28/11, às 17h58",
+ "atualizado": "domingo, 29/11, às 13h15",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h58."
+  "texto": "A rodada das 7h51 não rodou; o radar fez o dia às 13h15."
  },
- "campanha": "16 vitórias e 4 derrotas",
+ "campanha": "16 vitórias e 5 derrotas",
  "hoje": {
-  "data": "Sábado, 28/11",
-  "resumo": "Dia seguinte à vaga inédita nas quartas da Copa e noite de Rockets x 76ers (22h30), sem LeBron, Embiid e Brown: notícia dos desfalques, Raio-X do Pacers, pré-jogo, Na Filadélfia, reel das quartas contra o Hawks e aquecimento.",
+  "data": "Domingo, 29/11",
+  "resumo": "Dia seguinte à derrota por 131 x 93 em Houston, sem LeBron, Embiid e Brown: placar (atrasado), Raio-X, agenda da semana, Na Filadélfia com Noah Levick e o Adivinha quem é com Hal Greer. A manhã não rodou; o radar das 12h51 fez o dia.",
   "itens": [
    {
-    "tipo": "Notícia: LeBron, Embiid e Brown fora em Houston",
-    "status": "agendado",
-    "quando": "9h15 no X; no Instagram e no TikTok entra no carrossel do pré-jogo",
-    "img": "img/hoje/manchete-desfalques.png",
-    "arquivo": "manchete-desfalques.png",
-    "x": "LeBron James, Joel Embiid e Jaylen Brown estão fora hoje contra o Rockets, em Houston. 🚨\n\nSegunda noite seguida de jogo: LeBron (lombar), Embiid (pé direito) e Brown (coxa) não jogam, segundo Kris Rhim, da ESPN.\n\nQuem assume: Maxey ou Edgecombe?",
-    "obs": "NOTÍCIA: Kris Rhim (ESPN), confirmado por CBS Sports/RotoWire, NBC Sports e Heavy. Motivos oficiais: lombar e ciático (LeBron), fáscia plantar do pé direito (Embiid), posterior da coxa esquerda (Brown).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/manchete-desfalques.png"
+    "tipo": "Placar: Rockets 131 x 93 76ers",
+    "status": "publicado",
+    "quando": "12h24 no X, no Instagram (carrossel de 4 e story) e no TikTok (carrossel de 3)",
+    "img": "img/hoje/placar-rockets-x-76ers.png",
+    "arquivo": "placar-rockets-x-76ers.png",
+    "obs": "Feito pelo Claude na conversa, com 12 horas de atraso (limite de uso no sábado à noite; o ao vivo e as rodadas de 0h51, 7h51 e 9h17 não rodaram).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/placar-rockets-x-76ers.png"
    },
    {
-    "tipo": "Raio-X: Pacers 87 x 111 76ers",
+    "tipo": "Raio-X: Rockets 131 x 93 76ers",
     "status": "agendado",
-    "quando": "11h30 no X (4 imagens), no Instagram (carrossel de 5) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/capa-raiox-pacers.png",
-    "arquivo": "capa-raiox-pacers.png",
-    "x": "Raio-X de Pacers 87 x 111 76ers 🔎\n\nO 30 a 14 no terceiro quarto decidiu. Barlow, titular pela primeira vez na temporada, fez 6 de 7. LeBron tem 11 de 17 de três nos últimos 3 jogos.\n\nQual número te impressionou mais?",
-    "obs": "Fontes: Pacers.com (Madie Chandler-Donahue), AP, NBC Sports Philadelphia (Noah Levick) e Bleacher Report. A ESPN pediu permissão e não abriu de novo: sem box score completo (rebotes, garrafão), por isso os números são de parcial e de jogadores. O 5 de 37 de três do Pacers ficou fora: já foi o fato do placar.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/capa-raiox-pacers.png"
+    "quando": "13h30 no X (4 imagens), 13h45 no TikTok (carrossel de 4) e 14h no Instagram (carrossel de 5)",
+    "img": "img/hoje/capa-raiox-rockets.png",
+    "arquivo": "capa-raiox-rockets.png",
+    "x": "Raio-X de Rockets 131 x 93 76ers 🔎\n\nO Rockets acertou 59% dos arremessos, a melhor marca da temporada deles, e deu 36 assistências contra 23. O 76ers abriu com 4 de 5 de três e terminou com 9 de 34.\n\nQual número pesou mais?",
+    "obs": "Fontes: AP (via ABC News), CBS Sports e NBC Sports Philadelphia (Noah Levick). A ESPN não abriu (pediu permissão): sem garrafão e segunda chance. Os 32 pontos de contra-ataque ficaram fora: já foram o fato do placar.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/capa-raiox-rockets.png"
    },
    {
-    "tipo": "Pré-jogo: Rockets x 76ers",
+    "tipo": "Agenda da semana (30/11 a 06/12)",
     "status": "agendado",
-    "quando": "14h no X, no Instagram (carrossel: pré-jogo, desfalques, Na Filadélfia, palpite) e 17h no TikTok (carrossel de 3)",
-    "img": "img/hoje/prejogo-rockets.png",
-    "arquivo": "prejogo-rockets.png",
-    "x": "Hoje tem Rockets x 76ers, às 22h30 de Brasília, em Houston. 🏀\n\nSegunda noite seguida e sem LeBron, Embiid e Brown. O 76ers (16-4) venceu 7 dos últimos 8. Onde assistir: NBA League Pass.\n\nSeu palpite: quanto termina?",
-    "obs": "Onde assistir no Brasil não confirmado (o Hoops Brasil não abriu): NBA League Pass. Sem comparativo hoje: não achei campanha atualizada do Rockets em duas fontes.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/prejogo-rockets.png"
+    "quando": "15h15 no X, 15h30 no Instagram (carrossel com a pergunta) e 18h no TikTok (carrossel com o Na Filadélfia)",
+    "img": "img/hoje/agenda-semana.png",
+    "arquivo": "agenda-semana.png",
+    "x": "A semana do 76ers 📅\n\nTerça, 76ers x Grizzlies, 21h de Brasília. Quarta, 76ers x Nuggets, 21h. Sexta, Hawks x 76ers, 21h, nas quartas da Copa NBA, em Atlanta.\n\nQual jogo você não perde?",
+    "obs": "Saiu às 15h15, e não às 11h, porque a manhã não rodou. Horários: registro e AP. Não há outro jogo confirmado até 06/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/agenda-semana.png"
    },
    {
-    "tipo": "Na Filadélfia: a defesa cobriu a noite ruim de Maxey",
+    "tipo": "Na Filadélfia: o Rockets estava pronto para a zona",
     "status": "agendado",
-    "quando": "15h30 no X; no Instagram, foto do carrossel do pré-jogo",
-    "img": "img/hoje/manchete-levick.png",
-    "arquivo": "manchete-levick.png",
-    "x": "Na Filadélfia: a defesa cobriu a noite ruim de Maxey. 🗞️\n\nNoah Levick, da NBC Sports Philadelphia, destaca a zona contra o Pacers: Maxey fez 1 de 7 no primeiro tempo, e o Pacers acertou só 34,9% dos arremessos.\n\nA zona vira arma fixa?",
-    "obs": "OPINIÃO (análise de Noah Levick, 27/11).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/manchete-levick.png"
+    "quando": "16h30 no X; no TikTok, foto do carrossel das 18h",
+    "img": "img/hoje/manchete-levick-rockets.png",
+    "arquivo": "manchete-levick-rockets.png",
+    "x": "Na Filadélfia: o Rockets estava pronto para a zona do 76ers. 🗞️\n\nNoah Levick, da NBC Sports Philadelphia, viu a bola rodar contra a defesa de sempre: 59,3% de quadra e 48,6% de três do Rockets.\n\nA zona continua sendo a arma?",
+    "obs": "OPINIÃO (observações de Noah Levick, 28/11). Nenhuma frase de Nurse ou de jogador publicada até agora.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/manchete-levick-rockets.png"
    },
    {
-    "tipo": "Reel: quartas da Copa, Hawks x 76ers",
+    "tipo": "Reel: Adivinha quem é (Hal Greer)",
     "status": "agendado",
-    "quando": "19h30 no X, no Instagram (Reel) e no TikTok (vídeo do dia)",
-    "img": "img/hoje/reel-quartas.png",
-    "arquivo": "reel-quartas.png",
-    "x": "Quartas da Copa NBA: o 76ers pega o Hawks na sexta, 4/12, às 21h de Brasília, em Atlanta. 🏆\n\nÉ a primeira vez do 76ers no mata-mata da Copa. A final é em 11/12, em Indianápolis.\n\nAté onde vai: quartas, semi ou título?",
-    "ig": "Com o convite do dia: \"Manda para o amigo que vai ver o jogo com você.\" Fecha com A) quartas, B) semi ou C) título.",
-    "obs": "Pauta da fila (quartas). Fonte: AP (Tim Reynolds, 28/11). 12,3 s, trilha arena, capa_ms 500, gancho azul. Sem reel extra hoje: a grade do dia seguinte a jogo com jogo à noite não tem.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/reel-quartas.mp4",
+    "quando": "19h30 no X e no Instagram (Reel); 21h30 no TikTok (formato próprio)",
+    "img": "img/hoje/reel-greer.png",
+    "arquivo": "reel-greer.png",
+    "x": "O maior cestinha da história do 76ers não é Iverson nem Erving. 🏀\n\nHal Greer fez 21.586 pontos pela franquia, foi campeão em 1967 ao lado de Wilt Chamberlain e teve a camisa 15 aposentada em 1976, a primeira do time (NBA.com).\n\nVocê acertou?",
+    "ig": "Com o convite do dia: \"Manda para o amigo que ia responder Iverson.\" Fecha com A) Erving, B) Greer ou C) Barkley.",
+    "obs": "Duas fontes: NBA.com (top 5 cestinhas do 76ers) e Wikipedia. 13,1 s, trilha lofi, capa_ms 500, gancho azul.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/reel-greer.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Aquecimento no X",
+    "tipo": "Stories: a zona continua? e quem volta primeiro?",
     "status": "agendado",
-    "quando": "21h30 no X (texto)",
-    "x": "Falta 1 hora: Rockets x 76ers, 22h30 de Brasília. ⏱️\n\nO 76ers (16-4) venceu 7 dos últimos 8, mas joga a segunda noite seguida sem LeBron, Embiid e Brown (Kris Rhim, ESPN).\n\nPalpite da Nação (opinião): Maxey passa dos 30 e o jogo vai até o fim. Os comentários ao vivo saem aqui.",
-    "obs": "Se o relatório mudar à tarde, o radar corrige com edit_post."
+    "quando": "17h e 20h30 no story do Instagram",
+    "img": "img/hoje/story-zona.png",
+    "arquivo": "story-zona.png",
+    "obs": "Pergunta na arte e Responde aqui. O story das 11h ficou para as 17h (a manhã não rodou).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/story-zona.png"
    },
    {
-    "tipo": "Stories: quem assume e 7 de 8",
-    "status": "agendado",
-    "quando": "16h30 e 21h30 no story do Instagram",
-    "img": "img/hoje/story-assume.png",
-    "arquivo": "story-assume.png",
-    "obs": "Pergunta na arte e Responde aqui. 7 de 8: AP.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/story-assume.png"
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, depois das 21h30",
+    "img": "img/hoje/reel-greer.png",
+    "obs": "Os vídeos já estão (ou estarão) publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: Adivinha quem é (Hal Greer, 21h30), reel das quartas da Copa (28/11) e o carrossel do pré-jogo do Rockets. Por quê: Adivinha quem é foi o formato que mais segurou gente de 10 a 19/11 e apresenta o time a quem chega; das últimas 48 horas sem impulso, o carrossel do pré-jogo do Rockets teve 2,61 s assistidos e o reel das quartas, 1,14 s. Sem vitrine nova até terça.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/reel-greer.mp4",
+    "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Ao vivo de Rockets x 76ers",
+    "tipo": "Ao vivo da semana",
     "status": "agendado",
-    "quando": "hoje, 22h30 de Brasília",
-    "obs": "Já está em aovivo_agenda: comentários no X e o placar logo depois do fim, pela conversa. Promoção paga: hoje não (o pedido de ontem conta; o próximo é amanhã)."
+    "quando": "terça (Grizzlies) e quarta (Nuggets), 21h",
+    "obs": "Os dois jogos já estão em aovivo_agenda. Fora no Rockets: Embiid, LeBron, Brown, Barlow, Wade e Hukporti (NBC Sports Philadelphia); sem previsão de volta para terça."
    }
   ]
  },
- "cola": {
-  "jogo": "Rockets x 76ers",
-  "quando": "Hoje, sábado 28/11, 22h30 de Brasília, em Houston (Toyota Center)",
-  "onde": "NBA League Pass",
-  "pontos": [
-   "Segunda noite seguida: ontem o 76ers bateu o Pacers por 111 x 87 e foi às quartas da Copa NBA pela primeira vez (AP, NBC Sports Philadelphia).",
-   "Fora: LeBron James (lombar), Joel Embiid (pé direito) e Jaylen Brown (coxa), segundo Kris Rhim, da ESPN; a ressonância de Brown não mostrou lesão nova e a volta mais cedo é na terça, contra o Grizzlies (ESPN); Dean Wade é dúvida (CBS Sports). Maxey e Edgecombe viram as opções de ataque.",
-   "76ers 16-4 e 7 vitórias nos últimos 8 (AP). Ontem: LeBron 21 (8 de 13), Simons 19 do banco, Maxey 14 e 6 assistências, Barlow 12 e 8 rebotes como titular.",
-   "Rockets: Alperen Sengun tem 22,0 pontos, 9,3 rebotes e 7,2 assistências (BasketNews); contra o Suns, em 26/11, Sengun fez 23, 11 e 11, e Kevin Durant passou dos 33 mil pontos na carreira (Beatline). Steven Adams está fora (dor no joelho direito), segundo Justin Grasso, da Heavy.",
-   "Último duelo: Rockets 113 x 102 em Houston, em 9/4/2026 (Covers)."
-  ],
-  "roteiro": [
-   "Começo: o 76ers sem os três titulares e quem começa",
-   "Meio do jogo: Maxey e Edgecombe contra Sengun",
-   "Intervalo: placar e quem segura o garrafão sem Embiid",
-   "Reta final: placar e, se apertar, o 12-0 no clutch"
-  ],
-  "fontes": "AP (Tim Reynolds), Kris Rhim (ESPN) via CBS Sports/RotoWire e Heavy, NBC Sports Philadelphia (Noah Levick), BasketNews, Beatline, Covers e Heavy (Justin Grasso)"
- },
+ "cola": null,
  "jogos": [
-  {
-   "d": "SÁB 28/11",
-   "j": "Rockets x 76ers",
-   "h": "22h30",
-   "o": "Segunda noite seguida"
-  },
   {
    "d": "TER 01/12",
    "j": "76ers x Grizzlies",
    "h": "21h",
-   "o": ""
+   "o": "Na Filadélfia"
   },
   {
    "d": "QUA 02/12",
    "j": "76ers x Nuggets",
    "h": "21h",
-   "o": ""
+   "o": "Na Filadélfia"
   },
   {
    "d": "SEX 04/12",

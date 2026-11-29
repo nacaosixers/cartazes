@@ -113,6 +113,12 @@
    "data_jogo": "2026-11-27",
    "tiktok": "2026-11-28 11h30 (carrossel)",
    "carrossel": "2026-11-28 11h30"
+  },
+  {
+   "jogo": "Rockets 131 x 93 76ers",
+   "data_jogo": "2026-11-28",
+   "tiktok": "2026-11-29 13h45 (carrossel)",
+   "carrossel": "2026-11-29 13h30 (X), 14h (Instagram)"
   }
  ],
  "noticias": [
@@ -325,6 +331,18 @@
    "titulo": "Heavy (Justin Grasso): Steven Adams fora pelo Rockets; Embiid e LeBron descansam",
    "data": "2026-11-28",
    "status": "usado na cola"
+  },
+  {
+   "url": "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672",
+   "titulo": "AP: Rockets 131 x 93, 59% de quadra (recorde deles na temporada), 36 assistências, 76ers 9 de 34 de três",
+   "data": "2026-11-29",
+   "status": "usado no Raio-X"
+  },
+  {
+   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-rockets-analysis-tyrese-maxey-sixers-injuries/770346/",
+   "titulo": "Noah Levick: décima formação titular, Rockets pronto para a zona (59,3% e 48,6% de três), Bona contra Sengun",
+   "data": "2026-11-29",
+   "status": "usado (Raio-X e Na Filadélfia)"
   }
  ],
  "curiosidades": [
@@ -387,6 +405,10 @@
   {
    "tema": "Número do dia: LeBron 126 triplos-duplos, primeiro pelo 76ers",
    "data": "2026-11-26"
+  },
+  {
+   "tema": "Adivinha quem é: Hal Greer (21.586 pontos, 1967, camisa 15 aposentada em 1976)",
+   "data": "2026-11-29"
   }
  ],
  "reels": [
@@ -477,6 +499,10 @@
   {
    "tema": "Quartas da Copa: Hawks x 76ers, 4/12, 21h em Atlanta",
    "data": "2026-11-28"
+  },
+  {
+   "tema": "Adivinha quem é: Hal Greer, maior cestinha da franquia (21.586)",
+   "data": "2026-11-29"
   }
  ],
  "prejogos": [
@@ -761,12 +787,31 @@
    "formato": "Reel",
    "tema": "Quartas da Copa: Hawks x 76ers",
    "data": "2026-11-28"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Raio-X Rockets: 59%, 36 assistências, 9 de 34",
+   "data": "2026-11-29"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Agenda da semana e Na Filadélfia (zona)",
+   "data": "2026-11-29"
+  },
+  {
+   "formato": "Adivinha quem é",
+   "tema": "Hal Greer",
+   "data": "2026-11-29"
   }
  ],
  "agendas": [
   {
    "periodo": "15/11 a 23/11",
    "data": "2026-11-15"
+  },
+  {
+   "periodo": "30/11 a 06/12",
+   "data": "2026-11-29"
   }
  ],
  "trilhas": [
@@ -889,6 +934,11 @@
    "estilo": "arena",
    "video": "reel-quartas.mp4",
    "data": "2026-11-28"
+  },
+  {
+   "estilo": "lofi",
+   "video": "reel-greer.mp4",
+   "data": "2026-11-29"
   }
  ],
  "fatos": [
@@ -1261,78 +1311,118 @@
    "fato": "7 de 8 vitórias (AP); quem assume em Houston",
    "canal": "instagram story",
    "data": "2026-11-28"
+  },
+  {
+   "fato": "Raio-X Rockets: 59% de acerto do Rockets, 36 assistências contra 23, 76ers 9 de 34 de três (4 de 5 no início)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-29"
+  },
+  {
+   "fato": "Agenda 30/11 a 06/12: Grizzlies, Nuggets, Hawks (quartas da Copa)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-29"
+  },
+  {
+   "fato": "Na Filadélfia: Levick, o Rockets estava pronto para a zona",
+   "canal": "x, tiktok",
+   "data": "2026-11-29"
+  },
+  {
+   "fato": "Hal Greer, maior cestinha da franquia, 21.586 pontos",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-29"
+  },
+  {
+   "fato": "Stories: a zona continua? e quem volta primeiro?",
+   "canal": "instagram story",
+   "data": "2026-11-29"
   }
  ],
  "rodadas": {
-  "manha": "2026-11-29 12:53 em andamento (radar)",
-  "radar": "2026-11-28 17:58 feito (sem pauta nova: ressonância de Brown e desfalques já cobertos; cola atualizada com Steven Adams fora pelo Rockets, Heavy; canais conectados)",
+  "manha": "2026-11-29 13:15 feito (radar; a manhã e o vigia não rodaram: 11 posts agendados: X 13h30 Raio-X, 15h15 agenda, 16h30 Na Filadélfia, 19h30 reel Greer; Instagram 14h Raio-X, 15h30 agenda, 19h30 reel e stories 17h e 20h30; TikTok 13h45 Raio-X, 18h agenda, 21h30 Greer). ESPN não abriu: dados de AP, CBS Sports e NBC Sports Philadelphia.",
+  "radar": "2026-11-29 12:53 (fez o dia no lugar da manhã; varredura: só a observação de Levick, já usada)",
   "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
-  "aovivo_renovacao": "2026-12-03 10:07 (despertador na conversa marca os jogos seguintes)"
+  "aovivo_renovacao": "2026-12-03 10:07 (despertador na conversa marca os jogos seguintes)",
+  "vigia": "2026-11-29 não rodou"
  },
  "plano": [
   {
    "canal": "x",
-   "hora": "09:15",
-   "formato": "manchete",
-   "gancho": "LeBron, Embiid e Brown fora em Houston",
-   "fato": "desfalques"
+   "hora": "13:30",
+   "formato": "raio-x 4 imagens",
+   "gancho": "Raio-X de Rockets 131 x 93 76ers",
+   "fato": "59%, 36 assistências, 9 de 34"
   },
   {
-   "canal": "x, instagram, tiktok",
-   "hora": "11:30",
-   "formato": "carrossel Raio-X",
-   "gancho": "Raio-X de Pacers 87 x 111 76ers",
-   "fato": "30 a 14, Barlow 6 de 7, LeBron 11 de 17"
+   "canal": "tiktok",
+   "hora": "13:45",
+   "formato": "carrossel raio-x",
+   "gancho": "Raio-X em 3 números",
+   "fato": "idem"
   },
   {
-   "canal": "x, instagram",
+   "canal": "instagram",
    "hora": "14:00",
-   "formato": "prejogo (IG carrossel)",
-   "gancho": "Hoje tem Rockets x 76ers",
-   "fato": "22h30, League Pass, 16-4"
+   "formato": "carrossel 5",
+   "gancho": "o Rockets leu a zona",
+   "fato": "idem + o que fica"
   },
   {
    "canal": "x",
+   "hora": "15:15",
+   "formato": "agenda",
+   "gancho": "A semana do 76ers",
+   "fato": "3 jogos"
+  },
+  {
+   "canal": "instagram",
    "hora": "15:30",
+   "formato": "carrossel agenda + pergunta",
+   "gancho": "três jogos e as quartas da Copa",
+   "fato": "agenda"
+  },
+  {
+   "canal": "x",
+   "hora": "16:30",
    "formato": "manchete opinião",
-   "gancho": "Na Filadélfia: a defesa cobriu a noite ruim de Maxey",
-   "fato": "Levick, zona"
+   "gancho": "Na Filadélfia: o Rockets estava pronto para a zona",
+   "fato": "Levick"
   },
   {
    "canal": "instagram story",
-   "hora": "16:30",
+   "hora": "17:00",
    "formato": "cartaz",
-   "gancho": "Quem assume em Houston?",
+   "gancho": "A zona continua?",
    "fato": "pergunta"
   },
   {
    "canal": "tiktok",
-   "hora": "17:00",
-   "formato": "carrossel pré-jogo",
-   "gancho": "Rockets x 76ers hoje",
-   "fato": "desfalques e palpite"
+   "hora": "18:00",
+   "formato": "carrossel",
+   "gancho": "A semana do 76ers",
+   "fato": "agenda e Levick"
   },
   {
-   "canal": "x, instagram, tiktok",
+   "canal": "x, instagram",
    "hora": "19:30",
    "formato": "reel",
-   "gancho": "Quartas da Copa: o caminho do 76ers",
-   "fato": "Hawks 4/12"
-  },
-  {
-   "canal": "x",
-   "hora": "21:30",
-   "formato": "texto",
-   "gancho": "Falta 1 hora",
-   "fato": "aquecimento"
+   "gancho": "Quem é o maior cestinha do 76ers?",
+   "fato": "Hal Greer"
   },
   {
    "canal": "instagram story",
+   "hora": "20:30",
+   "formato": "cartaz",
+   "gancho": "Quem volta primeiro?",
+   "fato": "pergunta"
+  },
+  {
+   "canal": "tiktok",
    "hora": "21:30",
-   "formato": "numero",
-   "gancho": "7 de 8",
-   "fato": "forma"
+   "formato": "Adivinha quem é",
+   "gancho": "Quem é o maior cestinha do 76ers?",
+   "fato": "Hal Greer"
   }
  ],
  "fios": [
@@ -1354,16 +1444,16 @@
   },
   {
    "fio": "Campanha sem LeBron James",
-   "valor": "4-0",
-   "ate": "jogo de 16/11 (Nets)",
-   "fonte": "ESPN (Kris Rhim) e NBC Sports Philadelphia",
+   "valor": "4-1 (a sequência sem LeBron acabou: Rockets 131 x 93 em 28/11)",
+   "ate": "jogo de 28/11 (Rockets)",
+   "fonte": "AP e NBC Sports Philadelphia (28/11), sobre o 4-0 anterior",
    "ultimo_post": "17/11 (TikTok, carrossel; apoio no Raio-X)",
    "proximo_marco": "só volta se for marca notável"
   },
   {
    "fio": "Campanha fora de casa",
    "valor": "7-1 (6-2 em casa)",
-   "ate": "jogo de 18/11 (Magic)",
+   "ate": "jogo de 18/11 (Magic); desde então perdeu em Houston (28/11), número atual a conferir",
    "fonte": "ESPN e Yardbarker",
    "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
    "proximo_marco": "só volta se virar a melhor da liga, com fonte"
