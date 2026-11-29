@@ -51,6 +51,12 @@
       "data_jogo": "2026-11-27",
       "publicado": "2026-11-28: X 00h03 (cartaz), Instagram feed em carrossel de 4 (placar, 5 de 37 de três do Pacers, campanha, pergunta) e story 00h03, TikTok em carrossel de 3 00h03, feitos pelo Claude na conversa",
       "obs": "Copa NBA: vitória dá as quartas pela primeira vez (Noah Levick, NBC Sports Philadelphia). 8 comentários ao vivo no X e o placar (clutch pulado, maior vantagem 32). LeBron 21, Simons 19, Embiid 14 e 11. 76ers 16-4."
+    },
+    {
+      "jogo": "Rockets 131 x 93 76ers",
+      "data_jogo": "2026-11-28",
+      "publicado": "2026-11-29: X 12h24 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha, pergunta) e story 12h25, TikTok em carrossel de 3 12h25, feitos pelo Claude na conversa, com 12 horas de atraso",
+      "obs": "Sem LeBron, Embiid e Brown (2º jogo em duas noites). Atraso: o limite de uso da conta foi atingido no sábado à noite; o ao vivo não rodou e as rotinas de 0h51, 7h51 e 9h17 falharam. 76ers 16-5."
     }
   ],
   "raiox": [
@@ -1260,8 +1266,8 @@
   "rodadas": {
     "manha": "2026-11-28 08:15 feito (16 posts agendados: X 9h15 desfalques, 11h30 Raio-X, 14h pré-jogo, 15h30 Na Filadélfia, 19h30 reel das quartas, 21h30 aquecimento; Instagram 11h30, 14h, 19h30 e stories 16h30 e 21h30; TikTok 11h30, 17h e 19h30). Sem promoção (pedido ontem). ESPN e Hoops Brasil não abriram: dados de AP, NBC Sports Philadelphia, Pacers.com, Bleacher Report, CBS Sports e Heavy.",
     "radar": "2026-11-28 17:58 feito (sem pauta nova: ressonância de Brown e desfalques já cobertos; cola atualizada com Steven Adams fora pelo Rockets, Heavy; canais conectados)",
-    "posjogo": "2026-11-29 11:18 em andamento (Claude na conversa, Rockets x 76ers)",
-    "aovivo": "2026-11-27 feito pelo Claude na conversa: 8 comentários ao vivo no X (21h44 começo, 21h53 meio do 1º, 22h12 fim do 1º, 22h29 meio do 2º, 22h42 intervalo com cartaz, 23h10 meio do 3º, 23h31 fim do 3º, 23h48 reta final; clutch pulado) e o placar com cartaz às 00h03.",
+    "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
+    "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
     "aovivo_renovacao": "2026-12-03 10:07 (despertador na conversa marca os jogos seguintes)"
   },
   "plano": [
