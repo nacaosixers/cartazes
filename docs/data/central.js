@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "segunda, 30/11, às 8h25",
+ "atualizado": "segunda, 30/11, às 18h05",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 8h25."
+  "texto": "Ligado. Última rodada: radar, 18h05."
  },
  "campanha": "16 vitórias e 5 derrotas",
  "hoje": {
@@ -43,19 +43,29 @@ window.CENTRAL = {
     "linkTexto": "Ver o vídeo"
    },
    {
+    "tipo": "Notícia: Jaylen Brown fora do treino",
+    "status": "agendado",
+    "quando": "18h15 no X; 21h no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/manchete-brown.png",
+    "arquivo": "manchete-brown.png",
+    "x": "Jaylen Brown não treinou nesta segunda, véspera de 76ers x Grizzlies (terça, 21h de Brasília). 🩹\n\nDean Wade também ficou fora, segundo Adam Aaronson, da PhillyVoice. Brown, que trata a posterior da coxa esquerda, jogou só 6 quartos nos últimos 5 jogos.\n\nEle joga amanhã?",
+    "obs": "Adam Aaronson, PhillyVoice, 30/11 às 14h37 de Brasília. Sem previsão oficial para terça.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/manchete-brown.png"
+   },
+   {
     "tipo": "Stories: Maxey é só o décimo? e o palpite do Grizzlies",
     "status": "agendado",
-    "quando": "11h e 20h30 no story do Instagram",
+    "quando": "18h20 e 20h30 no story do Instagram",
     "img": "img/hoje/story-maxey.png",
     "arquivo": "story-maxey.png",
-    "obs": "Maxey décimo no MVP Ladder da NBA.com, segundo o Inquirer. Pergunta na arte e Responde aqui.",
+    "obs": "Maxey décimo no MVP Ladder da NBA.com, segundo o Inquirer. Pergunta na arte e Responde aqui. O story das 11h deu erro no Buffer (\"erro desconhecido\"); o radar reagendou o mesmo cartaz para 18h20.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/story-maxey.png"
    },
    {
     "tipo": "Amanhã: 76ers x Grizzlies, 21h",
     "status": "agendado",
     "quando": "terça, 21h, na Filadélfia",
-    "obs": "O ao vivo de terça e quarta já está em aovivo_agenda. Jaylen Brown: ressonância sem lesão nova, volta possível amanhã (Kris Rhim, ESPN, 27/11). Sem item de promoção hoje: houve ontem."
+    "obs": "O ao vivo de terça e quarta já está em aovivo_agenda. Jaylen Brown: ressonância sem lesão nova, volta possível amanhã (Kris Rhim, ESPN, 27/11), mas ele e Dean Wade não treinaram hoje (PhillyVoice). Sem item de promoção hoje: houve ontem."
    },
    {
     "tipo": "Seguidores",

@@ -355,6 +355,12 @@
       "titulo": "Kris Rhim (ESPN, 27/11): ressonância de Brown sem lesão nova; volta possível em 1/12 contra o Grizzlies",
       "data": "2026-11-30",
       "status": "para a cola e o pré-jogo de amanhã"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-hamstring-injury-update-status-dean-wade-nba-rumors/",
+      "titulo": "Adam Aaronson (PhillyVoice, 30/11 14h37): Brown e Dean Wade fora do treino na véspera do Grizzlies; Brown com 6 quartos nos últimos 5 jogos",
+      "data": "2026-11-30",
+      "status": "usado (X 18h15, Instagram carrossel 21h)"
     }
   ],
   "curiosidades": [
@@ -1400,11 +1406,21 @@
       "fato": "Stories: Maxey décimo no MVP Ladder da NBA.com e palpite do Grizzlies",
       "canal": "instagram story",
       "data": "2026-11-30"
+    },
+    {
+      "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
+      "canal": "x",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
+      "canal": "instagram",
+      "data": "2026-11-30"
     }
   ],
   "rodadas": {
     "manha": "2026-11-30 08:15 feito (11 posts agendados: X 12h número do dia, 16h Wilt, 19h30 reel das 3 dúvidas; Instagram stories 11h e 20h30, feed 12h carrossel, 16h carrossel, 19h30 reel; TikTok 12h e 18h carrosséis, 21h30 vídeo). Balanço da semana na central; sem item de promoção (houve ontem).",
-    "radar": "2026-11-30 17:53 em andamento",
+    "radar": "2026-11-30 18:02 feito (turno das 17h51; Brown e Wade fora do treino: X 18h15 e carrossel no Instagram 21h; story do Maxey das 11h deu erro no Buffer e foi reagendado para 18h20)",
     "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
     "aovivo_renovacao": "2026-12-03 10:07 (despertador na conversa marca os jogos seguintes)",
