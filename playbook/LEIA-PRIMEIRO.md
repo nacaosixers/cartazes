@@ -94,11 +94,11 @@ Pedido do Rodrigo em 20/11: aumentar o engajamento no Instagram sem diminuir os 
 - O que os números de 10 a 19/11 mostraram (painel Raio-X das Redes da Nação): os vídeos que mais seguraram gente foram Adivinha quem é, Quem é quem e o placar em vídeo do Pacers (6 segundos assistidos); o resto ficou em 1 a 2 segundos. Quem não entende o primeiro quadro na hora, passa. Por isso: vídeo curto, uma ideia só, gancho grande.
 - Pergunta com opções escrita no vídeo, na última cena antes do "Segue a Nação" ("Quem decide: A) Embiid B) Maxey C) Edgecombe?"), e a legenda pede a letra nos comentários. "Comenta" sozinho não trouxe comentário: foi 1 em 26 posts.
 - Pré-jogo no TikTok só em carrossel, nunca em vídeo "Hoje tem".
-- **Teste de 23 a 29/11 (registro `testes`): carrossel primeiro.** Sem impulso, em 21 e 22/11, os carrosséis tiveram 104 visualizações em média e 3,1 segundos assistidos; os vídeos, 70 e 1,5 s. O vídeo mais curto (13 s) não mudou o tempo assistido. Nesta semana, o Raio-X e o placar do pós-jogo saem em carrossel; fica 1 vídeo por dia (o formato só do TikTok, ou o reel do dia de jogo). Sem impulso desde 19/11, o alcance médio caiu de uns 200 para menos de 100 por post.
+- **Carrossel primeiro (teste de 23 a 29/11 aprovado no balanço de 30/11):** os carrosséis tiveram 164 visualizações e 2,6 segundos assistidos em média; os vídeos, 151 e 1,3 s. O Raio-X e o placar do pós-jogo saem em carrossel; fica 1 vídeo por dia (o formato só do TikTok, ou o reel do dia de jogo).
 - Até 3 posts por dia, fora dos limites do Instagram:
   1. O reel do dia (Raio-X, história do confronto, duelo, número ou curiosidade; nunca repete o gancho do carrossel). No dia seguinte a um jogo, o reel do Raio-X sai às 12h, ou às 11h se o jogo acabou antes das 18h (conteúdo de jogo envelhece rápido no TikTok: nada sobre um jogo sai lá mais de 18 horas depois do fim). Nos outros dias, às 18h.
   2. Um carrossel de fotos (às 12h, ou às 18h no dia seguinte a um jogo): os cartazes do Raio-X, do número do dia ou de uma notícia, passados pelo `story.py`. A primeira foto é o gancho; a legenda termina com uma pergunta.
-  3. Nos dias de jogo, o placar em carrossel logo depois do fim (teste de 23 a 29/11; antes era vídeo). Nos outros dias, um formato só do TikTok às 21h30.
+  3. Nos dias de jogo, o placar em carrossel logo depois do fim. Nos outros dias, um formato só do TikTok às 21h30.
 - Formatos só do TikTok (reel de 3 ou 4 cenas):
   - "Adivinha quem é": 3 pistas com números de um jogador do 76ers, atual ou histórico; a resposta só na última cena. Legenda: "Acertou? Comenta antes de ver o fim."
   - "Você sabia?": uma curiosidade histórica do 76ers, com duas fontes.

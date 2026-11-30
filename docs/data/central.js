@@ -1,89 +1,67 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 29/11, às 13h15",
+ "atualizado": "segunda, 30/11, às 8h25",
  "motor": {
   "ligado": true,
-  "texto": "A rodada das 7h51 não rodou; o radar fez o dia às 13h15."
+  "texto": "Ligado. Última rodada: manhã, 8h25."
  },
  "campanha": "16 vitórias e 5 derrotas",
  "hoje": {
-  "data": "Domingo, 29/11",
-  "resumo": "Dia seguinte à derrota por 131 x 93 em Houston, sem LeBron, Embiid e Brown: placar (atrasado), Raio-X, agenda da semana, Na Filadélfia com Noah Levick e o Adivinha quem é com Hal Greer. A manhã não rodou; o radar das 12h51 fez o dia.",
+  "data": "Segunda, 30/11",
+  "resumo": "Dia sem jogo, véspera do Grizzlies: número do dia (16-5 com saldo de 11-10), Wilt Chamberlain e as 702 assistências, e o reel com as 3 dúvidas de Gina Mizell, do Inquirer. Balanço da semana abaixo.",
   "itens": [
    {
-    "tipo": "Placar: Rockets 131 x 93 76ers",
-    "status": "publicado",
-    "quando": "12h24 no X, no Instagram (carrossel de 4 e story) e no TikTok (carrossel de 3)",
-    "img": "img/hoje/placar-rockets-x-76ers.png",
-    "arquivo": "placar-rockets-x-76ers.png",
-    "obs": "Feito pelo Claude na conversa, com 12 horas de atraso (limite de uso no sábado à noite; o ao vivo e as rodadas de 0h51, 7h51 e 9h17 não rodaram).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-28/placar-rockets-x-76ers.png"
+    "tipo": "Número do dia: 16-5 na tabela, 11-10 na conta",
+    "status": "agendado",
+    "quando": "12h no X (2 imagens), no Instagram (carrossel de 3) e no TikTok (carrossel de 3)",
+    "img": "img/hoje/capa-saldo.png",
+    "arquivo": "capa-saldo.png",
+    "x": "16-5 na tabela, 11-10 na conta. 📊\n\nO 76ers marca 113,8 pontos e sofre 112,6 por jogo (Basketball-Reference). Com saldo de +1,2, um time costuma estar perto de 11-10. A diferença está nos finais apertados: 12-0, segundo o Inquirer.\n\nSorte ou time de decisão?",
+    "obs": "Basketball-Reference (113,8 x 112,6, campanha esperada 11-10) e Inquirer (Gina Mizell: saldo +1, 12-0 no clutch, que entra só como apoio: o fio ainda não chegou ao 15-0).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/capa-saldo.png"
    },
    {
-    "tipo": "Raio-X: Rockets 131 x 93 76ers",
+    "tipo": "Você sabia? Wilt Chamberlain, 702 assistências em 1967-68",
     "status": "agendado",
-    "quando": "13h30 no X (4 imagens), 13h45 no TikTok (carrossel de 4) e 14h no Instagram (carrossel de 5)",
-    "img": "img/hoje/capa-raiox-rockets.png",
-    "arquivo": "capa-raiox-rockets.png",
-    "x": "Raio-X de Rockets 131 x 93 76ers 🔎\n\nO Rockets acertou 59% dos arremessos, a melhor marca da temporada deles, e deu 36 assistências contra 23. O 76ers abriu com 4 de 5 de três e terminou com 9 de 34.\n\nQual número pesou mais?",
-    "obs": "Fontes: AP (via ABC News), CBS Sports e NBC Sports Philadelphia (Noah Levick). A ESPN não abriu (pediu permissão): sem garrafão e segunda chance. Os 32 pontos de contra-ataque ficaram fora: já foram o fato do placar.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/capa-raiox-rockets.png"
+    "quando": "16h no X e no Instagram (carrossel com pergunta); 18h no TikTok (carrossel)",
+    "img": "img/hoje/numero-wilt.png",
+    "arquivo": "numero-wilt.png",
+    "x": "Wilt Chamberlain, pivô do 76ers, deu mais assistências que qualquer jogador da NBA em 1967-68. 🏀\n\nForam 702 no total, e ele ainda levou o MVP (NBA.com e Land of Basketball). Hoje o maestro é LeBron, com 6,8 por jogo.\n\nQuem passa melhor?",
+    "obs": "Duas fontes: NBA.com (artigo de Steve Aschburner e resumo da temporada 1967-68) e Land of Basketball. Líder no total; a maior média foi de Oscar Robertson (9,7 em 65 jogos), dito na legenda do Instagram.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/numero-wilt.png"
    },
    {
-    "tipo": "Agenda da semana (30/11 a 06/12)",
+    "tipo": "Reel Na Filadélfia: líder do Leste, mas com 3 dúvidas",
     "status": "agendado",
-    "quando": "15h15 no X, 15h30 no Instagram (carrossel com a pergunta) e 18h no TikTok (carrossel com o Na Filadélfia)",
-    "img": "img/hoje/agenda-semana.png",
-    "arquivo": "agenda-semana.png",
-    "x": "A semana do 76ers 📅\n\nTerça, 76ers x Grizzlies, 21h de Brasília. Quarta, 76ers x Nuggets, 21h. Sexta, Hawks x 76ers, 21h, nas quartas da Copa NBA, em Atlanta.\n\nQual jogo você não perde?",
-    "obs": "Saiu às 15h15, e não às 11h, porque a manhã não rodou. Horários: registro e AP. Não há outro jogo confirmado até 06/12.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/agenda-semana.png"
-   },
-   {
-    "tipo": "Na Filadélfia: o Rockets estava pronto para a zona",
-    "status": "agendado",
-    "quando": "16h30 no X; no TikTok, foto do carrossel das 18h",
-    "img": "img/hoje/manchete-levick-rockets.png",
-    "arquivo": "manchete-levick-rockets.png",
-    "x": "Na Filadélfia: o Rockets estava pronto para a zona do 76ers. 🗞️\n\nNoah Levick, da NBC Sports Philadelphia, viu a bola rodar contra a defesa de sempre: 59,3% de quadra e 48,6% de três do Rockets.\n\nA zona continua sendo a arma?",
-    "obs": "OPINIÃO (observações de Noah Levick, 28/11). Nenhuma frase de Nurse ou de jogador publicada até agora.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/manchete-levick-rockets.png"
-   },
-   {
-    "tipo": "Reel: Adivinha quem é (Hal Greer)",
-    "status": "agendado",
-    "quando": "19h30 no X e no Instagram (Reel); 21h30 no TikTok (formato próprio)",
-    "img": "img/hoje/reel-greer.png",
-    "arquivo": "reel-greer.png",
-    "x": "O maior cestinha da história do 76ers não é Iverson nem Erving. 🏀\n\nHal Greer fez 21.586 pontos pela franquia, foi campeão em 1967 ao lado de Wilt Chamberlain e teve a camisa 15 aposentada em 1976, a primeira do time (NBA.com).\n\nVocê acertou?",
-    "ig": "Com o convite do dia: \"Manda para o amigo que ia responder Iverson.\" Fecha com A) Erving, B) Greer ou C) Barkley.",
-    "obs": "Duas fontes: NBA.com (top 5 cestinhas do 76ers) e Wikipedia. 13,1 s, trilha lofi, capa_ms 500, gancho azul.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/reel-greer.mp4",
+    "quando": "19h30 no X e no Instagram (Reel); 21h30 no TikTok",
+    "img": "img/hoje/reel-duvidas.png",
+    "arquivo": "reel-duvidas.png",
+    "x": "76ers líder do Leste, mas com 3 dúvidas. 🗞️\n\nGina Mizell, do Inquirer, fez o balanço de 21 jogos: os titulares perdem por 4,1 pontos a cada 100 posses (mais ou menos um jogo), falta um pivô reserva e a saúde preocupa.\n\nQual pesa mais?",
+    "ig": "Convite do dia: \"Manda para o amigo que acha que o 76ers já está pronto.\" Fecha com A) Titulares B) Pivô reserva C) Saúde.",
+    "obs": "Gina Mizell, Inquirer, 30/11 (balanço de 21 jogos). 13,6 s, trilha house, capa_ms 500, gancho amarelo.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/reel-duvidas.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Stories: a zona continua? e quem volta primeiro?",
+    "tipo": "Stories: Maxey é só o décimo? e o palpite do Grizzlies",
     "status": "agendado",
-    "quando": "17h e 20h30 no story do Instagram",
-    "img": "img/hoje/story-zona.png",
-    "arquivo": "story-zona.png",
-    "obs": "Pergunta na arte e Responde aqui. O story das 11h ficou para as 17h (a manhã não rodou).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/story-zona.png"
+    "quando": "11h e 20h30 no story do Instagram",
+    "img": "img/hoje/story-maxey.png",
+    "arquivo": "story-maxey.png",
+    "obs": "Maxey décimo no MVP Ladder da NBA.com, segundo o Inquirer. Pergunta na arte e Responde aqui.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-30/story-maxey.png"
    },
    {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, depois das 21h30",
-    "img": "img/hoje/reel-greer.png",
-    "obs": "Os vídeos já estão (ou estarão) publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: Adivinha quem é (Hal Greer, 21h30), reel das quartas da Copa (28/11) e o carrossel do pré-jogo do Rockets. Por quê: Adivinha quem é foi o formato que mais segurou gente de 10 a 19/11 e apresenta o time a quem chega; das últimas 48 horas sem impulso, o carrossel do pré-jogo do Rockets teve 2,61 s assistidos e o reel das quartas, 1,14 s. Sem vitrine nova até terça.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-11-29/reel-greer.mp4",
-    "linkTexto": "Ver o vídeo"
+    "tipo": "Amanhã: 76ers x Grizzlies, 21h",
+    "status": "agendado",
+    "quando": "terça, 21h, na Filadélfia",
+    "obs": "O ao vivo de terça e quarta já está em aovivo_agenda. Jaylen Brown: ressonância sem lesão nova, volta possível amanhã (Kris Rhim, ESPN, 27/11). Sem item de promoção hoje: houve ontem."
    },
    {
-    "tipo": "Ao vivo da semana",
+    "tipo": "Seguidores",
     "status": "agendado",
-    "quando": "terça (Grizzlies) e quarta (Nuggets), 21h",
-    "obs": "Os dois jogos já estão em aovivo_agenda. Fora no Rockets: Embiid, LeBron, Brown, Barlow, Wade e Hukporti (NBC Sports Philadelphia); sem previsão de volta para terça."
+    "quando": "quando der",
+    "obs": "Manda os prints dos 3 perfis para eu medir a semana (o último registro é de 20/11)."
    }
   ]
  },
@@ -121,34 +99,34 @@ window.CENTRAL = {
   }
  ],
  "semana": {
-  "titulo": "Semana de 16/11 a 22/11",
+  "titulo": "Semana de 23/11 a 29/11",
   "itens": [
    {
-    "rotulo": "TikTok · 21 posts",
-    "valor": "3.816 visualizações · 2.363 pessoas alcançadas"
+    "rotulo": "TikTok · 22 posts",
+    "valor": "3.516 visualizações · 2.301 pessoas alcançadas"
    },
    {
     "rotulo": "Instagram · 43 posts e stories",
-    "valor": "337 pessoas alcançadas · 512 visualizações"
+    "valor": "444 visualizações · 308 pessoas alcançadas"
    },
    {
-    "rotulo": "X · 56 posts, com os ao vivo",
-    "valor": "5.479 impressões"
+    "rotulo": "X · 68 posts, com os ao vivo",
+    "valor": "8.988 impressões (5.479 na semana anterior)"
    },
    {
     "rotulo": "Curtidas e comentários",
-    "valor": "TikTok 222 e 1 · Instagram 13 e 0 · X 50 e 2"
+    "valor": "TikTok 133 e 0 · Instagram 5 e 1 · X 46 e 0"
    },
    {
-    "rotulo": "Tempo médio assistido",
-    "valor": "TikTok 1,97 s · Reels 4,07 s"
+    "rotulo": "Tempo médio assistido no TikTok",
+    "valor": "carrossel 2,6 s · vídeo 1,3 s"
    }
   ],
   "destaques": [
-   "TikTok, carrossel do 10-0 nos jogos apertados (17/11): 458 visualizações e 29 curtidas, com impulso pago.",
-   "TikTok, Adivinha quem é (vitrine, 17/11): 435 visualizações e 50 curtidas, com impulso pago.",
-   "X, pré-jogo de 76ers x Bucks (21/11): 380 impressões; no Instagram, o reel do Iverson contra o Bucks (21/11) chegou a 51 pessoas."
+   "X, o anúncio das quartas da Copa NBA (27/11, uma vitória e o 76ers vai às quartas): 2.284 impressões e 19 curtidas, o melhor post da Nação até agora.",
+   "TikTok, carrossel dos 126 triplos-duplos de LeBron (26/11): 394 visualizações e 27 curtidas; o reel da Copa (27/11) teve 331 e 20.",
+   "Instagram, Reel das quartas da Copa (28/11): 54 contas alcançadas, contra menos de 3 nos carrosséis."
   ],
-  "ajuste": "O TikTok seguiu como a rede que cresce, mas o tempo assistido não subiu (1,97 s) e quase não houve comentário; no Instagram, carrossel e reel de história chegaram mais longe que o cartaz solto. Nesta semana: vitrine na terça (Adivinha quem é com Barkley), ganchos ainda mais curtos e perguntas A, B ou C em todo vídeo. Teste azul x amarelo: o Buffer não separa os números por cor e nesta semana as capas alternaram quase sempre, então não deu diferença clara; o motor segue alternando. Seguidores: o último registro é de 20/11; manda os prints dos 3 perfis no balanço da próxima segunda."
+  "ajuste": "Os quatro testes de 23 a 29/11 ficam: no TikTok o carrossel segurou o dobro do tempo do vídeo (2,6 s contra 1,3 s), no Instagram o Reel alcançou 21 contas em média contra 1,9 do carrossel, e o aquecimento no X fez 208 impressões contra 82 do pré-jogo. Os comentários ao vivo caíram para 114 impressões cada (eram 146): seguem, mas falta o print de seguidores para decidir. Nesta semana: mais notícia grande com número (a Copa puxou o melhor post do X) e vitrine na terça."
  }
 };

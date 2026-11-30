@@ -343,6 +343,18 @@
    "titulo": "Noah Levick: décima formação titular, Rockets pronto para a zona (59,3% e 48,6% de três), Bona contra Sengun",
    "data": "2026-11-29",
    "status": "usado (Raio-X e Na Filadélfia)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/nick-nurse-eastern-conference-standings-20261130.html",
+   "titulo": "Gina Mizell (Inquirer): o que aprendemos no primeiro quarto da temporada (16-5, saldo +1, 12-0 no clutch, titulares -4,1, Maxey décimo no MVP Ladder)",
+   "data": "2026-11-30",
+   "status": "usado (número do dia, reel, story)"
+  },
+  {
+   "url": "https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury",
+   "titulo": "Kris Rhim (ESPN, 27/11): ressonância de Brown sem lesão nova; volta possível em 1/12 contra o Grizzlies",
+   "data": "2026-11-30",
+   "status": "para a cola e o pré-jogo de amanhã"
   }
  ],
  "curiosidades": [
@@ -409,6 +421,14 @@
   {
    "tema": "Adivinha quem é: Hal Greer (21.586 pontos, 1967, camisa 15 aposentada em 1976)",
    "data": "2026-11-29"
+  },
+  {
+   "tema": "Número do dia: saldo +1,2 e 11-10 na conta",
+   "data": "2026-11-30"
+  },
+  {
+   "tema": "Você sabia? Wilt Chamberlain, 702 assistências em 1967-68",
+   "data": "2026-11-30"
   }
  ],
  "reels": [
@@ -503,6 +523,10 @@
   {
    "tema": "Adivinha quem é: Hal Greer, maior cestinha da franquia (21.586)",
    "data": "2026-11-29"
+  },
+  {
+   "tema": "Na Filadélfia: líder do Leste, mas com 3 dúvidas (Gina Mizell, Inquirer)",
+   "data": "2026-11-30"
   }
  ],
  "prejogos": [
@@ -802,6 +826,21 @@
    "formato": "Adivinha quem é",
    "tema": "Hal Greer",
    "data": "2026-11-29"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "16-5 com saldo de time mediano (+1,2)",
+   "data": "2026-11-30"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Você sabia? Wilt 702 assistências",
+   "data": "2026-11-30"
+  },
+  {
+   "formato": "Reel",
+   "tema": "Na Filadélfia: 3 dúvidas (Mizell)",
+   "data": "2026-11-30"
   }
  ],
  "agendas": [
@@ -939,6 +978,11 @@
    "estilo": "lofi",
    "video": "reel-greer.mp4",
    "data": "2026-11-29"
+  },
+  {
+   "estilo": "house",
+   "video": "reel-duvidas.mp4",
+   "data": "2026-11-30"
   }
  ],
  "fatos": [
@@ -1336,10 +1380,30 @@
    "fato": "Stories: a zona continua? e quem volta primeiro?",
    "canal": "instagram story",
    "data": "2026-11-29"
+  },
+  {
+   "fato": "Saldo de +1,2 por jogo (113,8 x 112,6), campanha esperada 11-10 contra 16-5 real (Basketball-Reference)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-30"
+  },
+  {
+   "fato": "Wilt Chamberlain, 702 assistências em 1967-68, líder da NBA no total, e MVP (NBA.com e Land of Basketball)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-30"
+  },
+  {
+   "fato": "Na Filadélfia: Gina Mizell, balanço de 21 jogos: titulares -4,1 em 120 minutos, pivô reserva, saúde",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-11-30"
+  },
+  {
+   "fato": "Stories: Maxey décimo no MVP Ladder da NBA.com e palpite do Grizzlies",
+   "canal": "instagram story",
+   "data": "2026-11-30"
   }
  ],
  "rodadas": {
-  "manha": "2026-11-30 07:55 em andamento",
+  "manha": "2026-11-30 08:15 feito (11 posts agendados: X 12h número do dia, 16h Wilt, 19h30 reel das 3 dúvidas; Instagram stories 11h e 20h30, feed 12h carrossel, 16h carrossel, 19h30 reel; TikTok 12h e 18h carrosséis, 21h30 vídeo). Balanço da semana na central; sem item de promoção (houve ontem).",
   "radar": "2026-11-29 17:58 feito (turno das 17h51; varredura sem novidade: só opinião genérica sobre lesões, Yahoo/Roundtable; sem jogo hoje)",
   "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
@@ -1348,90 +1412,76 @@
  },
  "plano": [
   {
+   "canal": "instagram story",
+   "hora": "11:00",
+   "formato": "cartaz",
+   "gancho": "Maxey é só o décimo?",
+   "fato": "MVP Ladder da NBA.com (Inquirer)"
+  },
+  {
    "canal": "x",
-   "hora": "13:30",
-   "formato": "raio-x 4 imagens",
-   "gancho": "Raio-X de Rockets 131 x 93 76ers",
-   "fato": "59%, 36 assistências, 9 de 34"
+   "hora": "12:00",
+   "formato": "número do dia, 2 imagens",
+   "gancho": "16-5 na tabela, 11-10 na conta",
+   "fato": "saldo +1,2 (113,8 x 112,6)"
+  },
+  {
+   "canal": "instagram",
+   "hora": "12:00",
+   "formato": "carrossel 3",
+   "gancho": "16-5 na tabela, 11-10 na conta",
+   "fato": "saldo +1,2 e 12-0 no clutch de apoio"
   },
   {
    "canal": "tiktok",
-   "hora": "13:45",
-   "formato": "carrossel raio-x",
-   "gancho": "Raio-X em 3 números",
-   "fato": "idem"
+   "hora": "12:00",
+   "formato": "carrossel 3",
+   "gancho": "76ers 16-5, mas com saldo de time mediano",
+   "fato": "saldo +1,2"
   },
   {
-   "canal": "instagram",
-   "hora": "14:00",
-   "formato": "carrossel 5",
-   "gancho": "o Rockets leu a zona",
-   "fato": "idem + o que fica"
-  },
-  {
-   "canal": "x",
-   "hora": "15:15",
-   "formato": "agenda",
-   "gancho": "A semana do 76ers",
-   "fato": "3 jogos"
-  },
-  {
-   "canal": "instagram",
-   "hora": "15:30",
-   "formato": "carrossel agenda + pergunta",
-   "gancho": "três jogos e as quartas da Copa",
-   "fato": "agenda"
-  },
-  {
-   "canal": "x",
-   "hora": "16:30",
-   "formato": "manchete opinião",
-   "gancho": "Na Filadélfia: o Rockets estava pronto para a zona",
-   "fato": "Levick"
-  },
-  {
-   "canal": "instagram story",
-   "hora": "17:00",
-   "formato": "cartaz",
-   "gancho": "A zona continua?",
-   "fato": "pergunta"
+   "canal": "x, instagram",
+   "hora": "16:00",
+   "formato": "número (história) / carrossel 2",
+   "gancho": "Wilt, o pivô que liderou a NBA em assistências",
+   "fato": "702 assistências em 1967-68"
   },
   {
    "canal": "tiktok",
    "hora": "18:00",
-   "formato": "carrossel",
-   "gancho": "A semana do 76ers",
-   "fato": "agenda e Levick"
+   "formato": "carrossel 2 (Você sabia?)",
+   "gancho": "Um pivô do 76ers foi quem mais deu assistências",
+   "fato": "Wilt 702"
   },
   {
    "canal": "x, instagram",
    "hora": "19:30",
    "formato": "reel",
-   "gancho": "Quem é o maior cestinha do 76ers?",
-   "fato": "Hal Greer"
+   "gancho": "Líder do Leste, mas com 3 dúvidas",
+   "fato": "Gina Mizell (Inquirer): titulares -4,1, pivô reserva, saúde"
   },
   {
    "canal": "instagram story",
    "hora": "20:30",
    "formato": "cartaz",
-   "gancho": "Quem volta primeiro?",
-   "fato": "pergunta"
+   "gancho": "Amanhã, 21h: 76ers x Grizzlies, quanto termina?",
+   "fato": "palpite"
   },
   {
    "canal": "tiktok",
    "hora": "21:30",
-   "formato": "Adivinha quem é",
-   "gancho": "Quem é o maior cestinha do 76ers?",
-   "fato": "Hal Greer"
+   "formato": "reel (Na Filadélfia)",
+   "gancho": "Líder do Leste, mas com 3 dúvidas",
+   "fato": "Mizell"
   }
  ],
  "fios": [
   {
    "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-   "valor": "12-0 (confirmado)",
-   "ate": "jogo de 21/11 (Bucks, 132 x 129)",
-   "fonte": "ESPN (Kris Rhim, 21/11): 12-0 no clutch, melhor da liga",
-   "ultimo_post": "10-0, em 17/11 (número do dia no X e no Instagram, carrossel do TikTok)",
+   "valor": "12-0, três vitórias a mais que qualquer time; 50% de quadra e 52% de três, 4 erros no total",
+   "ate": "até 29/11 (Inquirer, Gina Mizell, 30/11)",
+   "fonte": "Inquirer (Gina Mizell, 30/11) e ESPN (Kris Rhim, 21/11)",
+   "ultimo_post": "10-0, em 17/11; o 12-0 entrou como apoio no número do dia de 30/11",
    "proximo_marco": "15-0 ou recorde; 11-0 não sai"
   },
   {
@@ -1497,6 +1547,14 @@
    "fonte": "Noah Levick, NBC Sports Philadelphia",
    "ultimo_post": "28/11 (apoio no Raio-X)",
    "proximo_marco": "10 seguidos ou recorde pessoal na temporada"
+  },
+  {
+   "fio": "Saldo de pontos x campanha",
+   "valor": "+1,2 por jogo (113,8 x 112,6), campanha esperada 11-10, real 16-5",
+   "ate": "jogo de 28/11 (Rockets)",
+   "fonte": "Basketball-Reference (29/11) e Inquirer (saldo +1)",
+   "ultimo_post": "30/11 (número do dia em todos os canais)",
+   "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
   }
  ],
  "fila_pautas": [],
@@ -1695,28 +1753,32 @@
    "ate": "2026-11-29",
    "teste": "TikTok: Raio-X e placar do pós-jogo em carrossel, 1 vídeo por dia",
    "base": "21 e 22/11 sem impulso: carrossel 104 visualizações e 3,1 s; vídeo 70 e 1,5 s",
-   "medir": "visualizações e averageTimeWatched dos carrosséis e vídeos de 23 a 29/11"
+   "medir": "visualizações e averageTimeWatched dos carrosséis e vídeos de 23 a 29/11",
+   "resultado": "FICA: carrosséis 164 visualizações e 2,6 s em média (15 posts) contra vídeos 151 e 1,3 s (7 posts). (balanço de 30/11)"
   },
   {
    "desde": "2026-11-23",
    "ate": "2026-11-29",
    "teste": "Ao vivo com até 10 comentários por jogo (meio dos quartos e clutch) e cartaz no intervalo",
    "base": "18 e 21/11: 146 impressões por comentário, média do X 84; X com 134 seguidores em 20/11",
-   "medir": "impressões por comentário e seguidores do X no print de segunda"
+   "medir": "impressões por comentário e seguidores do X no print de segunda",
+   "resultado": "FICA, sem ganho claro: 114 impressões por comentário (24 posts) contra 146 da base; falta o print de seguidores do X. (balanço de 30/11)"
   },
   {
    "desde": "2026-11-23",
    "ate": "2026-11-29",
    "teste": "Aquecimento no X 1 hora antes de cada jogo",
    "base": "pré-jogo no X: 212 impressões em média até 22/11",
-   "medir": "impressões do aquecimento e dos comentários ao vivo do mesmo jogo"
+   "medir": "impressões do aquecimento e dos comentários ao vivo do mesmo jogo",
+   "resultado": "FICA: 208 impressões em média (97, 485, 85, 164) contra 82 do pré-jogo no X na mesma semana. (balanço de 30/11)"
   },
   {
    "desde": "2026-11-23",
    "ate": "2026-11-29",
    "teste": "Instagram: pelo menos 2 Reels por dia quando houver 2 vídeos, mantendo 4 posts no feed",
    "base": "20 a 22/11: Reel alcançou 20 a 43 contas; carrossel e foto, 2 a 6",
-   "medir": "alcance (reach) por formato e seguidores no print de segunda"
+   "medir": "alcance (reach) por formato e seguidores no print de segunda",
+   "resultado": "FICA: Reel 26 visualizações e 21 contas alcançadas em média contra carrossel 4,6 e 1,9. (balanço de 30/11)"
   }
  ]
 }
