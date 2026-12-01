@@ -12,7 +12,7 @@ Nasceu em 18/11: o Rodrigo ia estar num voo na hora de Magic x 76ers e pediu um 
 
 Em 28/11 o limite de uso da conta acabou no meio da noite e o jogo do Rockets ficou sem comentários e sem placar até o dia seguinte. O que mais gastava era a conversa principal, enorme, relendo tudo a cada conferência. Por isso **cada jogo roda numa sessão própria**, que começa vazia e só lê este arquivo (e o pós-jogo, no fim).
 
-- **Rodada do dia** (tarefa "Motor Nação Sixers · ao vivo", todo dia às 10h47): vê na ESPN se o 76ers joga hoje. Não joga: termina em um minuto. Joga: grava o quadro do jogo, marca o próprio despertador para o início + 8 minutos e vira a sessão do jogo.
+- **Rodada do dia** (tarefa "Motor Nação Sixers · ao vivo", id trig_01Y656kHSS63x6NYR3cwVPZh, todo dia às 10h47): vê na ESPN se o 76ers joga hoje. Não joga: termina em um minuto. Joga: grava o quadro do jogo, marca o próprio despertador para o início + 8 minutos e vira a sessão do jogo.
 - **A corrente:** dentro da sessão do jogo, cada conferência marca a seguinte com `send_later` (a mensagem volta para a mesma sessão, que já leu este manual), no tempo que o `kit/relogio.py` der. Momentos, na ordem: `bola`, `meio1`, `q1`, `meio2`, `intervalo`, `meio3`, `q3`, `reta`, `clutch`, `fim`.
 - **A guarda:** no início, a sessão marca também um despertador para o início + 2h40. Se a corrente estiver viva, ele termina na hora; se parou, retoma e garante o placar.
 - **Redes de fora:** a rodada da 0h51 (posjogo.md) e a manhã seguinte cobrem o placar se a sessão do jogo falhar.
@@ -43,7 +43,7 @@ Pergunta do WebFetch (copie sempre igual):
 
 ## Rodada do dia
 
-1. WebFetch no primeiro endereço do prompt, com a pergunta acima. O 76ers não joga hoje (no dia de Brasília): termine sem mensagem e sem mexer em nada.
+1. WebFetch no primeiro endereço do prompt. Sem jogo do 76ers que ainda vai começar ou está rolando: termine sem mensagem e sem mexer em nada. (O placar sem data é o do dia nos Estados Unidos: um jogo à meia-noite de Brasília aparece na rodada da véspera, e o despertador atravessa a noite.)
 2. Joga: grave `estado/aovivo.json` novo (jogo com o mandante primeiro, data, inicio no horário de Brasília, `comentarios` true, `proximo` "bola", `url` 1, `fim` false), commit "ao vivo: [jogo] marcado" e push.
 3. Marque dois despertadores com `send_later`, contando de agora: o início, para o horário do jogo + 8 minutos ("Ao vivo [jogo]: início. Siga a parte 'Início' em playbook/aovivo.md."), e a guarda, para o horário do jogo + 2h40 ("Ao vivo [jogo]: guarda. Siga a parte 'Guarda' em playbook/aovivo.md."). Jogo que já começou: vá direto ao "Início". Termine.
 
