@@ -379,6 +379,12 @@
       "titulo": "Grizzlies 95 x 103 Lakers (29/11): Memphis 15-6, fim de 3 vitórias seguidas",
       "data": "2026-12-01",
       "status": "usado (reel duelo de topo, cola)"
+    },
+    {
+      "url": "https://www.nba.com/sixers/news/sixers-to-debut-new-specter-edition-uniform-vs-grizzlies-game-preview-injury-report-and-how-to-watch-12-01-2026",
+      "titulo": "Matt Murphy (sixers.com, 1/12): estreia do uniforme preto Specter Edition (também 12/12 e 17/12); 60º duelo, uma vitória para empatar a série histórica; lesões sem mudança",
+      "data": "2026-12-01",
+      "status": "usado (X 13h10, Instagram 13h30)"
     }
   ],
   "curiosidades": [
@@ -1496,11 +1502,21 @@
       "fato": "Stories: duelo de topo e você poupava a dupla?",
       "canal": "instagram story",
       "data": "2026-12-01"
+    },
+    {
+      "fato": "estreia do uniforme preto Specter Edition",
+      "canal": "x",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "estreia do uniforme preto Specter Edition",
+      "canal": "instagram",
+      "data": "2026-12-01"
     }
   ],
   "rodadas": {
     "manha": "2026-12-01 08:20 feito (12 posts agendados: X 12h pré-jogo, 15h30 Na Filadélfia, 16h30 vitrine Embiid, 18h reel duelo de topo, 20h aquecimento; Instagram 12h carrossel pré-jogo, stories 13h30 e 20h, 15h reel vitrine, 18h reel duelo; TikTok 12h carrossel pré-jogo, 18h vitrine). Item de promoção na central. Ao vivo marcado em aovivo_agenda.",
-    "radar": "2026-12-01 12:52 em andamento",
+    "radar": "2026-12-01 12:58 feito (turno das 12h51; estreia do uniforme preto Specter Edition: X 13h10, Instagram carrossel 13h30; relatório de lesões sem mudança, aquecimento mantido)",
     "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
     "aovivo_renovacao": "2026-12-03 10:07 (despertador na conversa marca os jogos seguintes)",
@@ -1583,6 +1599,20 @@
       "formato": "cartaz",
       "gancho": "Você poupava a dupla amanhã?",
       "fato": "folga provável contra o Nuggets"
+    },
+    {
+      "canal": "x",
+      "hora": "13:10",
+      "formato": "manchete",
+      "gancho": "O 76ers estreia hoje um uniforme preto",
+      "fato": "Specter Edition, Nike, 3 jogos em dezembro"
+    },
+    {
+      "canal": "instagram",
+      "hora": "13:30",
+      "formato": "carrossel 3 (capa amarela, manchete, pergunta azul)",
+      "gancho": "O 76ers estreia hoje um uniforme preto",
+      "fato": "Specter Edition, Nike, 3 jogos em dezembro"
     }
   ],
   "fios": [

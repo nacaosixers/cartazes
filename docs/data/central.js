@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 01/12, às 08h20",
+ "atualizado": "terça, 01/12, às 12h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h20."
+  "texto": "Ligado. Última rodada: radar, 12h58."
  },
  "campanha": "16 vitórias e 5 derrotas",
  "hoje": {
   "data": "Terça, 01/12",
-  "resumo": "Dia de jogo: 76ers x Grizzlies às 21h, com Embiid e LeBron de volta e Brown fora. Pré-jogo, Na Filadélfia (folga da dupla amanhã), vitrine Adivinha quem é (Embiid) e o reel do duelo de topo.",
+  "resumo": "Dia de jogo: 76ers x Grizzlies às 21h, com Embiid e LeBron de volta e Brown fora. Pré-jogo, Na Filadélfia (folga da dupla amanhã), vitrine Adivinha quem é (Embiid) e o reel do duelo de topo. No radar: a estreia do uniforme preto Specter Edition.",
   "itens": [
    {
     "tipo": "Pré-jogo: 76ers x Grizzlies, 21h",
@@ -29,6 +29,17 @@ window.CENTRAL = {
     "x": "O 76ers deve poupar Embiid e LeBron amanhã, contra o Nuggets. 🗞️\n\nSegundo Noah Levick, da NBC Sports Philadelphia, a dupla joga hoje e deve folgar na quarta: são dois jogos em duas noites. Nick Nurse quer \"muito mais jogos com todos juntos\".\n\nVocê poupava?",
     "obs": "Noah Levick, NBC Sports Philadelphia, 30/11 (Nurse sobre os back-to-backs; time 2-2 no segundo jogo de back-to-back). Adam Aaronson, PhillyVoice: a dupla ainda não jogou dias seguidos na temporada.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/manchete-levick-b2b.png"
+   },
+   {
+    "tipo": "Notícia: o 76ers estreia uniforme preto hoje (Specter Edition)",
+    "status": "agendado",
+    "quando": "13h10 no X; 13h30 no Instagram (carrossel de 3)",
+    "img": "img/hoje/capa-specter.png",
+    "arquivo": "capa-specter.png",
+    "x": "O 76ers estreia hoje um uniforme preto, contra o Grizzlies. 🏀\n\nÉ o Specter Edition, linha nova da Nike feita para 8 times tradicionais da NBA, segundo o site do 76ers. A camisa volta em 12/12 (Magic) e 17/12 (Mavericks).\n\nPreto ou Hardwood Classic?",
+    "ig": "Carrossel: capa amarela, manchete e pergunta A) Preto Specter Edition B) Hardwood Classic.",
+    "obs": "Fonte: Matt Murphy, sixers.com, 1/12 8h52 (horário do leste dos EUA). Relatório de lesões sem mudança desde a manhã (Brown e Wade fora, Barlow provável): aquecimento das 20h mantido.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/manchete-specter.png"
    },
    {
     "tipo": "Vitrine da terça: Adivinha quem é (Joel Embiid, 70 pontos)",
