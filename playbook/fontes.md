@@ -3,7 +3,7 @@
 ## Dados (use primeiro)
 
 - `fetch_sports_data` (league "nba", team "Philadelphia 76ers"): scores, game_stats (box score completo, com zonas de arremesso, garrafão, contra-ataque, segunda chance, banco, maior sequência, posses, eficiência) e standings.
-- Se `fetch_sports_data` não existir na rodada (é o normal nas rodadas automáticas): ESPN via WebFetch. Agenda e resultados: https://www.espn.com/nba/team/schedule/_/name/phi. Box score: https://www.espn.com/nba/boxscore/_/gameId/[id]. Classificação: https://www.espn.com/nba/standings.
+- Se `fetch_sports_data` não existir na rodada (é o normal nas rodadas automáticas): ESPN via WebFetch, mas só em endereço que está no prompt ou que veio numa WebSearch desta sessão (busque antes e abra o link do resultado; endereço montado à mão trava pedindo permissão). Agenda e resultados: https://www.espn.com/nba/team/schedule/_/name/phi. Box score: https://www.espn.com/nba/boxscore/_/gameId/[id]. Classificação: https://www.espn.com/nba/standings.
 - Números prontos do próprio time: nba.com/sixers/news e NBA.com/stats (página Clutch, para os jogos apertados). O perfil do 76ers no X (série "76 By The Numbers") não abre sem login; prints do Rodrigo entram em `fila_pautas`. Use o número com crédito, nunca a arte.
 - NBA.com (nba.com/sixers e relatório oficial de lesões), Basketball-Reference (basketball-reference.com/teams/PHI) para histórico, recordes e comparação com temporadas antigas.
 - Onde assistir no Brasil: https://hoopsbrasil.com.br/onde-assistir-nba-basquete/ ou a grade da emissora (Prime Video, ESPN/Disney+, Sportv/Globoplay, YouTube NBA Brasil). Sem confirmação: "NBA League Pass".

@@ -46,7 +46,7 @@ Você é o editor automático da **Nação Sixers** (@nacaosixers no X, no Insta
 
 ## De onde vêm placar e box score
 
-`fetch_sports_data` costuma não existir nas rodadas automáticas. Nesse caso use WebFetch na ESPN: agenda e resultados em `https://www.espn.com/nba/team/schedule/_/name/phi`, e o box score em `https://www.espn.com/nba/boxscore/_/gameId/[id do jogo]` (o id está no link do jogo na agenda). Classificação: `https://www.espn.com/nba/standings`. Confira números importantes em uma segunda fonte (NBA.com ou Basketball-Reference) quando der.
+`fetch_sports_data` costuma não existir nas rodadas automáticas. Nesse caso use WebFetch na ESPN, sabendo que **o WebFetch só abre endereço que está no prompt da rodada ou que veio numa WebSearch desta sessão** (teste de 29/11: endereço montado à mão travou pedindo uma permissão que ninguém responde). Busque antes (ex.: "Sixers Grizzlies box score ESPN") e abra o link do resultado: agenda e resultados em `https://www.espn.com/nba/team/schedule/_/name/phi`, e o box score em `https://www.espn.com/nba/boxscore/_/gameId/[id do jogo]` (o id está no link do jogo na agenda). Classificação: `https://www.espn.com/nba/standings`. Confira números importantes em uma segunda fonte (NBA.com ou Basketball-Reference) quando der.
 
 ## Revisão antes de agendar
 

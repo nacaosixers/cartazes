@@ -1,6 +1,6 @@
 # Turno do pós-jogo
 
-Desde 19/11 o placar logo depois do fim sai pela corrente do ao vivo, na conversa do Claude (`aovivo.md`), que segue os passos 4 e 5 daqui. Este turno é a rede de segurança: roda todo dia às 0h51. Leia antes `LEIA-PRIMEIRO.md`. O objetivo é velocidade: placar no ar em até 15 minutos depois do fim.
+O placar logo depois do fim sai pela sessão do jogo do ao vivo (`aovivo.md`, desde 01/12 numa sessão própria por jogo), que segue os passos 4 e 5 daqui. Este turno é a rede de segurança: roda todo dia às 0h51. Leia antes `LEIA-PRIMEIRO.md`. O objetivo é velocidade: placar no ar em até 15 minutos depois do fim.
 
 1. **Já saiu?** Antes de tudo, leia `rodadas.posjogo` no registro: se diz "em andamento" há menos de 40 minutos, outra rodada (ou o Claude na conversa) está fazendo o placar; termine sem publicar. Depois confira em `estado/registro.json` (chave `placares`) e em `list_posts` (X, Instagram e TikTok, últimas 6 horas) se o placar desse jogo já foi agendado. Se já saiu nos três, termine sem fazer nada. Se saiu só em parte (ex.: X e Instagram sim, TikTok não), faça só o que falta.
 2. **O jogo acabou?** Use `fetch_sports_data` (scores e game_stats), se existir. Se não, faça uma WebSearch (ex.: "Sixers Nets final score") e abra um resultado da busca. Não abra endereço que não veio da busca nem do prompt da rodada: numa rodada automática isso pode pedir uma permissão que ninguém responde e travar tudo (foi o que aconteceu em 16/11, com a ESPN). Se não houve jogo do 76ers nas últimas 4 horas, termine sem fazer nada.
