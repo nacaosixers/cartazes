@@ -361,6 +361,24 @@
       "titulo": "Adam Aaronson (PhillyVoice, 30/11 14h37): Brown e Dean Wade fora do treino na véspera do Grizzlies; Brown com 6 quartos nos últimos 5 jogos",
       "data": "2026-11-30",
       "status": "usado (X 18h15, Instagram carrossel 21h)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/",
+      "titulo": "Noah Levick: Embiid e LeBron jogam contra o Grizzlies e devem folgar contra o Nuggets; 2-2 no segundo jogo de back-to-back",
+      "data": "2026-12-01",
+      "status": "usado (Na Filadélfia, stories)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/",
+      "titulo": "Adam Aaronson: relatórios de lesões (Brown e Wade fora, Barlow provável; Memphis sem Boozer, Grant, Edey e Pippen Jr.)",
+      "data": "2026-12-01",
+      "status": "usado (pré-jogo, reel)"
+    },
+    {
+      "url": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
+      "titulo": "Grizzlies 95 x 103 Lakers (29/11): Memphis 15-6, fim de 3 vitórias seguidas",
+      "data": "2026-12-01",
+      "status": "usado (reel duelo de topo, cola)"
     }
   ],
   "curiosidades": [
@@ -435,6 +453,10 @@
     {
       "tema": "Você sabia? Wilt Chamberlain, 702 assistências em 1967-68",
       "data": "2026-11-30"
+    },
+    {
+      "tema": "Adivinha quem é: Joel Embiid (70 pontos em 22/1/2024, recorde do 76ers; MVP 2022-23 com 33,1)",
+      "data": "2026-12-01"
     }
   ],
   "reels": [
@@ -533,6 +555,14 @@
     {
       "tema": "Na Filadélfia: líder do Leste, mas com 3 dúvidas (Gina Mizell, Inquirer)",
       "data": "2026-11-30"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Joel Embiid (70 pontos, MVP 2023)",
+      "data": "2026-12-01"
+    },
+    {
+      "tema": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6",
+      "data": "2026-12-01"
     }
   ],
   "prejogos": [
@@ -570,6 +600,11 @@
       "jogo": "Rockets x 76ers",
       "data": "2026-11-28",
       "publicado": "X e Instagram 14h, TikTok 17h"
+    },
+    {
+      "jogo": "76ers x Grizzlies",
+      "data": "2026-12-01",
+      "publicado": "X, Instagram e TikTok 12h"
     }
   ],
   "posjogo": [
@@ -847,6 +882,16 @@
       "formato": "Reel",
       "tema": "Na Filadélfia: 3 dúvidas (Mizell)",
       "data": "2026-11-30"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Grizzlies: capa Embiid e LeBron voltam, prejogo, Na Filadélfia, palpite",
+      "data": "2026-12-01"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Joel Embiid, 70 pontos (vitrine)",
+      "data": "2026-12-01"
     }
   ],
   "agendas": [
@@ -989,6 +1034,16 @@
       "estilo": "house",
       "video": "reel-duvidas.mp4",
       "data": "2026-11-30"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-vitrine-embiid.mp4",
+      "data": "2026-12-01"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-topo.mp4",
+      "data": "2026-12-01"
     }
   ],
   "fatos": [
@@ -1416,10 +1471,35 @@
       "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
       "canal": "instagram",
       "data": "2026-11-30"
+    },
+    {
+      "fato": "Pré-jogo Grizzlies: 21h, NBA League Pass, Embiid e LeBron voltam, Brown e Wade fora",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Na Filadélfia: Levick, Embiid e LeBron jogam hoje e devem folgar contra o Nuggets (back-to-back)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Vitrine Adivinha quem é: Embiid, 70 pontos, recorde do 76ers (Wilt 68); MVP 2023 com 33,1",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6; Memphis perdeu para o Lakers 103 x 95 e vem sem Edey e Boozer",
+      "canal": "x, instagram",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Stories: duelo de topo e você poupava a dupla?",
+      "canal": "instagram story",
+      "data": "2026-12-01"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-01 07:53 em andamento",
+    "manha": "2026-12-01 08:20 feito (12 posts agendados: X 12h pré-jogo, 15h30 Na Filadélfia, 16h30 vitrine Embiid, 18h reel duelo de topo, 20h aquecimento; Instagram 12h carrossel pré-jogo, stories 13h30 e 20h, 15h reel vitrine, 18h reel duelo; TikTok 12h carrossel pré-jogo, 18h vitrine). Item de promoção na central. Ao vivo marcado em aovivo_agenda.",
     "radar": "2026-11-30 18:02 feito (turno das 17h51; Brown e Wade fora do treino: X 18h15 e carrossel no Instagram 21h; story do Maxey das 11h deu erro no Buffer e foi reagendado para 18h20)",
     "posjogo": "2026-11-29 12:25 feito pelo Claude na conversa (atrasado): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-11-28 NÃO rodou: limite de uso da conta atingido; os despertadores do jogo só chegaram à conversa em 29/11 11h16. O Rodrigo postou 2 comentários dele (23h39 e 0h22).",
@@ -1428,67 +1508,81 @@
   },
   "plano": [
     {
-      "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "cartaz",
-      "gancho": "Maxey é só o décimo?",
-      "fato": "MVP Ladder da NBA.com (Inquirer)"
-    },
-    {
       "canal": "x",
       "hora": "12:00",
-      "formato": "número do dia, 2 imagens",
-      "gancho": "16-5 na tabela, 11-10 na conta",
-      "fato": "saldo +1,2 (113,8 x 112,6)"
+      "formato": "pré-jogo, 2 imagens",
+      "gancho": "Hoje tem 76ers x Grizzlies, 21h de Brasília",
+      "fato": "Embiid e LeBron voltam; Brown e Wade fora"
     },
     {
       "canal": "instagram",
       "hora": "12:00",
-      "formato": "carrossel 3",
-      "gancho": "16-5 na tabela, 11-10 na conta",
-      "fato": "saldo +1,2 e 12-0 no clutch de apoio"
+      "formato": "carrossel 4 (capa azul, prejogo, Na Filadélfia, palpite)",
+      "gancho": "Embiid e LeBron voltam hoje contra o Grizzlies",
+      "fato": "pré-jogo e folga provável amanhã"
     },
     {
       "canal": "tiktok",
       "hora": "12:00",
-      "formato": "carrossel 3",
-      "gancho": "76ers 16-5, mas com saldo de time mediano",
-      "fato": "saldo +1,2"
+      "formato": "carrossel 4",
+      "gancho": "Onde assistir 76ers hoje",
+      "fato": "pré-jogo"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "13:30",
+      "formato": "cartaz",
+      "gancho": "16-5 x 15-6, duelo de topo",
+      "fato": "campanhas e desfalques do Memphis"
+    },
+    {
+      "canal": "instagram",
+      "hora": "15:00",
+      "formato": "reel (vitrine)",
+      "gancho": "Adivinha o craque do 76ers",
+      "fato": "Embiid 70 pontos, recorde do time"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete",
+      "gancho": "O 76ers deve poupar Embiid e LeBron amanhã",
+      "fato": "Levick: back-to-back, folga contra o Nuggets"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "vídeo (vitrine)",
+      "gancho": "Adivinha o craque do 76ers",
+      "fato": "Embiid 70 pontos"
     },
     {
       "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "número (história) / carrossel 2",
-      "gancho": "Wilt, o pivô que liderou a NBA em assistências",
-      "fato": "702 assistências em 1967-68"
+      "hora": "18:00",
+      "formato": "reel",
+      "gancho": "Duelo de topo na Filadélfia",
+      "fato": "16-5 x 15-6, Memphis perdeu para o Lakers"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "carrossel 2 (Você sabia?)",
-      "gancho": "Um pivô do 76ers foi quem mais deu assistências",
-      "fato": "Wilt 702"
+      "formato": "Adivinha quem é (vitrine)",
+      "gancho": "Adivinha o craque do 76ers",
+      "fato": "Embiid 70 pontos"
     },
     {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel",
-      "gancho": "Líder do Leste, mas com 3 dúvidas",
-      "fato": "Gina Mizell (Inquirer): titulares -4,1, pivô reserva, saúde"
+      "canal": "x",
+      "hora": "20:00",
+      "formato": "texto (aquecimento)",
+      "gancho": "Falta 1 hora: 76ers x Grizzlies",
+      "fato": "desfalques e palpite 116 x 109"
     },
     {
       "canal": "instagram story",
-      "hora": "20:30",
+      "hora": "20:00",
       "formato": "cartaz",
-      "gancho": "Amanhã, 21h: 76ers x Grizzlies, quanto termina?",
-      "fato": "palpite"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "reel (Na Filadélfia)",
-      "gancho": "Líder do Leste, mas com 3 dúvidas",
-      "fato": "Mizell"
+      "gancho": "Você poupava a dupla amanhã?",
+      "fato": "folga provável contra o Nuggets"
     }
   ],
   "fios": [
