@@ -1,0 +1,5 @@
+{"cenas": [
+ {"papel": "azul", "kicker": "76ers x Nuggets", "linhas": [["Maxey x Murray", "as", "amarelo", 260], ["duelo de cestinhas", "an", "creme", 190]]},
+ {"papel": "branco", "kicker": "Pontos por jogo", "linhas": [["Maxey 25,1", "as", "vermelho", 230], ["Murray 25,9", "an", "azul", 210]], "texto": "Murray acerta 44% de três."},
+ {"papel": "amarelo", "kicker": "Sua vez", "linhas": [["Quem faz mais?", "as", "vermelho", 250]], "texto": "A) Maxey B) Murray"}
+], "cta": true, "trilha": true, "estilo": "trap", "semente": 1202}
