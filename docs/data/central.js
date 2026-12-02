@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quarta, 02/12, às 08h05",
+ "atualizado": "quarta, 02/12, às 18h05",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h05."
+  "texto": "Ligado. Última rodada: radar, 18h05."
  },
  "campanha": "17 vitórias e 5 derrotas",
  "hoje": {
@@ -73,11 +73,22 @@ window.CENTRAL = {
     "linkTexto": "Ver o vídeo"
    },
    {
+    "tipo": "Notícia: Nick Nurse, treinador do mês no Leste",
+    "status": "agendado",
+    "quando": "18h20 no X; 21h no Instagram (carrossel de 2)",
+    "img": "img/hoje/manchete-nurse.png",
+    "arquivo": "manchete-nurse.png",
+    "x": "Nick Nurse, do 76ers, é o treinador do mês no Leste. 🏆\n\nNOTÍCIA: o prêmio cobre outubro e novembro, com 16-5 e 12-0 nos jogos decididos nos 5 minutos finais (Inquirer). É o primeiro dele no 76ers; no Raptors foram 3 (NBC Sports Philadelphia).\n\nMerecido?",
+    "ig": "Fecha com a foto de pergunta: O 17-5 é mérito de quem? A) Nick Nurse B) Maxey C) LeBron",
+    "obs": "Radar das 17h51. Fontes: Inquirer (Gina Mizell, 2/12: 16-5, 12-0 no clutch no período) e NBC Sports Philadelphia (Noah Levick, 2/12: primeiro pelo 76ers, 3 no Raptors; Oeste: Tuomas Iisalo, do Grizzlies). Instagram às 21h pelo intervalo de 90 minutos depois do reel das 19h30.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/manchete-nurse.png"
+   },
+   {
     "tipo": "Aquecimento no X",
     "status": "agendado",
     "quando": "20h no X",
-    "x": "Falta 1 hora: 76ers x Nuggets, 21h de Brasília.\n\nO líder do Leste (17-5) faz o segundo jogo em duas noites: Embiid e LeBron devem folgar (AP), e Brown e Wade estão fora (relatório da NBA). Palpite da Nação (opinião): 76ers 111 x 108.\n\nOs comentários ao vivo saem aqui.",
-    "obs": "Se o relatório de lesões confirmar ou mudar a folga da dupla, o radar corrige com edit_post."
+    "x": "Falta 1 hora: 76ers x Nuggets, 21h de Brasília.\n\nO líder do Leste (17-5) faz o segundo jogo em duas noites. Pelo relatório da NBA, Embiid, Brown, Wade e Barlow estão fora, e LeBron é improvável. Palpite da Nação (opinião): 76ers 111 x 108.\n\nOs comentários ao vivo saem aqui.",
+    "obs": "Corrigido pelo radar das 17h51 com o relatório oficial (PhillyVoice, Adam Aaronson; Inquirer, Gina Mizell): Embiid fora (fascite plantar, controle de carga), LeBron improvável (costas), Barlow fora (costas)."
    },
    {
     "tipo": "Stories: 2001 e quem é o cestinha hoje?",
@@ -85,7 +96,7 @@ window.CENTRAL = {
     "quando": "16h30 e 20h no story do Instagram",
     "img": "img/hoje/story-cestinha.png",
     "arquivo": "story-cestinha.png",
-    "obs": "Pergunta na arte e Responde aqui.",
+    "obs": "Pergunta na arte e Responde aqui. Atenção: o story das 20h cita Barlow, que saiu do jogo pelo relatório das 13h ET (costas). Ficou como está (o radar só corrige o aquecimento); se quiser, apague esse story no Buffer.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/story-cestinha.png"
    },
    {
@@ -109,17 +120,34 @@ window.CENTRAL = {
   "pontos": [
    "76ers 17-5, primeiro do Leste; virou sobre o Grizzlies na terça com 15 a 2 no fim (AP) e está 13-0 no clutch (Inquirer, NBC).",
    "Nuggets 11-8, oitavo do Oeste; perdeu as duas últimas, em Toronto e Detroit. Murray 25,9 pontos e 44% de três; Jokić 24,4 pontos, 11,1 rebotes e 8,8 assistências (Basketball-Reference).",
-   "Desfalques: Brown e Wade fora (posterior da coxa), Hukporti fora da temporada; Embiid e LeBron devem folgar no back-to-back (AP). Nuggets: Spencer Jones fora, Christian Braun dúvida (doença).",
+   "Desfalques (relatório oficial, 2/12): Embiid fora (fascite plantar), Brown e Wade fora (posterior da coxa), Barlow fora (costas), LeBron improvável (costas), Hukporti fora da temporada. Podem ganhar minutos Jabari Walker, Caldwell-Pope, Bona e Philon Jr. (Inquirer). Nuggets: Spencer Jones fora, Christian Braun dúvida (doença).",
    "Defesa do Nuggets: sofre 115,0 pontos e 14,1 bolas de três por jogo (Basketball-Reference, até 30/11). O 76ers fez 6 de 26 de três na terça.",
    "Banco: o do Grizzlies fez 40 a 13 na terça (Inquirer); Simons passou em branco em 20 minutos (NBC). Sexta tem Hawks, quartas da Copa, em Atlanta."
   ],
   "roteiro": [
-   "Começo: quem começa no lugar de Embiid e LeBron e quem marca Jokić.",
+   "Começo: quem começa sem Embiid, LeBron e Barlow, e quem marca Jokić.",
    "Meio do jogo: o banco depois dos 40 a 13 de terça.",
    "Terceiro quarto: bola de três contra a defesa que mais sofre.",
    "Clutch: 13-0 nos finais apertados."
   ],
-  "fontes": "AP (Gelston), Inquirer (Mizell), NBC Sports Philadelphia (Levick), Basketball-Reference, Yahoo, SI"
+  "fontes": [
+   {
+    "t": "PhillyVoice (Aaronson), lesões",
+    "u": "https://www.phillyvoice.com/sixers-vs-nuggets-injury-report-lebron-james-status-joel-embiid-vs-jokic-jaylen-brown-nuggets-nick-nurse-nba-rumors/"
+   },
+   {
+    "t": "Inquirer (Mizell), lesões",
+    "u": "https://www.inquirer.com/sixers/lebron-james-joel-embiid-playing-tonight-injury-report-nuggets-20261202.html"
+   },
+   {
+    "t": "AP (Gelston)",
+    "u": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html"
+   },
+   {
+    "t": "NBC Sports Philadelphia (Levick)",
+    "u": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-grizzlies-analysis-lebron-james-joel-embiid-tyrese-maxey/770971/"
+   }
+  ]
  },
  "jogos": [
   {
