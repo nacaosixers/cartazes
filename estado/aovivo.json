@@ -1,3 +1,1 @@
-{"jogo": "76ers x Grizzlies", "data": "2026-12-01", "inicio": "21:00", "comentarios": true,
- "conferido": "", "proximo": "bola", "url": 0,
- "placar": "", "saiu": {}, "fim": false, "notas": ["21:10 sessão avulsa do jogo aberta"]}
+{"jogo": "76ers x Grizzlies", "data": "2026-12-01", "inicio": "21:00", "comentarios": true, "conferido": "2026-12-01 21:10", "proximo": "bola", "url": 2, "placar": "", "saiu": {}, "fim": false, "notas": ["21:10 sessão avulsa do jogo aberta", "21:10 WebFetch dos endereços 1 e 2 travou pedindo permissão (PROVENANCE_REQUIRED); nova tentativa em 3 min"]}
