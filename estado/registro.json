@@ -125,6 +125,12 @@
    "data_jogo": "2026-11-28",
    "tiktok": "2026-11-29 13h45 (carrossel)",
    "carrossel": "2026-11-29 13h30 (X), 14h (Instagram)"
+  },
+  {
+   "jogo": "76ers 103 x 97 Grizzlies",
+   "data_jogo": "2026-12-01",
+   "tiktok": "2026-12-02 12h (carrossel)",
+   "carrossel": "2026-12-02 11h30"
   }
  ],
  "noticias": [
@@ -391,6 +397,30 @@
    "titulo": "Matt Murphy (sixers.com, 1/12): estreia do uniforme preto Specter Edition (também 12/12 e 17/12); 60º duelo, uma vitória para empatar a série histórica; lesões sem mudança",
    "data": "2026-12-01",
    "status": "usado (X 13h10, Instagram 13h30)"
+  },
+  {
+   "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html",
+   "titulo": "AP (Dan Gelston): 76ers 103 x 97 Grizzlies, 15 a 2 no fim; back-to-back praticamente descarta Embiid e LeBron contra o Nuggets",
+   "data": "2026-12-02",
+   "status": "usado (Raio-X, pré-jogo, aquecimento)"
+  },
+  {
+   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-grizzlies-analysis-lebron-james-joel-embiid-tyrese-maxey/770971/",
+   "titulo": "Noah Levick: observações do Grizzlies, 13-0 no clutch, Barlow 16, Simons 0 em 20 minutos",
+   "data": "2026-12-02",
+   "status": "usado (Raio-X)"
+  },
+  {
+   "url": "https://inquirer.com/sixers/sixers-grizzlies-score-highlights-lebron-james-tyrese-maxey-20261201.html",
+   "titulo": "Gina Mizell: 13-0 no clutch, banco 40 a 13",
+   "data": "2026-12-02",
+   "status": "usado (Raio-X)"
+  },
+  {
+   "url": "https://sports.yahoo.com/nba/articles/sixers-ultimate-goals-far-more-144358536.html",
+   "titulo": "Paul Hudrick (Liberty Ballers): metas do time importam mais que Embiid x Jokic",
+   "data": "2026-12-02",
+   "status": "usado (Na Filadélfia)"
   }
  ],
  "curiosidades": [
@@ -469,6 +499,10 @@
   {
    "tema": "Adivinha quem é: Joel Embiid (70 pontos em 22/1/2024, recorde do 76ers; MVP 2022-23 com 33,1)",
    "data": "2026-12-01"
+  },
+  {
+   "tema": "2001: 25 anos: Iverson 48 pontos no jogo 1 da final, 107 x 101 Lakers na prorrogação",
+   "data": "2026-12-02"
   }
  ],
  "reels": [
@@ -575,6 +609,10 @@
   {
    "tema": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6",
    "data": "2026-12-01"
+  },
+  {
+   "tema": "Duelo da noite: Maxey 25,1 x Murray 25,9",
+   "data": "2026-12-02"
   }
  ],
  "prejogos": [
@@ -617,6 +655,11 @@
    "jogo": "76ers x Grizzlies",
    "data": "2026-12-01",
    "publicado": "X, Instagram e TikTok 12h"
+  },
+  {
+   "jogo": "76ers x Nuggets",
+   "data": "2026-12-02",
+   "publicado": "X e Instagram 14h, TikTok 17h"
   }
  ],
  "posjogo": [
@@ -904,6 +947,21 @@
    "formato": "Adivinha quem é",
    "tema": "Joel Embiid, 70 pontos (vitrine)",
    "data": "2026-12-01"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Raio-X Grizzlies: 15 a 2, banco 40 a 13, Barlow 16",
+   "data": "2026-12-02"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Pré-jogo 76ers x Nuggets: prejogo, comparativo, Hudrick, palpite",
+   "data": "2026-12-02"
+  },
+  {
+   "formato": "Reel",
+   "tema": "Duelo Maxey x Murray",
+   "data": "2026-12-02"
   }
  ],
  "agendas": [
@@ -1056,6 +1114,11 @@
    "estilo": "drumline",
    "video": "reel-topo.mp4",
    "data": "2026-12-01"
+  },
+  {
+   "estilo": "trap",
+   "video": "reel-duelo.mp4",
+   "data": "2026-12-02"
   }
  ],
  "fatos": [
@@ -1518,10 +1581,45 @@
    "fato": "estreia do uniforme preto Specter Edition",
    "canal": "instagram",
    "data": "2026-12-01"
+  },
+  {
+   "fato": "Raio-X Grizzlies: 15 a 2 nos 6 minutos finais (Memphis 4min06 sem cesta), banco 40 a 13, Barlow 16 e 3 roubos",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "2001: Iverson 48 no jogo 1 da final, 76ers 107 x 101 Lakers na prorrogação",
+   "canal": "x, instagram story",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "Pré-jogo Nuggets: 21h, NBA League Pass, back-to-back, Embiid e LeBron devem folgar (AP), Brown e Wade fora",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "Na Filadélfia: Hudrick (Liberty Ballers), Embiid não foge do Jokic; quinteto completo em 8 de 21 jogos",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "Comparativo: Nuggets sofre 115,0 pontos e 14,1 bolas de três por jogo (B-Ref até 30/11)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "Duelo Maxey 25,1 x Murray 25,9",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-02"
+  },
+  {
+   "fato": "Stories: você viu a final de 2001? e quem é o cestinha hoje?",
+   "canal": "instagram story",
+   "data": "2026-12-02"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-02 07:53 em andamento",
+  "manha": "2026-12-02 08:08 feito (15 posts agendados: X 11h30 Raio-X, 13h 2001, 14h pré-jogo, 15h30 Na Filadélfia Hudrick, 16h30 comparativo, 19h30 reel Maxey x Murray, 20h aquecimento; Instagram 11h30 carrossel Raio-X, 14h carrossel pré-jogo, 19h30 reel, stories 16h30 e 20h; TikTok 12h carrossel Raio-X, 17h carrossel pré-jogo, 19h30 reel). Sem item de promoção (houve ontem). Relatório de lesões do Nuggets ainda sem Embiid e LeBron: radar confere o aquecimento.",
   "radar": "2026-12-01 17:58 feito (turno das 17h51; sem novidade: relatório de lesões do 76ers igual ao da manhã, escalação ainda não publicada; canais conectados; nada agendado)",
   "posjogo": "2026-12-01 23:25 feito pelo Claude na conversa (76ers 103 x 97 Grizzlies): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-01: a sessão nova (tarefa avulsa das 21h08) abriu na hora, mas o WebFetch na ESPN travou pedindo permissão em 5 de 6 tentativas (PROVENANCE_REQUIRED, mesmo com os endereços no prompt) e nada saiu até 21h46. A conversa assumiu às 21h48 com fetch_sports_data e fez 6 comentários e o placar. Despertadores da sessão nova desligados. 02/12 (Nuggets): a rodada do dia abre a sessão do jogo; a conversa confere às 21h12 e assume se a bola ao alto não tiver saído.",
@@ -1531,102 +1629,102 @@
  "plano": [
   {
    "canal": "x",
-   "hora": "12:00",
-   "formato": "pré-jogo, 2 imagens",
-   "gancho": "Hoje tem 76ers x Grizzlies, 21h de Brasília",
-   "fato": "Embiid e LeBron voltam; Brown e Wade fora"
+   "hora": "11:30",
+   "formato": "Raio-X (4 imagens, capa amarela)",
+   "gancho": "Raio-X do 76ers 103 x 97 Grizzlies",
+   "fato": "15 a 2, banco 40 a 13, Barlow 16"
   },
   {
    "canal": "instagram",
-   "hora": "12:00",
-   "formato": "carrossel 4 (capa azul, prejogo, Na Filadélfia, palpite)",
-   "gancho": "Embiid e LeBron voltam hoje contra o Grizzlies",
-   "fato": "pré-jogo e folga provável amanhã"
+   "hora": "11:30",
+   "formato": "carrossel 5 (capa azul)",
+   "gancho": "Raio-X do 76ers 103 x 97 Grizzlies: a virada em 3 números",
+   "fato": "15 a 2, banco 40 a 13, Barlow 16"
   },
   {
    "canal": "tiktok",
    "hora": "12:00",
-   "formato": "carrossel 4",
-   "gancho": "Onde assistir 76ers hoje",
-   "fato": "pré-jogo"
+   "formato": "carrossel 4 (capa azul)",
+   "gancho": "Resultado 76ers hoje: a virada em 3 números",
+   "fato": "15 a 2, banco 40 a 13, Barlow 16"
   },
   {
-   "canal": "instagram story",
-   "hora": "13:30",
-   "formato": "cartaz",
-   "gancho": "16-5 x 15-6, duelo de topo",
-   "fato": "campanhas e desfalques do Memphis"
+   "canal": "x",
+   "hora": "13:00",
+   "formato": "numero azul",
+   "gancho": "2001: 25 anos",
+   "fato": "Iverson 48 no jogo 1 da final"
+  },
+  {
+   "canal": "x",
+   "hora": "14:00",
+   "formato": "prejogo",
+   "gancho": "Hoje tem 76ers x Nuggets",
+   "fato": "back-to-back, dupla deve folgar"
   },
   {
    "canal": "instagram",
-   "hora": "15:00",
-   "formato": "reel (vitrine)",
-   "gancho": "Adivinha o craque do 76ers",
-   "fato": "Embiid 70 pontos, recorde do time"
+   "hora": "14:00",
+   "formato": "carrossel 4 (prejogo, manchete, comparativo, palpite)",
+   "gancho": "Hoje tem 76ers x Nuggets",
+   "fato": "back-to-back, Hudrick, defesa do Nuggets"
   },
   {
    "canal": "x",
    "hora": "15:30",
-   "formato": "manchete",
-   "gancho": "O 76ers deve poupar Embiid e LeBron amanhã",
-   "fato": "Levick: back-to-back, folga contra o Nuggets"
+   "formato": "manchete Opinião",
+   "gancho": "Embiid foge do Jokić? Na Filadélfia, a resposta é não",
+   "fato": "Hudrick, quinteto 8 de 21"
   },
   {
    "canal": "x",
    "hora": "16:30",
-   "formato": "vídeo (vitrine)",
-   "gancho": "Adivinha o craque do 76ers",
-   "fato": "Embiid 70 pontos"
+   "formato": "comparativo",
+   "gancho": "O Nuggets sofre 14,1 bolas de três por jogo",
+   "fato": "defesa do Nuggets x 6 de 26"
   },
   {
-   "canal": "x, instagram",
-   "hora": "18:00",
-   "formato": "reel",
-   "gancho": "Duelo de topo na Filadélfia",
-   "fato": "16-5 x 15-6, Memphis perdeu para o Lakers"
+   "canal": "instagram story",
+   "hora": "16:30",
+   "formato": "numero azul",
+   "gancho": "Você viu essa final ao vivo?",
+   "fato": "Iverson 48"
   },
   {
    "canal": "tiktok",
-   "hora": "18:00",
-   "formato": "Adivinha quem é (vitrine)",
-   "gancho": "Adivinha o craque do 76ers",
-   "fato": "Embiid 70 pontos"
+   "hora": "17:00",
+   "formato": "carrossel 4 (prejogo amarelo)",
+   "gancho": "Onde assistir 76ers hoje",
+   "fato": "21h, League Pass, dupla deve folgar"
+  },
+  {
+   "canal": "x, instagram, tiktok",
+   "hora": "19:30",
+   "formato": "reel (gancho azul, trap)",
+   "gancho": "Maxey x Murray, duelo de cestinhas",
+   "fato": "25,1 x 25,9"
   },
   {
    "canal": "x",
    "hora": "20:00",
    "formato": "texto (aquecimento)",
-   "gancho": "Falta 1 hora: 76ers x Grizzlies",
-   "fato": "desfalques e palpite 116 x 109"
+   "gancho": "Falta 1 hora: 76ers x Nuggets",
+   "fato": "dupla deve folgar, palpite 111 x 108"
   },
   {
    "canal": "instagram story",
    "hora": "20:00",
-   "formato": "cartaz",
-   "gancho": "Você poupava a dupla amanhã?",
-   "fato": "folga provável contra o Nuggets"
-  },
-  {
-   "canal": "x",
-   "hora": "13:10",
-   "formato": "manchete",
-   "gancho": "O 76ers estreia hoje um uniforme preto",
-   "fato": "Specter Edition, Nike, 3 jogos em dezembro"
-  },
-  {
-   "canal": "instagram",
-   "hora": "13:30",
-   "formato": "carrossel 3 (capa amarela, manchete, pergunta azul)",
-   "gancho": "O 76ers estreia hoje um uniforme preto",
-   "fato": "Specter Edition, Nike, 3 jogos em dezembro"
+   "formato": "cartaz amarelo",
+   "gancho": "Quem é o cestinha hoje?",
+   "fato": "Maxey, Edgecombe ou Barlow"
   }
  ],
  "fios": [
   {
    "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-   "valor": "12-0, três vitórias a mais que qualquer time; 50% de quadra e 52% de três, 4 erros no total",
-   "ate": "até 29/11 (Inquirer, Gina Mizell, 30/11)",
-   "fonte": "Inquirer (Gina Mizell, 30/11) e ESPN (Kris Rhim, 21/11)",
+   "valor": "13-0, melhor da NBA",
+   "ate": "jogo de 1/12 (Grizzlies)",
+   "fonte": "Inquirer (Gina Mizell) e NBC Sports Philadelphia (Noah Levick), 1/12",
    "ultimo_post": "10-0, em 17/11; o 12-0 entrou como apoio no número do dia de 30/11",
    "proximo_marco": "15-0 ou recorde; 11-0 não sai"
   },

@@ -1,99 +1,98 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 01/12, às 12h58",
+ "atualizado": "quarta, 02/12, às 08h05",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h58."
+  "texto": "Ligado. Última rodada: manhã, 08h05."
  },
- "campanha": "16 vitórias e 5 derrotas",
+ "campanha": "17 vitórias e 5 derrotas",
  "hoje": {
-  "data": "Terça, 01/12",
-  "resumo": "Dia de jogo: 76ers x Grizzlies às 21h, com Embiid e LeBron de volta e Brown fora. Pré-jogo, Na Filadélfia (folga da dupla amanhã), vitrine Adivinha quem é (Embiid) e o reel do duelo de topo. No radar: a estreia do uniforme preto Specter Edition.",
+  "data": "Quarta, 02/12",
+  "resumo": "Dia seguinte à virada sobre o Grizzlies e dia de jogo: 76ers x Nuggets às 21h, segundo jogo em duas noites, com Embiid e LeBron devendo folgar (AP). Raio-X, 2001: 25 anos (Iverson 48 no jogo 1 da final), pré-jogo, Na Filadélfia (Hudrick), comparativo e o duelo Maxey x Murray.",
   "itens": [
    {
-    "tipo": "Pré-jogo: 76ers x Grizzlies, 21h",
+    "tipo": "Raio-X: 76ers 103 x 97 Grizzlies",
     "status": "agendado",
-    "quando": "12h no X (2 imagens), no Instagram (carrossel de 4 com Na Filadélfia e palpite) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/capa-voltam.png",
-    "arquivo": "capa-voltam.png",
-    "x": "Hoje tem 76ers x Grizzlies, 21h de Brasília, na Filadélfia. 🏀\n\nEmbiid e LeBron voltam depois de folgar em Houston. Jaylen Brown (coxa) e Dean Wade seguem fora, segundo o relatório de lesões da NBA. É 16-5 contra 15-6.\n\nQuanto termina?",
-    "obs": "Relatório de lesões da NBA de 30/11 (via PhillyVoice e Heavy): Brown e Wade fora, Barlow provável, Embiid e LeBron fora da lista. 19h ET (ClutchPoints). Onde assistir no Brasil sem confirmação: NBA League Pass.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/prejogo-grizzlies.png"
+    "quando": "11h30 no X (4 imagens) e no Instagram (carrossel de 5); 12h no TikTok (carrossel de 4)",
+    "img": "img/hoje/capa-raiox.png",
+    "arquivo": "capa-raiox.png",
+    "x": "Raio-X do 76ers 103 x 97 Grizzlies: a virada veio de 15 a 2 nos últimos 6 minutos, e o Memphis não acertou um arremesso nos 4 finais (AP).\n\nO banco perdeu de 40 a 13 (Inquirer), e Dominick Barlow fez 16 no segundo jogo como titular.\n\nQuem foi o melhor?",
+    "obs": "Fontes: AP (Dan Gelston, 15 a 2 e 4min06 sem cesta do Memphis), Inquirer (Gina Mizell, banco 40 a 13, clutch 13-0), NBC Sports Philadelphia (Noah Levick, Barlow 16 e 3 roubos, Maxey errou os 5 primeiros), Bleacher Report (garrafão 60 a 40). Embiid: 8 assistências na NBC, 9 no Bleacher Report; o número ficou fora. Clutch 13-0 não entrou (um a mais não é marco; o próximo é 15-0).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/capa-raiox.png"
    },
    {
-    "tipo": "Na Filadélfia: Embiid e LeBron devem folgar amanhã",
+    "tipo": "2001: 25 anos: Iverson 48 no jogo 1 da final",
     "status": "agendado",
-    "quando": "15h30 no X; no Instagram e no TikTok dentro do carrossel das 12h",
-    "img": "img/hoje/manchete-levick-b2b.png",
-    "arquivo": "manchete-levick-b2b.png",
-    "x": "O 76ers deve poupar Embiid e LeBron amanhã, contra o Nuggets. 🗞️\n\nSegundo Noah Levick, da NBC Sports Philadelphia, a dupla joga hoje e deve folgar na quarta: são dois jogos em duas noites. Nick Nurse quer \"muito mais jogos com todos juntos\".\n\nVocê poupava?",
-    "obs": "Noah Levick, NBC Sports Philadelphia, 30/11 (Nurse sobre os back-to-backs; time 2-2 no segundo jogo de back-to-back). Adam Aaronson, PhillyVoice: a dupla ainda não jogou dias seguidos na temporada.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/manchete-levick-b2b.png"
+    "quando": "13h no X; story do Instagram às 16h30",
+    "img": "img/hoje/numero-2001.png",
+    "arquivo": "numero-2001.png",
+    "x": "2001: 25 anos. 🏀\n\nNo jogo 1 da final de 2001, Allen Iverson fez 48 pontos e o 76ers bateu o Lakers de Shaq e Kobe por 107 a 101, na prorrogação, em Los Angeles (NBA.com e ESPN).\n\nVocê viu esse jogo?",
+    "obs": "Duas fontes: NBA.com (107 x 101, prorrogação, 48) e ESPN de 7/6/2001 (o mesmo placar; o Lakers vinha de 11 vitórias nos playoffs).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/numero-2001.png"
    },
    {
-    "tipo": "Notícia: o 76ers estreia uniforme preto hoje (Specter Edition)",
+    "tipo": "Pré-jogo: 76ers x Nuggets, 21h",
     "status": "agendado",
-    "quando": "13h10 no X; 13h30 no Instagram (carrossel de 3)",
-    "img": "img/hoje/capa-specter.png",
-    "arquivo": "capa-specter.png",
-    "x": "O 76ers estreia hoje um uniforme preto, contra o Grizzlies. 🏀\n\nÉ o Specter Edition, linha nova da Nike feita para 8 times tradicionais da NBA, segundo o site do 76ers. A camisa volta em 12/12 (Magic) e 17/12 (Mavericks).\n\nPreto ou Hardwood Classic?",
-    "ig": "Carrossel: capa amarela, manchete e pergunta A) Preto Specter Edition B) Hardwood Classic.",
-    "obs": "Fonte: Matt Murphy, sixers.com, 1/12 8h52 (horário do leste dos EUA). Relatório de lesões sem mudança desde a manhã (Brown e Wade fora, Barlow provável): aquecimento das 20h mantido.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/manchete-specter.png"
+    "quando": "14h no X e no Instagram (carrossel de 4 com Na Filadélfia, comparativo e palpite); 17h no TikTok (carrossel de 4)",
+    "img": "img/hoje/prejogo-nuggets.png",
+    "arquivo": "prejogo-nuggets.png",
+    "x": "Hoje tem 76ers x Nuggets, 21h de Brasília, na Filadélfia. 🏀\n\nÉ o segundo jogo em duas noites: Embiid e LeBron devem folgar, segundo a AP, e Jaylen Brown e Dean Wade estão fora pelo relatório da NBA. Do outro lado, Jokić.\n\nQuanto termina?",
+    "obs": "19h ET (Inquirer, SI). Relatório para o Nuggets ainda sem Embiid e LeBron às 8h; a AP diz que o back-to-back \"praticamente descarta\" os dois. Se o relatório confirmar ou mudar, o radar corrige o aquecimento. Onde assistir no Brasil sem confirmação: NBA League Pass.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/prejogo-nuggets.png"
    },
    {
-    "tipo": "Vitrine da terça: Adivinha quem é (Joel Embiid, 70 pontos)",
+    "tipo": "Na Filadélfia: Embiid não foge do Jokic (opinião, Paul Hudrick)",
     "status": "agendado",
-    "quando": "15h no Instagram (Reel), 16h30 no X, 18h no TikTok",
-    "img": "img/hoje/reel-vitrine-embiid.png",
-    "arquivo": "reel-vitrine-embiid.png",
-    "x": "Adivinha o craque do 76ers. 🏀\n\nUma pista: 70 pontos num jogo, o recorde do time. Acertou antes de ver o fim?",
-    "obs": "Duas fontes: NBA.com/sixers (70 pontos contra o Spurs em 22/1/2024, recorde que era de Wilt com 68; MVP 2022-23 com 33,1) e Inquirer. 13,3 s, trilha pop, capa_ms 500, gancho amarelo.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/reel-vitrine-embiid.mp4",
-    "linkTexto": "Ver o vídeo"
+    "quando": "15h30 no X; no Instagram e no TikTok dentro do carrossel do pré-jogo",
+    "img": "img/hoje/manchete-hudrick.png",
+    "arquivo": "manchete-hudrick.png",
+    "x": "Embiid foge do Jokić? Na Filadélfia, a resposta é não. 🗞️\n\nOPINIÃO: Paul Hudrick, do Liberty Ballers, diz que Embiid folga em jogos seguidos pelo histórico de lesões. O quinteto titular completo jogou só 8 de 21 jogos, e o foco é o título.\n\nConcorda?",
+    "obs": "Paul Hudrick, Liberty Ballers (SB Nation, via Yahoo), 1/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/manchete-hudrick.png"
    },
    {
-    "tipo": "Reel do dia de jogo: duelo de topo (16-5 x 15-6)",
+    "tipo": "O confronto em números: 76ers x Nuggets",
     "status": "agendado",
-    "quando": "18h no X e no Instagram (Reel)",
-    "img": "img/hoje/reel-topo.png",
-    "arquivo": "reel-topo.png",
-    "x": "Duelo de topo na Filadélfia: 76ers 16-5 x Grizzlies 15-6. 🔥\n\nMemphis vinha de 3 vitórias seguidas até perder para o Lakers no domingo e chega sem Zach Edey e Cameron Boozer (PhillyVoice). É hoje, 21h de Brasília.\n\nQuem decide?",
-    "ig": "Convite do dia: \"Manda para o amigo que vai ver o jogo com você.\" Fecha com A) Embiid B) LeBron C) Maxey.",
-    "obs": "Grizzlies 15-6 depois de Lakers 103 x 95 (site do Grizzlies, 29/11), que encerrou 3 vitórias seguidas. Edey, Boozer, Jerami Grant e Scotty Pippen Jr. fora (PhillyVoice). 13,1 s, trilha drumline, gancho azul.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/reel-topo.mp4",
+    "quando": "16h30 no X; no carrossel do pré-jogo no Instagram e no TikTok",
+    "img": "img/hoje/comparativo-nuggets.png",
+    "arquivo": "comparativo-nuggets.png",
+    "x": "O Nuggets sofre 14,1 bolas de três por jogo, mais que a média da NBA (13,4). 📊\n\nO 76ers acertou só 6 de 26 contra o Grizzlies. Hoje é a chance de calibrar a mira: os números são do Basketball-Reference, até 30/11.\n\nVai cair hoje?",
+    "obs": "Basketball-Reference, página da temporada (revisada em 1/12, antes do jogo de terça).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/comparativo-nuggets.png"
+   },
+   {
+    "tipo": "Reel do dia de jogo: Maxey x Murray",
+    "status": "agendado",
+    "quando": "19h30 no X, no Instagram (Reel) e no TikTok",
+    "img": "img/hoje/reel-duelo.png",
+    "arquivo": "reel-duelo.png",
+    "x": "Maxey x Murray, o duelo de cestinhas de hoje. 🔥\n\nTyrese Maxey tem 25,1 pontos por jogo; Jamal Murray, 25,9, com 44% de três (Basketball-Reference e SI). 76ers x Nuggets, 21h de Brasília.\n\nQuem faz mais?",
+    "ig": "Convite do dia: \"Manda para o amigo que acha que o Maxey não é estrela.\" Fecha com A) Maxey B) Murray.",
+    "obs": "Maxey 24,9 em 20 jogos no Basketball-Reference antes dos 29 de terça, 25,1 no SI depois; Murray 25,9 e 44% nos dois. 12,3 s, trilha trap, gancho azul, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/reel-duelo.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
     "tipo": "Aquecimento no X",
     "status": "agendado",
     "quando": "20h no X",
-    "x": "Falta 1 hora: 76ers x Grizzlies, 21h de Brasília.\n\nO líder do Leste (16-5) tem Embiid e LeBron de volta; Jaylen Brown e Dean Wade estão fora, segundo o relatório de lesões da NBA. Palpite da Nação (opinião): 76ers 116 x 109.\n\nOs comentários ao vivo saem aqui.",
-    "obs": "Palpite da Nação marcado como opinião. Se o relatório de lesões mudar à tarde, o radar corrige com edit_post."
+    "x": "Falta 1 hora: 76ers x Nuggets, 21h de Brasília.\n\nO líder do Leste (17-5) faz o segundo jogo em duas noites: Embiid e LeBron devem folgar (AP), e Brown e Wade estão fora (relatório da NBA). Palpite da Nação (opinião): 76ers 111 x 108.\n\nOs comentários ao vivo saem aqui.",
+    "obs": "Se o relatório de lesões confirmar ou mudar a folga da dupla, o radar corrige com edit_post."
    },
    {
-    "tipo": "Stories: duelo de topo e você poupava a dupla?",
+    "tipo": "Stories: 2001 e quem é o cestinha hoje?",
     "status": "agendado",
-    "quando": "13h30 e 20h no story do Instagram",
-    "img": "img/hoje/story-topo.png",
-    "arquivo": "story-topo.png",
+    "quando": "16h30 e 20h no story do Instagram",
+    "img": "img/hoje/story-cestinha.png",
+    "arquivo": "story-cestinha.png",
     "obs": "Pergunta na arte e Responde aqui.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/story-topo.png"
-   },
-   {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, entre 18h30 e 20h",
-    "img": "img/hoje/reel-vitrine-embiid.png",
-    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: 1) vitrine Adivinha quem é, Embiid (sai às 18h); 2) carrossel 16-5 na tabela, 11-10 na conta (30/11, 2,39 s assistidos em média, 69 visualizações); 3) carrossel da agenda da semana (29/11, 3 curtidas e 2 compartilhamentos). Por quê: o vitrine não envelhece e o carrossel do saldo foi o que mais segurou gente nas últimas 48 horas. Sem vídeo de jogo nas últimas 24 horas.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-01/reel-vitrine-embiid.mp4",
-    "linkTexto": "Ver o vídeo"
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-02/story-cestinha.png"
    },
    {
     "tipo": "Ao vivo e pós-jogo",
     "status": "agendado",
     "quando": "hoje, a partir das 21h",
-    "obs": "76ers x Grizzlies está em aovivo_agenda (comentários no X e placar logo depois do fim, pela conversa do Claude)."
+    "obs": "A rodada do dia do ao vivo (10h47) abre a sessão do jogo; comentários no X e placar logo depois do fim."
    },
    {
     "tipo": "Seguidores",
@@ -104,36 +103,30 @@ window.CENTRAL = {
   ]
  },
  "cola": {
-  "jogo": "76ers x Grizzlies",
-  "quando": "Hoje, terça 1/12, 21h de Brasília, na Filadélfia (Xfinity Mobile Arena)",
+  "jogo": "76ers x Nuggets",
+  "quando": "Hoje, quarta 2/12, 21h de Brasília (19h ET), na Filadélfia (Xfinity Mobile Arena)",
   "onde": "NBA League Pass",
   "pontos": [
-   "76ers 16-5, primeiro do Leste; perdeu a última, 131 x 93 em Houston, sem LeBron, Embiid e Brown (AP).",
-   "Grizzlies 15-6; perdeu para o Lakers por 103 x 95 no domingo, que encerrou 3 vitórias seguidas (site do Grizzlies). Coward 16 pontos e 13 rebotes; Doncic fez 38.",
-   "Desfalques: Brown (posterior da coxa esquerda) e Wade fora, Barlow provável (NBA). Memphis sem Edey, Boozer, Jerami Grant e Scotty Pippen Jr. (PhillyVoice). Técnico do Memphis: Tuomas Iisalo.",
-   "Reencontro: Kentavious Caldwell-Pope (titular em Houston, 6 de 7) e Rayan Rupert vieram do Memphis (Wikipedia, transações).",
-   "Back-to-back: Nuggets amanhã, 21h, na Filadélfia; Embiid e LeBron devem folgar (Levick, NBC Sports Philadelphia). 76ers 2-2 no segundo jogo de back-to-back."
+   "76ers 17-5, primeiro do Leste; virou sobre o Grizzlies na terça com 15 a 2 no fim (AP) e está 13-0 no clutch (Inquirer, NBC).",
+   "Nuggets 11-8, oitavo do Oeste; perdeu as duas últimas, em Toronto e Detroit. Murray 25,9 pontos e 44% de três; Jokić 24,4 pontos, 11,1 rebotes e 8,8 assistências (Basketball-Reference).",
+   "Desfalques: Brown e Wade fora (posterior da coxa), Hukporti fora da temporada; Embiid e LeBron devem folgar no back-to-back (AP). Nuggets: Spencer Jones fora, Christian Braun dúvida (doença).",
+   "Defesa do Nuggets: sofre 115,0 pontos e 14,1 bolas de três por jogo (Basketball-Reference, até 30/11). O 76ers fez 6 de 26 de três na terça.",
+   "Banco: o do Grizzlies fez 40 a 13 na terça (Inquirer); Simons passou em branco em 20 minutos (NBC). Sexta tem Hawks, quartas da Copa, em Atlanta."
   ],
   "roteiro": [
-   "Começo: Embiid e LeBron juntos de novo; quem assume o lugar de Brown.",
-   "Meio do jogo: duelo no garrafão sem Edey do lado deles.",
-   "Terceiro quarto: o time que segura a diferença.",
-   "Clutch: 12-0 nos finais apertados (Inquirer, 30/11)."
+   "Começo: quem começa no lugar de Embiid e LeBron e quem marca Jokić.",
+   "Meio do jogo: o banco depois dos 40 a 13 de terça.",
+   "Terceiro quarto: bola de três contra a defesa que mais sofre.",
+   "Clutch: 13-0 nos finais apertados."
   ],
-  "fontes": "PhillyVoice (Aaronson), NBC Sports Philadelphia (Levick), grizzlies.com, ClutchPoints, Heavy"
+  "fontes": "AP (Gelston), Inquirer (Mizell), NBC Sports Philadelphia (Levick), Basketball-Reference, Yahoo, SI"
  },
  "jogos": [
-  {
-   "d": "TER 01/12",
-   "j": "76ers x Grizzlies",
-   "h": "21h",
-   "o": "Na Filadélfia, NBA League Pass"
-  },
   {
    "d": "QUA 02/12",
    "j": "76ers x Nuggets",
    "h": "21h",
-   "o": "Na Filadélfia"
+   "o": "Na Filadélfia, NBA League Pass"
   },
   {
    "d": "SEX 04/12",
