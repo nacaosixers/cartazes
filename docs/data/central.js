@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 03/12, às 12h57",
+ "atualizado": "quinta, 03/12, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h57."
+  "texto": "Ligado. Última rodada: radar, 17h58."
  },
  "campanha": "18 vitórias e 5 derrotas",
  "hoje": {
   "data": "Quinta, 03/12",
-  "resumo": "Dia seguinte ao 76ers 119 x 103 Nuggets, vitória sem LeBron, Embiid e Brown. Sem jogo hoje: Raio-X, número do dia (Justin Edwards), reel do garrafão (Bona e Tacko Fall) e Adivinha quem é no TikTok; o radar pôs a frase do Maxey sobre a briga com Gordon. Sexta tem Hawks, quartas da Copa NBA.",
+  "resumo": "Dia seguinte ao 76ers 119 x 103 Nuggets, vitória sem LeBron, Embiid e Brown. Sem jogo hoje: Raio-X, número do dia (Justin Edwards), reel do garrafão (Bona e Tacko Fall) e Adivinha quem é no TikTok; o radar pôs a frase do Maxey sobre a briga com Gordon e, às 17h51, a queda nos rankings semanais apesar do 18-5. Sexta tem Hawks, quartas da Copa NBA.",
   "itens": [
    {
     "tipo": "Raio-X: 76ers 119 x 103 Nuggets",
@@ -41,6 +41,16 @@ window.CENTRAL = {
     "x": "14 pontos de Justin Edwards contra o Nuggets. 📊\n\nSegundo Ky Carlin, do Sixers Wire, ele chegou ao jogo com média de 1,8 e tinha passado pela G League, a liga de desenvolvimento, para recuperar a confiança. Fez 11 logo na primeira vez que entrou.\n\nMerece mais minutos?",
     "obs": "Sixers Wire (Ky Carlin, via Yahoo, 3/12): média de 1,8, passagem pela G League, 11 na primeira entrada, frase de Nick Nurse. 14 pontos confirmados no Bleacher Report e no SI. A média de 1,8 tem uma fonte só, por isso vai creditada.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-03/numero-edwards.png"
+   },
+   {
+    "tipo": "Na Filadélfia: 18-5 e caindo nos rankings",
+    "status": "agendado",
+    "quando": "18h12 no X (Instagram com feed e stories cheios hoje)",
+    "img": "img/hoje/manchete-rankings.png",
+    "arquivo": "manchete-rankings.png",
+    "x": "76ers tem 18-5, empatado na melhor campanha da NBA, e mesmo assim caiu nas listas semanais dos melhores times. 📉\n\nSegundo Mike Livingston, do Inquirer: ESPN 3º para 4º, NBC 4º para 5º, NBA.com 3º para 6º. A ESPN culpa o rebote de ataque, o pior da liga.\n\nExagero?",
+    "obs": "Radar das 17h51. Fonte: Mike Livingston, Inquirer (3/12, 13h17 de Nova York): ESPN (Kris Rhim) 4º, CBS (Brad Botkin) 5º, NBC (Kurt Helin) 5º, Yahoo (Kevin O'Connor) 5º, NBA.com (John Schuhmann) 6º. A festa dos 30 anos do tênis Question, de Iverson, foi para a fila (2001: 25 anos, quarta 9/12).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-03/manchete-rankings.png"
    },
    {
     "tipo": "Reel: sem Embiid, quem segurou o garrafão?",

@@ -469,6 +469,18 @@
    "titulo": "Gina Mizell: reservas (Fall, Edwards, Bona) no Nuggets",
    "data": "2026-12-03",
    "status": "descartado (já coberto pelo número do dia e pelo reel do garrafão)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/nba-power-rankings-sixers-eastern-conference-standings-20261203.html",
+   "titulo": "Mike Livingston: 18-5, empatado na melhor campanha, mas caindo nos power rankings (ESPN 3-4, NBC 4-5, NBA.com 3-6, CBS 5)",
+   "data": "2026-12-03",
+   "status": "usado (radar 17h51: X 18h12)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
+   "titulo": "Ariel Simpson: festa dos 30 anos do tênis Question, de Allen Iverson, na Filadélfia",
+   "data": "2026-12-03",
+   "status": "na fila (2001: 25 anos)"
   }
  ],
  "curiosidades": [
@@ -1746,11 +1758,16 @@
    "fato": "Maxey bravo: briga com Gordon por Edwards, técnicas, virada no 1º quarto (Inquirer)",
    "canal": "instagram",
    "data": "2026-12-03"
+  },
+  {
+   "fato": "Power rankings: 18-5 e caindo (ESPN 4º, NBC 5º, NBA.com 6º), Inquirer",
+   "canal": "x",
+   "data": "2026-12-03"
   }
  ],
  "rodadas": {
   "manha": "2026-12-03 08:12 feito (12 posts e 2 stories agendados: X 12h Raio-X, 16h número Edwards, 19h30 reel garrafão; Instagram 12h carrossel Raio-X, 16h carrossel Edwards, 19h30 reel, stories 11h e 20h30; TikTok 12h carrossel Raio-X, 17h carrossel Edwards (dentro das 18h do fim do jogo), 21h30 Adivinha Edgecombe). Item de promoção na central. Sem notícia nova na varredura; Hawks na sexta fica para a manhã de amanhã.",
-  "radar": "2026-12-03 17:52 em andamento (turno das 17h51)",
+  "radar": "2026-12-03 17:57 feito (turno das 17h51: rankings semanais, Mike Livingston/Inquirer; X 18h12; Instagram com feed cheio (4) e 2 stories, ficou só no X; canais conectados; sem jogo hoje)",
   "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
   "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -1819,6 +1836,13 @@
    "formato": "carrossel direto (branco) + pergunta amarela",
    "gancho": "Maxey bravo virou o jogo do 76ers contra o Nuggets",
    "fato": "o mesmo, com a frase de Edgecombe"
+  },
+  {
+   "canal": "x",
+   "hora": "18:12",
+   "formato": "manchete (branco, Opinião)",
+   "gancho": "76ers tem 18-5 e mesmo assim caiu nas listas semanais",
+   "fato": "ESPN 3-4, NBC 4-5, NBA.com 3-6 (Inquirer)"
   }
  ],
  "fios": [
@@ -1903,7 +1927,14 @@
    "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
   }
  ],
- "fila_pautas": [],
+ "fila_pautas": [
+  {
+   "pauta": "30 anos do tênis Question de Allen Iverson: festa com torcedores na Filadélfia (gancho para 2001: 25 anos, quarta 9/12)",
+   "quando": "até 2026-12-09",
+   "fonte": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
+   "sugerida_por": "radar"
+  }
+ ],
  "promovidos": [
   {
    "canal": "tiktok",
