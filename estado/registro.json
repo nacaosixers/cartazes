@@ -1750,7 +1750,7 @@
  ],
  "rodadas": {
   "manha": "2026-12-03 08:12 feito (12 posts e 2 stories agendados: X 12h Raio-X, 16h número Edwards, 19h30 reel garrafão; Instagram 12h carrossel Raio-X, 16h carrossel Edwards, 19h30 reel, stories 11h e 20h30; TikTok 12h carrossel Raio-X, 17h carrossel Edwards (dentro das 18h do fim do jogo), 21h30 Adivinha Edgecombe). Item de promoção na central. Sem notícia nova na varredura; Hawks na sexta fica para a manhã de amanhã.",
-  "radar": "2026-12-03 12:56 feito (turno das 12h51: frase do Maxey sobre a briga com Gordon, Chris Hine/Inquirer; X 13h10 e Instagram 14h em carrossel de 2; canais conectados)",
+  "radar": "2026-12-03 17:52 em andamento (turno das 17h51)",
   "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
   "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
