@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 03/12, às 08h10",
+ "atualizado": "quinta, 03/12, às 12h57",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h10."
+  "texto": "Ligado. Última rodada: radar, 12h57."
  },
  "campanha": "18 vitórias e 5 derrotas",
  "hoje": {
   "data": "Quinta, 03/12",
-  "resumo": "Dia seguinte ao 76ers 119 x 103 Nuggets, vitória sem LeBron, Embiid e Brown. Sem jogo hoje: Raio-X, número do dia (Justin Edwards), reel do garrafão (Bona e Tacko Fall) e Adivinha quem é no TikTok. Sexta tem Hawks, quartas da Copa NBA.",
+  "resumo": "Dia seguinte ao 76ers 119 x 103 Nuggets, vitória sem LeBron, Embiid e Brown. Sem jogo hoje: Raio-X, número do dia (Justin Edwards), reel do garrafão (Bona e Tacko Fall) e Adivinha quem é no TikTok; o radar pôs a frase do Maxey sobre a briga com Gordon. Sexta tem Hawks, quartas da Copa NBA.",
   "itens": [
    {
     "tipo": "Raio-X: 76ers 119 x 103 Nuggets",
@@ -20,6 +20,17 @@ window.CENTRAL = {
     "ig": "Convite do dia: \"Manda para o amigo que achou que sem as estrelas não dava.\" Fecha com A) rebotes B) roubos C) Edgecombe.",
     "obs": "Fontes: Bleacher Report (rebotes 55 a 38, 19 a 5 de ataque, roubos 12 a 4, perdas 16 a 9, banco 41 a 25), SI (parciais e arremessos: Edgecombe 10 de 19 e 5 de 8), Inquirer (Gabriela Carroll: recorde de Edgecombe na temporada, média de 9,9 rebotes de ataque, a menor da NBA). Contra-ataque 32 a 11 ficou de fora: já foi o número do pós-jogo.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-03/capa-raiox.png"
+   },
+   {
+    "tipo": "Direto da Filadélfia: Maxey bravo",
+    "status": "agendado",
+    "quando": "13h10 no X; 14h no Instagram (carrossel de 2, com pergunta)",
+    "img": "img/hoje/direto-maxey.png",
+    "arquivo": "direto-maxey.png",
+    "x": "Maxey bravo virou o jogo do 76ers no Nuggets. 😤\n\nGordon provocou Justin Edwards, Maxey comprou a briga e os dois levaram falta técnica. Perdendo por 15 a 7, o 76ers fechou o 1º quarto 36 a 27 (Chris Hine, Inquirer).\n\n\"Queriam tratar a gente como moleque.\"\n\nGosta dele assim?",
+    "ig": "Legenda com a frase de Edgecombe (\"Eu gosto quando ele fica bravo\") e fecha com A) melhor assim B) prefere o Maxey sorridente.",
+    "obs": "Radar das 12h51. Fonte: Chris Hine, Inquirer (3/12): Gordon duvidou que Edwards soubesse arremessar, técnica para Maxey e Gordon, Maxey fez 11 no resto do 1º quarto. A matéria da Gina Mizell sobre os reservas ficou de fora: já coberta pelo número do dia e pelo reel do garrafão.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-03/direto-maxey.png"
    },
    {
     "tipo": "Número do dia: 14 pontos de Justin Edwards",
