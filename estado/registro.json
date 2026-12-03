@@ -137,6 +137,12 @@
    "data_jogo": "2026-12-01",
    "tiktok": "2026-12-02 12h (carrossel)",
    "carrossel": "2026-12-02 11h30"
+  },
+  {
+   "jogo": "76ers 119 x 103 Nuggets",
+   "data_jogo": "2026-12-02",
+   "tiktok": "2026-12-03 12h (carrossel)",
+   "carrossel": "2026-12-03 12h"
   }
  ],
  "noticias": [
@@ -439,6 +445,18 @@
    "titulo": "Adam Aaronson: relatório 76ers x Nuggets: Embiid, Brown, Wade e Barlow fora, LeBron improvável; Nuggets: Spencer Jones fora, Braun dúvida",
    "data": "2026-12-02",
    "status": "usado (aquecimento corrigido, cola)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/sixers-nuggets-score-vj-edgecombe-tyrese-maxey-tacko-fall-20261202.html",
+   "titulo": "Gabriela Carroll: Edgecombe 26 (recorde na temporada), Bona primeiro duplo-duplo, Fall recorde da carreira",
+   "data": "2026-12-03",
+   "status": "usado (Raio-X e reel)"
+  },
+  {
+   "url": "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103123284.html",
+   "titulo": "Ky Carlin (Sixers Wire): Edwards chegou com 1,8 de média; Maxey e Gordon com técnica; Bona 8 rebotes de ataque",
+   "data": "2026-12-03",
+   "status": "usado (número do dia)"
   }
  ],
  "curiosidades": [
@@ -521,6 +539,14 @@
   {
    "tema": "2001: 25 anos: Iverson 48 pontos no jogo 1 da final, 107 x 101 Lakers na prorrogação",
    "data": "2026-12-02"
+  },
+  {
+   "tema": "Número do dia: Justin Edwards 14 pontos, média de 1,8",
+   "data": "2026-12-03"
+  },
+  {
+   "tema": "Adivinha quem é: VJ Edgecombe",
+   "data": "2026-12-03"
   }
  ],
  "reels": [
@@ -631,6 +657,10 @@
   {
    "tema": "Duelo da noite: Maxey 25,1 x Murray 25,9",
    "data": "2026-12-02"
+  },
+  {
+   "tema": "Sem Embiid, quem segurou o garrafão? (Bona e Tacko Fall)",
+   "data": "2026-12-03"
   }
  ],
  "prejogos": [
@@ -980,6 +1010,21 @@
    "formato": "Reel",
    "tema": "Duelo Maxey x Murray",
    "data": "2026-12-02"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Raio-X Nuggets: 55 a 38 nos rebotes, 12 roubos, Edgecombe 26",
+   "data": "2026-12-03"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Número do dia: Justin Edwards 14 (média de 1,8)",
+   "data": "2026-12-03"
+  },
+  {
+   "formato": "Adivinha quem é",
+   "tema": "VJ Edgecombe (Bahamas, escolha 3 de 2025)",
+   "data": "2026-12-03"
   }
  ],
  "agendas": [
@@ -1137,6 +1182,16 @@
    "estilo": "trap",
    "video": "reel-duelo.mp4",
    "data": "2026-12-02"
+  },
+  {
+   "estilo": "house",
+   "video": "reel-garrafao.mp4",
+   "data": "2026-12-03"
+  },
+  {
+   "estilo": "lofi",
+   "video": "reel-adivinha-edgecombe.mp4",
+   "data": "2026-12-03"
   }
  ],
  "fatos": [
@@ -1644,10 +1699,35 @@
    "fato": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch, primeiro no 76ers",
    "canal": "instagram",
    "data": "2026-12-02"
+  },
+  {
+   "fato": "Raio-X Nuggets: rebotes 55 a 38 (19 de ataque), 12 roubos x 4, Edgecombe 26 (recorde na temporada)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-03"
+  },
+  {
+   "fato": "Justin Edwards 14 pontos, chegou com média de 1,8 (Sixers Wire)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-03"
+  },
+  {
+   "fato": "Garrafão sem Embiid: Bona 14 e 15 (8 de ataque), Fall 8 e 3 tocos",
+   "canal": "x, instagram",
+   "data": "2026-12-03"
+  },
+  {
+   "fato": "Adivinha quem é: VJ Edgecombe (Bahamas, escolha 3 de 2025, 16 pontos como novato)",
+   "canal": "tiktok",
+   "data": "2026-12-03"
+  },
+  {
+   "fato": "Stories: o 76ers passa pelo Hawks na Copa? e quem é o cara do 76ers?",
+   "canal": "instagram story",
+   "data": "2026-12-03"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-03 07:54 em andamento",
+  "manha": "2026-12-03 08:12 feito (12 posts e 2 stories agendados: X 12h Raio-X, 16h número Edwards, 19h30 reel garrafão; Instagram 12h carrossel Raio-X, 16h carrossel Edwards, 19h30 reel, stories 11h e 20h30; TikTok 12h carrossel Raio-X, 17h carrossel Edwards (dentro das 18h do fim do jogo), 21h30 Adivinha Edgecombe). Item de promoção na central. Sem notícia nova na varredura; Hawks na sexta fica para a manhã de amanhã.",
   "radar": "2026-12-02 18:07 feito (turno das 17h51: notícia Nick Nurse treinador do mês no Leste, X 18h20 e Instagram 21h em carrossel de 2; aquecimento do X corrigido com o relatório oficial: Embiid, Brown, Wade e Barlow fora, LeBron improvável; cola atualizada; o story das 20h cita Barlow e ficou como está, anotado na central; canais conectados).",
   "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
@@ -1656,95 +1736,53 @@
  },
  "plano": [
   {
-   "canal": "x",
-   "hora": "11:30",
-   "formato": "Raio-X (4 imagens, capa amarela)",
-   "gancho": "Raio-X do 76ers 103 x 97 Grizzlies",
-   "fato": "15 a 2, banco 40 a 13, Barlow 16"
-  },
-  {
-   "canal": "instagram",
-   "hora": "11:30",
-   "formato": "carrossel 5 (capa azul)",
-   "gancho": "Raio-X do 76ers 103 x 97 Grizzlies: a virada em 3 números",
-   "fato": "15 a 2, banco 40 a 13, Barlow 16"
-  },
-  {
-   "canal": "tiktok",
-   "hora": "12:00",
-   "formato": "carrossel 4 (capa azul)",
-   "gancho": "Resultado 76ers hoje: a virada em 3 números",
-   "fato": "15 a 2, banco 40 a 13, Barlow 16"
-  },
-  {
-   "canal": "x",
-   "hora": "13:00",
-   "formato": "numero azul",
-   "gancho": "2001: 25 anos",
-   "fato": "Iverson 48 no jogo 1 da final"
-  },
-  {
-   "canal": "x",
-   "hora": "14:00",
-   "formato": "prejogo",
-   "gancho": "Hoje tem 76ers x Nuggets",
-   "fato": "back-to-back, dupla deve folgar"
-  },
-  {
-   "canal": "instagram",
-   "hora": "14:00",
-   "formato": "carrossel 4 (prejogo, manchete, comparativo, palpite)",
-   "gancho": "Hoje tem 76ers x Nuggets",
-   "fato": "back-to-back, Hudrick, defesa do Nuggets"
-  },
-  {
-   "canal": "x",
-   "hora": "15:30",
-   "formato": "manchete Opinião",
-   "gancho": "Embiid foge do Jokić? Na Filadélfia, a resposta é não",
-   "fato": "Hudrick, quinteto 8 de 21"
-  },
-  {
-   "canal": "x",
-   "hora": "16:30",
-   "formato": "comparativo",
-   "gancho": "O Nuggets sofre 14,1 bolas de três por jogo",
-   "fato": "defesa do Nuggets x 6 de 26"
-  },
-  {
    "canal": "instagram story",
-   "hora": "16:30",
-   "formato": "numero azul",
-   "gancho": "Você viu essa final ao vivo?",
-   "fato": "Iverson 48"
+   "hora": "11:00",
+   "formato": "cartaz azul",
+   "gancho": "Copa NBA: Hawks x 76ers, sexta 21h",
+   "fato": "O 76ers passa?"
+  },
+  {
+   "canal": "x, instagram, tiktok",
+   "hora": "12:00",
+   "formato": "carrossel Raio-X (capa amarela)",
+   "gancho": "Raio-X do 76ers 119 x 103 Nuggets",
+   "fato": "55 a 38 nos rebotes, 12 roubos, Edgecombe 26"
+  },
+  {
+   "canal": "x, instagram",
+   "hora": "16:00",
+   "formato": "número do dia (azul) + pergunta",
+   "gancho": "14 pontos de Justin Edwards",
+   "fato": "chegou com média de 1,8 (Sixers Wire)"
   },
   {
    "canal": "tiktok",
    "hora": "17:00",
-   "formato": "carrossel 4 (prejogo amarelo)",
-   "gancho": "Onde assistir 76ers hoje",
-   "fato": "21h, League Pass, dupla deve folgar"
+   "formato": "carrossel",
+   "gancho": "Justin Edwards: 1,8 de média e 14 no Nuggets",
+   "fato": "o mesmo número do dia"
   },
   {
-   "canal": "x, instagram, tiktok",
+   "canal": "x, instagram",
    "hora": "19:30",
-   "formato": "reel (gancho azul, trap)",
-   "gancho": "Maxey x Murray, duelo de cestinhas",
-   "fato": "25,1 x 25,9"
-  },
-  {
-   "canal": "x",
-   "hora": "20:00",
-   "formato": "texto (aquecimento)",
-   "gancho": "Falta 1 hora: 76ers x Nuggets",
-   "fato": "dupla deve folgar, palpite 111 x 108"
+   "formato": "reel (gancho amarelo, house)",
+   "gancho": "Sem Embiid, quem segurou o garrafão?",
+   "fato": "Bona 15 rebotes, Fall 3 tocos"
   },
   {
    "canal": "instagram story",
-   "hora": "20:00",
+   "hora": "20:30",
    "formato": "cartaz amarelo",
-   "gancho": "Quem é o cestinha hoje?",
-   "fato": "Maxey, Edgecombe ou Barlow"
+   "gancho": "Quem é o cara do 76ers?",
+   "fato": "Maxey, Edgecombe ou Embiid"
+  },
+  {
+   "canal": "tiktok",
+   "hora": "21:30",
+   "formato": "Adivinha quem é (lofi)",
+   "gancho": "Só fã raiz acerta este",
+   "fato": "VJ Edgecombe: Bahamas, escolha 3 de 2025, 16 pontos como novato"
   }
  ],
  "fios": [
