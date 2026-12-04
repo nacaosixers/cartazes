@@ -1,0 +1,5 @@
+{"cenas": [
+ {"papel": "azul", "kicker": "Hawks x 76ers", "linhas": [["O carrasco", "as", "amarelo", 280], ["do 76ers?", "an", "creme", 220]]},
+ {"papel": "branco", "kicker": "Semifinal do Leste de 2021", "linhas": [["Hawks 4 a 3", "as", "azul", 240], ["76ers eliminado no jogo 7", "an", "vermelho", 140]]},
+ {"papel": "amarelo", "kicker": "Temporada passada", "linhas": [["4 a 0", "as", "vermelho", 320], ["para o Hawks", "an", "azul", 180]], "texto": "Quebra hoje? A) Sim B) Não"}
+], "cta": true, "trilha": true, "estilo": "arena", "semente": 1205}
