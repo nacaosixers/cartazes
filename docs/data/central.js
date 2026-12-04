@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sexta, 04/12, às 12h59",
+ "atualizado": "sexta, 04/12, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h59."
+  "texto": "Ligado. Última rodada: radar, 17h58."
  },
  "campanha": "18 vitórias e 5 derrotas",
  "hoje": {
   "data": "Sexta, 04/12",
-  "resumo": "Dia de Hawks x 76ers, 21h de Brasília, em Atlanta, quartas de final da Copa NBA (jogo único, vaga inédita na semifinal). Pré-jogo, Na Filadélfia (o prêmio da Copa), From Brazil, comparativo e reel do carrasco de 2021; aquecimento às 20h no X. No radar das 12h51: Na Filadélfia, a 15ª vaga do elenco (PhillyVoice).",
+  "resumo": "Dia de Hawks x 76ers, 21h de Brasília, em Atlanta, quartas de final da Copa NBA (jogo único, vaga inédita na semifinal). Pré-jogo, Na Filadélfia (o prêmio da Copa), From Brazil, comparativo e reel do carrasco de 2021; aquecimento às 20h no X. No radar das 12h51: Na Filadélfia, a 15ª vaga do elenco (PhillyVoice). No radar das 17h51: as aspas do Embiid (PhillyVoice) no X.",
   "itens": [
    {
     "tipo": "Pré-jogo: Hawks x 76ers, quartas da Copa",
@@ -90,6 +90,16 @@ window.CENTRAL = {
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-04/story-daniels.png"
    },
    {
+    "tipo": "Direto da Filadélfia: Embiid quer voltar a ser o melhor do mundo",
+    "status": "agendado",
+    "quando": "18h10 no X (Instagram com feed e stories do dia cheios)",
+    "img": "img/hoje/direto-embiid.png",
+    "arquivo": "direto-embiid.png",
+    "x": "Joel Embiid quer mais: \"ser dominante e voltar a ser o melhor jogador do mundo\". 🗣️\n\nSaudável, ele diz que voltou a curtir o basquete (Adam Aaronson, PhillyVoice). Falta o número acompanhar: 39,3% nos arremessos, o pior da carreira.\n\nEle volta a esse nível hoje?",
+    "obs": "Adam Aaronson, PhillyVoice (4/12, entrevista em Atlanta antes do jogo): \"Especially me being dominant and going back to being the best player in the world\"; 39,3% de aproveitamento em 16 jogos, o pior da carreira. Relatório de lesões sem mudança às 17h51: Brown, Wade e Hukporti fora; Embiid e LeBron fora da lista (Yahoo).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-04/direto-embiid.png"
+   },
+   {
     "tipo": "Seguidores",
     "status": "agendado",
     "quando": "quando der",
@@ -104,9 +114,11 @@ window.CENTRAL = {
   "pontos": [
    "76ers 18-5, primeiro do Leste, 2 vitórias seguidas, 8-2 fora de casa (Fox Sports). Hawks 13-8, quinto, 2 derrotas seguidas (Heat e Pacers, 127 x 119) depois de 6 vitórias (AP).",
    "Vencedor joga a semifinal na terça 8/12 contra Pistons ou Celtics; final na sexta 11/12 em Indianápolis (Yahoo). Os dois buscam a primeira semifinal da Copa (AP).",
-   "Desfalques: Brown e Wade fora (posterior da coxa); Embiid, LeBron e Barlow devem voltar (PhillyVoice). Hawks sem CJ McCollum, Veesaar, Gueye e Newell (AP).",
+   "Desfalques (atualizado às 17h51): Brown, Wade e Hukporti fora; Embiid, LeBron e Barlow voltam (PhillyVoice e Yahoo). Hawks sem CJ McCollum, Veesaar, Gueye, Newell e Landale (Yahoo).",
    "Destaques: Maxey 25,1 pontos; Jalen Johnson 20,7 pontos, 9,4 rebotes e 6,6 assistências; Dyson Daniels 3,0 roubos (Fox Sports). 76ers 13-0 no clutch (Yahoo).",
-   "Hawks venceu os 4 jogos da temporada passada, com 126 pontos de média (AP); 2021: Hawks 4 a 3 na semifinal do Leste."
+   "Hawks venceu os 4 jogos da temporada passada, com 126 pontos de média (AP); 2021: Hawks 4 a 3 na semifinal do Leste.",
+   "Provável quinteto (Yahoo, projeção): 76ers Maxey, Edgecombe, LeBron, Barlow e Embiid; Hawks Daniels, Kingston Flemings, Alexander-Walker, Jalen Johnson e Okongwu.",
+   "Embiid antes do jogo (PhillyVoice): quer \"voltar a ser o melhor jogador do mundo\"; está com 39,3% nos arremessos, o pior da carreira."
   ],
   "roteiro": [
    "Começo: Embiid e LeBron de volta juntos, e a pressão do Hawks na saída de bola.",
@@ -114,7 +126,28 @@ window.CENTRAL = {
    "Terceiro quarto: Maxey contra a marcação de Daniels.",
    "Clutch: 13-0 do 76ers contra a melhor defesa da liga nos finais apertados (Yahoo)."
   ],
-  "fontes": "Yahoo (Dan Devine), PhillyVoice (Adam Aaronson), AP, Fox Sports, Heavy, Inquirer (Gina Mizell)"
+  "fontes": [
+   {
+    "t": "Yahoo (Dan Devine)",
+    "u": "https://sports.yahoo.com/nba/article/nba-cup-2026-what-to-know-for-76ers-hawks-spurs-mavericks-and-every-quarterfinal-matchup-161143405.html"
+   },
+   {
+    "t": "PhillyVoice (lesões)",
+    "u": "https://www.phillyvoice.com/sixers-vs-hawks-injury-report-lebron-james-status-joel-embiid-jaylen-brown-dean-wade-dominick-barlow-nba-cup/"
+   },
+   {
+    "t": "PhillyVoice (Embiid)",
+    "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-interview-vj-edgecombe-nba-rumors-stats-highlights-lebron-james-atl/"
+   },
+   {
+    "t": "Yahoo (quintetos)",
+    "u": "https://sports.yahoo.com/nba/articles/atlanta-hawks-philadelphia-76ers-nba-150003045.html"
+   },
+   {
+    "t": "Inquirer (Gina Mizell)",
+    "u": "https://www.inquirer.com/sixers/sixers-lebron-james-nick-nurse-joel-embiid-nba-cup-20261201.html"
+   }
+  ]
  },
  "jogos": [
   {
