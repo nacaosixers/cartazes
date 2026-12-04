@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sexta, 04/12, às 08h05",
+ "atualizado": "sexta, 04/12, às 12h59",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h05."
+  "texto": "Ligado. Última rodada: radar, 12h59."
  },
  "campanha": "18 vitórias e 5 derrotas",
  "hoje": {
   "data": "Sexta, 04/12",
-  "resumo": "Dia de Hawks x 76ers, 21h de Brasília, em Atlanta, quartas de final da Copa NBA (jogo único, vaga inédita na semifinal). Pré-jogo, Na Filadélfia (o prêmio da Copa), From Brazil, comparativo e reel do carrasco de 2021; aquecimento às 20h no X.",
+  "resumo": "Dia de Hawks x 76ers, 21h de Brasília, em Atlanta, quartas de final da Copa NBA (jogo único, vaga inédita na semifinal). Pré-jogo, Na Filadélfia (o prêmio da Copa), From Brazil, comparativo e reel do carrasco de 2021; aquecimento às 20h no X. No radar das 12h51: Na Filadélfia, a 15ª vaga do elenco (PhillyVoice).",
   "itens": [
    {
     "tipo": "Pré-jogo: Hawks x 76ers, quartas da Copa",
@@ -20,6 +20,17 @@ window.CENTRAL = {
     "ig": "Carrossel: capa azul (jogo único), pré-jogo, Na Filadélfia (prêmio), comparativo e palpite. Legenda pede o placar nos comentários.",
     "obs": "Fontes: Yahoo (Dan Devine: 19h de Nova York, quartas, semifinal na terça 8/12 e final em Indianápolis na sexta 11/12), PhillyVoice (Adam Aaronson, 3/12: Embiid, LeBron e Barlow devem voltar; Brown e Wade fora), AP (os dois buscam a primeira semifinal da Copa). Onde assistir no Brasil sem confirmação: NBA League Pass.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-04/prejogo-hawks.png"
+   },
+   {
+    "tipo": "Na Filadélfia: por que o 76ers joga com 14",
+    "status": "agendado",
+    "quando": "13h10 no X e 14h30 no Instagram (carrossel de 2)",
+    "img": "img/hoje/numero-vaga.png",
+    "arquivo": "numero-vaga.png",
+    "x": "O 76ers joga com 14 no elenco, um a menos que o limite. Por que não contrata? 🧐\n\nSegundo Adam Aaronson, da PhillyVoice, o time está colado no teto salarial que não pode passar: contratar agora deixaria só US$ 12 mil de folga. A aposta dele é esperar até janeiro ou fevereiro.",
+    "ig": "Carrossel: número 14 (branco) e pergunta Quem fica com a vaga? A) Tacko Fall B) Alguém liberado em fevereiro C) Ninguém. Legenda explica teto, contrato de mão dupla e prazo de trocas.",
+    "obs": "Adam Aaronson, PhillyVoice (4/12): pouco mais de US$ 1,8 milhão abaixo do teto rígido; contratar agora deixaria US$ 12.577. Caminhos: efetivar Tacko Fall, contratos de 10 dias a partir de 5/1, jogadores liberados perto do prazo de trocas. Relatório de lesões sem mudança desde a manhã.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-04/numero-vaga.png"
    },
    {
     "tipo": "Na Filadélfia: semifinal vale US$ 120.997 por jogador",

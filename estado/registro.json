@@ -505,6 +505,12 @@
    "titulo": "Kaskey-Blomain (On SI): Nurse trata como jogo de playoff; primeira vez do 76ers nas quartas",
    "data": "2026-12-04",
    "status": "apoio (sem post)"
+  },
+  {
+   "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-roster-cap-sheet-nba-trade-rumors-free-agents-nick-nurse-depth-chart/",
+   "titulo": "Adam Aaronson: a 15ª vaga do elenco; US$ 1,8 milhão abaixo do teto, contratar agora deixaria US$ 12.577; Tacko Fall, 10 dias (5/1) ou liberados em fevereiro",
+   "data": "2026-12-04",
+   "status": "usado (radar 12h51: X 13h10, Instagram 14h30 carrossel de 2)"
   }
  ],
  "curiosidades": [
@@ -1845,11 +1851,16 @@
    "fato": "Stories: Daniels 3,0 roubos e quem decide hoje?",
    "canal": "instagram story",
    "data": "2026-12-04"
+  },
+  {
+   "fato": "Na Filadélfia: 14 no elenco, vaga 15 espera (teto, US$ 12 mil de folga se contratar agora), Aaronson/PhillyVoice",
+   "canal": "x, instagram",
+   "data": "2026-12-04"
   }
  ],
  "rodadas": {
   "manha": "2026-12-04 08:02 feito (13 posts agendados: X 12h pré-jogo, 15h30 prêmio da Copa, 16h From Brazil, 16h30 comparativo, 18h reel carrasco, 20h aquecimento; Instagram 12h carrossel de 5, 16h From Brazil, 18h reel, stories 13h30 e 20h; TikTok 12h carrossel de 5, 18h reel). Hawks x 76ers 21h, quartas da Copa: o ao vivo é da rodada das 10h47. Sem promoção hoje (houve ontem). Sem notícia nova na varredura.",
-  "radar": "2026-12-04 12:52 em andamento",
+  "radar": "2026-12-04 12:58 feito (turno das 12h51: a 15ª vaga do elenco, Adam Aaronson/PhillyVoice; X 13h10, Instagram 14h30 carrossel de 2, feed com 4; relatório de lesões sem mudança desde a manhã; canais conectados)",
   "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
   "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -1918,6 +1929,20 @@
    "formato": "cartaz amarelo",
    "gancho": "Quem decide hoje?",
    "fato": "Maxey, LeBron ou Embiid"
+  },
+  {
+   "canal": "x",
+   "hora": "13:10",
+   "formato": "numero (branco, Na Filadélfia)",
+   "gancho": "O 76ers joga com 14 no elenco",
+   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
+  },
+  {
+   "canal": "instagram",
+   "hora": "14:30",
+   "formato": "carrossel de 2 (numero branco, pergunta amarela)",
+   "gancho": "O 76ers joga com 14 no elenco principal",
+   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
   }
  ],
  "fios": [
