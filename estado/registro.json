@@ -481,6 +481,30 @@
    "titulo": "Ariel Simpson: festa dos 30 anos do tênis Question, de Allen Iverson, na Filadélfia",
    "data": "2026-12-03",
    "status": "na fila (2001: 25 anos)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/sixers-lebron-james-nick-nurse-joel-embiid-nba-cup-20261201.html",
+   "titulo": "Gina Mizell: prêmios da Copa NBA e frase de Jabari Walker",
+   "data": "2026-12-04",
+   "status": "usado (Na Filadélfia, X 15h30 e carrosséis)"
+  },
+  {
+   "url": "https://www.phillyvoice.com/sixers-vs-hawks-injury-report-lebron-james-status-joel-embiid-jaylen-brown-dean-wade-dominick-barlow-nba-cup/",
+   "titulo": "Adam Aaronson: Embiid, LeBron e Barlow devem voltar; Brown e Wade fora",
+   "data": "2026-12-04",
+   "status": "usado (pré-jogo, aquecimento, cola)"
+  },
+  {
+   "url": "https://sports.yahoo.com/nba/article/nba-cup-2026-what-to-know-for-76ers-hawks-spurs-mavericks-and-every-quarterfinal-matchup-161143405.html",
+   "titulo": "Dan Devine: 76ers menos bolas perdidas, Hawks 2º em roubos; semifinal 8/12, final em Indianápolis",
+   "data": "2026-12-04",
+   "status": "usado (comparativo, cola)"
+  },
+  {
+   "url": "https://www.si.com/nba/76ers/onsi/76ers-cup-game-vs-hawks-just-became-even-more-interesting-01m8ypvqawar",
+   "titulo": "Kaskey-Blomain (On SI): Nurse trata como jogo de playoff; primeira vez do 76ers nas quartas",
+   "data": "2026-12-04",
+   "status": "apoio (sem post)"
   }
  ],
  "curiosidades": [
@@ -571,6 +595,10 @@
   {
    "tema": "Adivinha quem é: VJ Edgecombe",
    "data": "2026-12-03"
+  },
+  {
+   "tema": "História: Hawks eliminou o 76ers em 2021 (4 a 3, jogo 7 103 x 96)",
+   "data": "2026-12-04"
   }
  ],
  "reels": [
@@ -685,6 +713,10 @@
   {
    "tema": "Sem Embiid, quem segurou o garrafão? (Bona e Tacko Fall)",
    "data": "2026-12-03"
+  },
+  {
+   "tema": "O carrasco do 76ers? Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
+   "data": "2026-12-04"
   }
  ],
  "prejogos": [
@@ -732,6 +764,11 @@
    "jogo": "76ers x Nuggets",
    "data": "2026-12-02",
    "publicado": "X e Instagram 14h, TikTok 17h"
+  },
+  {
+   "jogo": "Hawks x 76ers (quartas da Copa NBA)",
+   "data": "2026-12-04",
+   "publicado": "X, Instagram e TikTok 12h"
   }
  ],
  "posjogo": [
@@ -1049,6 +1086,16 @@
    "formato": "Adivinha quem é",
    "tema": "VJ Edgecombe (Bahamas, escolha 3 de 2025)",
    "data": "2026-12-03"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Pré-jogo Hawks x 76ers (Copa): capa jogo único, prejogo, prêmio, comparativo, palpite",
+   "data": "2026-12-04"
+  },
+  {
+   "formato": "Reel",
+   "tema": "O carrasco do 76ers? (Hawks)",
+   "data": "2026-12-04"
   }
  ],
  "agendas": [
@@ -1216,6 +1263,11 @@
    "estilo": "lofi",
    "video": "reel-adivinha-edgecombe.mp4",
    "data": "2026-12-03"
+  },
+  {
+   "estilo": "arena",
+   "video": "reel-carrasco.mp4",
+   "data": "2026-12-04"
   }
  ],
  "fatos": [
@@ -1763,10 +1815,40 @@
    "fato": "Power rankings: 18-5 e caindo (ESPN 4º, NBC 5º, NBA.com 6º), Inquirer",
    "canal": "x",
    "data": "2026-12-03"
+  },
+  {
+   "fato": "Pré-jogo Hawks x 76ers, quartas da Copa: jogo único, primeira semifinal em jogo, Embiid e LeBron voltam",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-04"
+  },
+  {
+   "fato": "Prêmio da Copa: US$ 60.499 nas quartas, 120.997 na semifinal, 604.985 no título (Gina Mizell, Inquirer)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-04"
+  },
+  {
+   "fato": "From Brazil: 119 x 103 Nuggets sem LeBron, Embiid e Brown",
+   "canal": "x, instagram",
+   "data": "2026-12-04"
+  },
+  {
+   "fato": "Comparativo: 76ers menos bolas perdidas da NBA (11,5) x Hawks 2º em roubos",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-04"
+  },
+  {
+   "fato": "Carrasco: Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-04"
+  },
+  {
+   "fato": "Stories: Daniels 3,0 roubos e quem decide hoje?",
+   "canal": "instagram story",
+   "data": "2026-12-04"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-04 07:51 em andamento",
+  "manha": "2026-12-04 08:02 feito (13 posts agendados: X 12h pré-jogo, 15h30 prêmio da Copa, 16h From Brazil, 16h30 comparativo, 18h reel carrasco, 20h aquecimento; Instagram 12h carrossel de 5, 16h From Brazil, 18h reel, stories 13h30 e 20h; TikTok 12h carrossel de 5, 18h reel). Hawks x 76ers 21h, quartas da Copa: o ao vivo é da rodada das 10h47. Sem promoção hoje (houve ontem). Sem notícia nova na varredura.",
   "radar": "2026-12-03 17:57 feito (turno das 17h51: rankings semanais, Mike Livingston/Inquirer; X 18h12; Instagram com feed cheio (4) e 2 stories, ficou só no X; canais conectados; sem jogo hoje)",
   "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
@@ -1775,74 +1857,67 @@
  },
  "plano": [
   {
-   "canal": "instagram story",
-   "hora": "11:00",
-   "formato": "cartaz azul",
-   "gancho": "Copa NBA: Hawks x 76ers, sexta 21h",
-   "fato": "O 76ers passa?"
+   "canal": "x",
+   "hora": "12:00",
+   "formato": "prejogo (amarelo)",
+   "gancho": "Hoje tem Hawks x 76ers, quartas da Copa NBA",
+   "fato": "jogo único, Embiid e LeBron voltam, Brown e Wade fora"
   },
   {
-   "canal": "x, instagram, tiktok",
+   "canal": "instagram, tiktok",
    "hora": "12:00",
-   "formato": "carrossel Raio-X (capa amarela)",
-   "gancho": "Raio-X do 76ers 119 x 103 Nuggets",
-   "fato": "55 a 38 nos rebotes, 12 roubos, Edgecombe 26"
+   "formato": "carrossel de 5 (capa azul, prejogo, manchete, comparativo, palpite)",
+   "gancho": "Hoje tem Hawks x 76ers / Onde assistir 76ers hoje",
+   "fato": "jogo único, semifinal inédita"
+  },
+  {
+   "canal": "instagram story",
+   "hora": "13:30",
+   "formato": "número azul",
+   "gancho": "3,0 roubos de Dyson Daniels",
+   "fato": "76ers é quem menos perde a bola"
+  },
+  {
+   "canal": "x",
+   "hora": "15:30",
+   "formato": "manchete (branco, Notícia)",
+   "gancho": "Semifinal vale US$ 120.997 por jogador",
+   "fato": "prêmios da Copa (Gina Mizell, Inquirer)"
   },
   {
    "canal": "x, instagram",
    "hora": "16:00",
-   "formato": "número do dia (azul) + pergunta",
-   "gancho": "14 pontos de Justin Edwards",
-   "fato": "chegou com média de 1,8 (Sixers Wire)"
+   "formato": "From Brazil (amarelo, inglês, @sixers)",
+   "gancho": "No LeBron, no Embiid, no problem",
+   "fato": "119 x 103 Nuggets, Edgecombe 26, Maxey 26-11-7"
   },
   {
-   "canal": "tiktok",
-   "hora": "17:00",
-   "formato": "carrossel",
-   "gancho": "Justin Edwards: 1,8 de média e 14 no Nuggets",
-   "fato": "o mesmo número do dia"
+   "canal": "x",
+   "hora": "16:30",
+   "formato": "comparativo (branco)",
+   "gancho": "Quem menos perde a bola x quem mais rouba",
+   "fato": "bolas perdidas 11,5 x 14,7 (Fox), ranking (Yahoo)"
   },
   {
-   "canal": "x, instagram",
-   "hora": "19:30",
-   "formato": "reel (gancho amarelo, house)",
-   "gancho": "Sem Embiid, quem segurou o garrafão?",
-   "fato": "Bona 15 rebotes, Fall 3 tocos"
+   "canal": "x, instagram, tiktok",
+   "hora": "18:00",
+   "formato": "reel (gancho azul, arena)",
+   "gancho": "O carrasco do 76ers?",
+   "fato": "2021 Hawks 4 a 3; 4 a 0 na temporada passada"
+  },
+  {
+   "canal": "x",
+   "hora": "20:00",
+   "formato": "aquecimento (texto)",
+   "gancho": "Falta 1 hora: Hawks x 76ers",
+   "fato": "18-5 x 13-8, palpite 114 x 109"
   },
   {
    "canal": "instagram story",
-   "hora": "20:30",
+   "hora": "20:00",
    "formato": "cartaz amarelo",
-   "gancho": "Quem é o cara do 76ers?",
-   "fato": "Maxey, Edgecombe ou Embiid"
-  },
-  {
-   "canal": "tiktok",
-   "hora": "21:30",
-   "formato": "Adivinha quem é (lofi)",
-   "gancho": "Só fã raiz acerta este",
-   "fato": "VJ Edgecombe: Bahamas, escolha 3 de 2025, 16 pontos como novato"
-  },
-  {
-   "canal": "x",
-   "hora": "13:10",
-   "formato": "direto (branco)",
-   "gancho": "Maxey bravo virou o jogo do 76ers no Nuggets",
-   "fato": "Gordon provocou Edwards, técnicas, 15-7 para 36-27"
-  },
-  {
-   "canal": "instagram",
-   "hora": "14:00",
-   "formato": "carrossel direto (branco) + pergunta amarela",
-   "gancho": "Maxey bravo virou o jogo do 76ers contra o Nuggets",
-   "fato": "o mesmo, com a frase de Edgecombe"
-  },
-  {
-   "canal": "x",
-   "hora": "18:12",
-   "formato": "manchete (branco, Opinião)",
-   "gancho": "76ers tem 18-5 e mesmo assim caiu nas listas semanais",
-   "fato": "ESPN 3-4, NBC 4-5, NBA.com 3-6 (Inquirer)"
+   "gancho": "Quem decide hoje?",
+   "fato": "Maxey, LeBron ou Embiid"
   }
  ],
  "fios": [
@@ -2097,6 +2172,10 @@
   {
    "tema": "Maxey 30 e o primeiro triplo-duplo de LeBron pelo 76ers (Heat)",
    "data": "2026-11-27"
+  },
+  {
+   "tema": "no LeBron, no Embiid, no problem (Nuggets 119 x 103)",
+   "data": "2026-12-04"
   }
  ],
  "seguidores": [
