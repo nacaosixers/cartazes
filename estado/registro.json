@@ -1,2249 +1,2249 @@
 {
- "placares": [
-  {
-   "jogo": "76ers 101 x 123 Celtics",
-   "data_jogo": "2026-11-10",
-   "publicado": "2026-11-11"
-  },
-  {
-   "jogo": "76ers 123 x 112 Raptors",
-   "data_jogo": "2026-11-12",
-   "publicado": "2026-11-13"
-  },
-  {
-   "jogo": "76ers 131 x 124 Pacers",
-   "data_jogo": "2026-11-15",
-   "publicado": "2026-11-15",
-   "obs": "radar 17h51: X 18h14 e Instagram feed 18h20; TikTok (vídeo) e story completados às 19h25 pelo Claude"
-  },
-  {
-   "jogo": "Nets 123 x 135 76ers",
-   "data_jogo": "2026-11-16",
-   "publicado": "2026-11-17: X 00h45, Instagram feed 00h47 e story 00h48, TikTok (vídeo) 00h59, feitos pelo Claude na conversa",
-   "obs": "Tentativa 1 (00h00) não conseguiu abrir a ESPN (pediu permissão); tentativa 2 (00h35) travou na plataforma."
-  },
-  {
-   "jogo": "Magic 116 x 121 76ers",
-   "data_jogo": "2026-11-18",
-   "publicado": "2026-11-18: X 23h37 (cartaz), story Instagram 23h37, TikTok (vídeo) 23h41, feitos pelo Claude na conversa; feed Instagram agendado para 0h01 de 19/11 (feed de 18/11 cheio)",
-   "obs": "Rodrigo em voo; comentários ao vivo no X pela conversa (aovivo.md)."
-  },
-  {
-   "jogo": "76ers 132 x 129 Bucks",
-   "data_jogo": "2026-11-21",
-   "publicado": "2026-11-21: X 17h39 (cartaz), Instagram feed e story 17h39, TikTok (vídeo) 17h39, feitos pelo Claude na conversa",
-   "obs": "Comentários ao vivo no X em todo jogo (combinado de 20/11): 5 comentários e o placar."
-  },
-  {
-   "jogo": "76ers 111 x 128 Trail Blazers",
-   "data_jogo": "2026-11-23",
-   "publicado": "2026-11-23: X 23h31 (cartaz), Instagram feed em carrossel de 4 (placar, 19 bolas de três, campanha, pergunta) e story 23h31, TikTok em carrossel de 3 23h31, feitos pelo Claude na conversa",
-   "obs": "Primeiro jogo da rota de 23/11: 8 comentários ao vivo no X e o placar; clutch pulado (diferença de 18 a 4min37 do fim). 76ers 14-4, 1º no Leste."
-  },
-  {
-   "jogo": "76ers 111 x 104 Heat",
-   "data_jogo": "2026-11-25",
-   "publicado": "2026-11-25: X 21h34 (cartaz), Instagram feed em carrossel de 4 (placar, 12 assistências de LeBron, campanha, pergunta) e story 21h34, TikTok em carrossel de 3 21h35, feitos pelo Claude na conversa",
-   "obs": "9 comentários ao vivo no X e o placar (clutch pulado, diferença de 11 a 1min08; o 9º foi o triplo-duplo do LeBron, assunto do dia). LeBron 25/10/12, Maxey 30, Giannis 32. 76ers 15-4."
-  },
-  {
-   "jogo": "Pacers 87 x 111 76ers",
-   "data_jogo": "2026-11-27",
-   "publicado": "2026-11-28: X 00h03 (cartaz), Instagram feed em carrossel de 4 (placar, 5 de 37 de três do Pacers, campanha, pergunta) e story 00h03, TikTok em carrossel de 3 00h03, feitos pelo Claude na conversa",
-   "obs": "Copa NBA: vitória dá as quartas pela primeira vez (Noah Levick, NBC Sports Philadelphia). 8 comentários ao vivo no X e o placar (clutch pulado, maior vantagem 32). LeBron 21, Simons 19, Embiid 14 e 11. 76ers 16-4."
-  },
-  {
-   "jogo": "Rockets 131 x 93 76ers",
-   "data_jogo": "2026-11-28",
-   "publicado": "2026-11-29: X 12h24 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha, pergunta) e story 12h25, TikTok em carrossel de 3 12h25, feitos pelo Claude na conversa, com 12 horas de atraso",
-   "obs": "Sem LeBron, Embiid e Brown (2º jogo em duas noites). Atraso: o limite de uso da conta foi atingido no sábado à noite; o ao vivo não rodou e as rotinas de 0h51, 7h51 e 9h17 falharam. 76ers 16-5."
-  },
-  {
-   "jogo": "76ers 103 x 97 Grizzlies",
-   "data_jogo": "2026-12-01",
-   "publicado": "2026-12-01: X 23h24 (cartaz), Instagram feed em carrossel de 4 (placar, 60 pontos no garrafão, campanha 17-5, pergunta) e story 23h25, TikTok em carrossel de 3 23h25, feitos pelo Claude na conversa",
-   "obs": "Virada no 4º quarto (23 a 12) depois de perder o intervalo por 52 a 58. Maxey 29; LeBron 20 (9 de 12); Embiid 14 pts, 11 reb, 8 ast; Barlow 16. 76ers 6 de 26 de três, garrafão 60 a 40. Pelo Grizzlies, Coward 24 e Spencer 21. 7 comentários ao vivo no X (meio2, intervalo com cartaz, meio3, q3, reta, clutch e placar); bola, meio1 e q1 perdidos porque o WebFetch da sessão nova travou."
-  },
-  {
-   "jogo": "76ers 119 x 103 Nuggets",
-   "data_jogo": "2026-12-02",
-   "publicado": "2026-12-02: X 23h26 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha 18-5, pergunta) e story 23h27, TikTok em carrossel de 3 23h27, feitos pelo Claude na conversa",
-   "obs": "Sem LeBron e Embiid, 2º jogo em duas noites. Edgecombe 26 (5 de 8 de três), Maxey 26 pts 11 reb 7 ast, Bona 14 pts 15 reb, Edwards 14, Simons 13; banco 41. Contra-ataque 32 x 11, rebotes de ataque 19 x 5. Pelo Nuggets, Murray 39 (7 de 9 de três) e Jokic 18 pts 13 reb 11 ast. 6 comentários ao vivo no X (bola, meio1, q1, q3, reta e placar); meio2, intervalo e meio3 perdidos porque a conversa parou das 21h56 às 22h53."
-  }
- ],
- "raiox": [
-  {
-   "jogo": "76ers 101 x 123 Celtics",
-   "data_jogo": "2026-11-10",
-   "carrossel": "2026-11-11 16h",
-   "reel": "2026-11-11 20h30"
-  },
-  {
-   "jogo": "76ers 123 x 112 Raptors",
-   "data_jogo": "2026-11-12",
-   "carrossel": "2026-11-13 12h",
-   "reel": "2026-11-13 19h30"
-  },
-  {
-   "jogo": "76ers 131 x 124 Pacers",
-   "data_jogo": "2026-11-15",
-   "tiktok": "2026-11-16 11h10",
-   "carrossel": "2026-11-16 11h30"
-  },
-  {
-   "jogo": "Nets 123 x 135 76ers",
-   "data_jogo": "2026-11-16",
-   "tiktok": "2026-11-17 12h",
-   "carrossel": "2026-11-17 12h"
-  },
-  {
-   "jogo": "Magic 116 x 121 76ers",
-   "data_jogo": "2026-11-18",
-   "tiktok": "2026-11-19 12h",
-   "carrossel": "2026-11-19 12h"
-  },
-  {
-   "jogo": "76ers 132 x 129 Bucks",
-   "data_jogo": "2026-11-21",
-   "tiktok": "2026-11-22 11h",
-   "carrossel": "2026-11-22 12h (X), 12h30 (Instagram)"
-  },
-  {
-   "jogo": "76ers 111 x 128 Trail Blazers",
-   "data_jogo": "2026-11-23",
-   "tiktok": "2026-11-24 12h (carrossel)",
-   "carrossel": "2026-11-24 12h"
-  },
-  {
-   "jogo": "76ers 111 x 104 Heat",
-   "data_jogo": "2026-11-25",
-   "tiktok": "2026-11-26 12h (carrossel)",
-   "carrossel": "2026-11-26 12h"
-  },
-  {
-   "jogo": "Pacers 87 x 111 76ers",
-   "data_jogo": "2026-11-27",
-   "tiktok": "2026-11-28 11h30 (carrossel)",
-   "carrossel": "2026-11-28 11h30"
-  },
-  {
-   "jogo": "Rockets 131 x 93 76ers",
-   "data_jogo": "2026-11-28",
-   "tiktok": "2026-11-29 13h45 (carrossel)",
-   "carrossel": "2026-11-29 13h30 (X), 14h (Instagram)"
-  },
-  {
-   "jogo": "76ers 103 x 97 Grizzlies",
-   "data_jogo": "2026-12-01",
-   "tiktok": "2026-12-02 12h (carrossel)",
-   "carrossel": "2026-12-02 11h30"
-  },
-  {
-   "jogo": "76ers 119 x 103 Nuggets",
-   "data_jogo": "2026-12-02",
-   "tiktok": "2026-12-03 12h (carrossel)",
-   "carrossel": "2026-12-03 12h"
-  }
- ],
- "noticias": [
-  {
-   "url": "https://nesn.com/boston-celtics/news/celtics-familiar-tune-not-so-subtle-message-76ers/ff711c4f6b0de7b91fd5d5a4",
-   "titulo": "Why Can't We Be Friends? no treino do Celtics",
-   "data": "2026-11-10",
-   "status": "publicado"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-paul-george-middle-finger-36-points-celtics/766206/",
-   "titulo": "Paul George: gesto para torcedor e frase de Maxey",
-   "data": "2026-11-11",
-   "status": "publicado"
-  },
-  {
-   "url": "https://sports.yahoo.com/articles/joel-embiid-addresses-injury-shooting-174030268.html",
-   "titulo": "Embiid: torção no tornozelo, estou bem; arremesso é trabalho em andamento",
-   "data": "2026-11-11",
-   "status": "publicado"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-raptors/766323/",
-   "titulo": "Embiid e LeBron dúvida contra o Raptors (relatório de lesões)",
-   "data": "2026-11-12",
-   "status": "agendado"
-  },
-  {
-   "url": "https://ca.sports.yahoo.com/news/joel-embiid-questionable-for-76ers-matchup-vs-raptors-with-foot-condition-lebron-james-sitting-out-due-to-back-management-193648795.html",
-   "titulo": "LeBron fora contra o Raptors; Embiid segue dúvida (\"Não faço ideia\")",
-   "data": "2026-11-12",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-raptors-76ers-news-analysis-box-score-joel-embiid-tyrese-maxey-jaylen-brown-lebron-james-vj-edgecombe/",
-   "titulo": "Embiid: não tenho sido agressivo; susto no joelho",
-   "data": "2026-11-13",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-tacko-fall-highlights-interview-bio-stats-jaylen-brown-nba-rumors/",
-   "titulo": "Tacko Fall: quero ser visto como jogador de basquete (gritos da torcida)",
-   "data": "2026-11-13",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.crossingbroad.com/news/sixers/the-sixers-are-the-nbas-most-clutch-team/",
-   "titulo": "8-0 nos jogos apertados (Crossing Broad, FanSided, LeBron no Fadeaway World)",
-   "data": "2026-11-14",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50484216/76ers-joel-embiid-vs-pacers-due-plantar-fascia-management",
-   "titulo": "Embiid fora contra o Pacers (fascite plantar); LeBron fora do relatório (no pré-jogo)",
-   "data": "2026-11-15",
-   "status": "agendado"
-  },
-  {
-   "url": "https://heavy.com/sports/nba/philadelphia-76ers/lebron-james-didnt-foresee-historical-nba-moment-in-76ers-pacers-game/",
-   "titulo": "LeBron passa Jason Kidd: terceiro em assistências (12.092)",
-   "data": "2026-11-16",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vs-nets-injury-report-lebron-james-status-joel-embiid-update-dominick-barlow-nba/",
-   "titulo": "LeBron fora contra o Nets (controle das costas); Embiid dúvida",
-   "data": "2026-11-16",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/jaylen-brown-injury-status-orlando-magic-20261117.html",
-   "titulo": "Jaylen Brown fora contra o Magic (posterior da coxa esquerda)",
-   "data": "2026-11-18",
-   "status": "agendado"
-  },
-  {
-   "url": "https://sports.yahoo.com/articles/sixers-head-orlando-showdown-franz-120000890.html",
-   "titulo": "Liberty Ballers: Wade e Caldwell-Pope devem marcar Franz Wagner (24,2/6,8/8,3)",
-   "data": "2026-11-18",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-dean-wade-downgraded-to-questionable-wednesday/",
-   "titulo": "Dean Wade dúvida contra o Magic (dor no posterior da coxa esquerda)",
-   "data": "2026-11-18",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.tsn.ca/nba/article/sixers-maxey-foot-a-late-scratch-vs-magic-n1-50525193/",
-   "titulo": "Maxey fora contra o Magic (dor no pé direito, saiu do aquecimento)",
-   "data": "2026-11-19",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-update-report-tyrese-maxey-jaylen-brown-dean-wade-dominick-barlow-adem-bona/",
-   "titulo": "Maxey, Wade e Barlow treinaram sem restrição na sexta; Brown só individual (PhillyVoice, Heavy)",
-   "data": "2026-11-20",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-bucks-jaylen-brown-tyrese-maxey-dominick-barlow-dean-wade-adem-bona/",
-   "titulo": "Relatório 76ers x Bucks: Maxey dúvida, Brown e Wade fora, Barlow provável",
-   "data": "2026-11-21",
-   "status": "agendado"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-update-trail-blazers-jaylen-brown-dean-wade-adem-bona-ja-morant-nba/",
-   "titulo": "Relatório 76ers x Blazers: Brown, Wade e Bona prováveis; Morant fora",
-   "data": "2026-11-23",
-   "status": "agendado"
-  },
-  {
-   "url": "https://phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-downgraded-questionable-sixers-vs-trail-blazers-nba-rumors",
-   "titulo": "Embiid vira dúvida contra o Blazers (entrou no relatório depois do treino da manhã)",
-   "data": "2026-11-23",
-   "status": "usado no aviso de 1 hora (X) e na cola"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/sixers-blazers-score-lebron-james-jaylen-brown-deni-avdija-20261123.html",
-   "titulo": "Inquirer: defesa em 29º nos últimos 6 jogos; Blazers 128 x 111",
-   "data": "2026-11-24",
-   "status": "usado no Raio-X"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-vs-heat-76ers-injury-report-news-analysis-lebron-james-update-joel-embiid-status-nba-giannis-antetokounmpo/",
-   "titulo": "Relatório 76ers x Heat: Embiid improvável (doença); Giannis dúvida",
-   "data": "2026-11-25",
-   "status": "agendado (pré-jogo e aquecimento)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html",
-   "titulo": "David Murphy: o 76ers precisa de um pivô reserva",
-   "data": "2026-11-25",
-   "status": "agendado (Na Filadélfia)"
-  },
-  {
-   "url": "https://keithpompey1.substack.com/p/sixers-vs-heat-which-version-of-the",
-   "titulo": "Keith Pompey: defesa 105,1 nos 9 primeiros jogos, 122,8 nos últimos 9; Heat 6 dos últimos 7 duelos",
-   "data": "2026-11-25",
-   "status": "usado no comparativo"
-  },
-  {
-   "url": "https://heavy.com/sports/nba/philadelphia-76ers/joel-embiid-playing-tonight-heat-injury/",
-   "titulo": "Embiid fora contra o Heat (doença), segundo Aaronson e Neubeck; Giannis provável",
-   "data": "2026-11-25",
-   "status": "usado na correção do aquecimento e na cola"
-  },
-  {
-   "url": "https://www.nba.com/news/lebron-james-nets-first-triple-double-with-76ers-in-win-over-heat",
-   "titulo": "AP: LeBron 126º triplo-duplo, primeiro pelo 76ers, mais velho da história",
-   "data": "2026-11-26",
-   "status": "usado no número do dia"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/sixers-heat-score-highlights-lebron-james-tyrese-maxey-jaylen-brown-injury-20261125.html",
-   "titulo": "Chris Hine (Inquirer): Heat 1 de 7 no 2º quarto, Brown fora no intervalo, Embiid dúvida para Indiana, desempates do Grupo B",
-   "data": "2026-11-26",
-   "status": "usado no Raio-X e no reel da Copa"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-heat-analysis-lebron-james-tyrese-maxey-nba-cup/769459/",
-   "titulo": "Noah Levick (NBC Sports Philadelphia): Grupo B 2-1, vantagem de 16",
-   "data": "2026-11-26",
-   "status": "usado"
-  },
-  {
-   "url": "https://www.nba.com/sixers/news/lebron-dusts-off-the-cape-for-his-signature-sixers-moment",
-   "titulo": "sixers.com (Owen Boyle): 29 assistências; Nurse e as bolas de longe",
-   "data": "2026-11-26",
-   "status": "usado no Raio-X"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/articles/76ers-nick-nurse-reveals-crucial-023153275.html",
-   "titulo": "Brown (coxa esquerda) faz exames na quinta; Pacers na sexta é dúvida (Chris Hine, Inquirer; Ky Carlin, Sixers Wire)",
-   "data": "2026-11-26",
-   "status": "agendado (X 13h10, Instagram carrossel 14h)"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-joel-embiid-nba-cup/769769/",
-   "titulo": "Noah Levick: Brown fora contra o Pacers; vitória dá as quartas inéditas, derrota elimina",
-   "data": "2026-11-27",
-   "status": "usado (pré-jogo e Na Filadélfia)"
-  },
-  {
-   "url": "https://www.nba.com/pacers/news/preview-pacers-76ers-261127",
-   "titulo": "Prévia do Pacers (Madie Chandler-Donahue): 6-12, Siakam 23, Haliburton fora, 3-2 do 76ers sem Embiid",
-   "data": "2026-11-27",
-   "status": "usado (comparativo, reel, story, cola)"
-  },
-  {
-   "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-lebron-james-wont-play-saturday-541264/",
-   "titulo": "LeBron, Embiid e Brown fora contra o Rockets (Kris Rhim, ESPN; CBS Sports, Heavy, NBC Sports)",
-   "data": "2026-11-28",
-   "status": "agendado (X 9h15, carrosséis do pré-jogo, aquecimento)"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-pacers-analysis-lebron-james-joel-embiid-nba-cup/770058/",
-   "titulo": "Noah Levick: observações do 111 x 87 no Pacers (zona, Maxey 1 de 7, Barlow titular, LeBron 11 de 17 de três)",
-   "data": "2026-11-28",
-   "status": "usado no Raio-X e no Na Filadélfia"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-set-celtics-053300086.html",
-   "titulo": "AP (Tim Reynolds): quartas da Copa, 76ers no Hawks em 4/12, 19h ET; final em 11/12 em Indianápolis",
-   "data": "2026-11-28",
-   "status": "usado no reel das quartas"
-  },
-  {
-   "url": "https://heavy.com/sports/nba/philadelphia-76ers/good-news-houston-rockets-joel-embiid-decision",
-   "titulo": "Heavy (Justin Grasso): Steven Adams fora pelo Rockets; Embiid e LeBron descansam",
-   "data": "2026-11-28",
-   "status": "usado na cola"
-  },
-  {
-   "url": "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672",
-   "titulo": "AP: Rockets 131 x 93, 59% de quadra (recorde deles na temporada), 36 assistências, 76ers 9 de 34 de três",
-   "data": "2026-11-29",
-   "status": "usado no Raio-X"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-rockets-analysis-tyrese-maxey-sixers-injuries/770346/",
-   "titulo": "Noah Levick: décima formação titular, Rockets pronto para a zona (59,3% e 48,6% de três), Bona contra Sengun",
-   "data": "2026-11-29",
-   "status": "usado (Raio-X e Na Filadélfia)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/nick-nurse-eastern-conference-standings-20261130.html",
-   "titulo": "Gina Mizell (Inquirer): o que aprendemos no primeiro quarto da temporada (16-5, saldo +1, 12-0 no clutch, titulares -4,1, Maxey décimo no MVP Ladder)",
-   "data": "2026-11-30",
-   "status": "usado (número do dia, reel, story)"
-  },
-  {
-   "url": "https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury",
-   "titulo": "Kris Rhim (ESPN, 27/11): ressonância de Brown sem lesão nova; volta possível em 1/12 contra o Grizzlies",
-   "data": "2026-11-30",
-   "status": "para a cola e o pré-jogo de amanhã"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-hamstring-injury-update-status-dean-wade-nba-rumors/",
-   "titulo": "Adam Aaronson (PhillyVoice, 30/11 14h37): Brown e Dean Wade fora do treino na véspera do Grizzlies; Brown com 6 quartos nos últimos 5 jogos",
-   "data": "2026-11-30",
-   "status": "usado (X 18h15, Instagram carrossel 21h)"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/",
-   "titulo": "Noah Levick: Embiid e LeBron jogam contra o Grizzlies e devem folgar contra o Nuggets; 2-2 no segundo jogo de back-to-back",
-   "data": "2026-12-01",
-   "status": "usado (Na Filadélfia, stories)"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/",
-   "titulo": "Adam Aaronson: relatórios de lesões (Brown e Wade fora, Barlow provável; Memphis sem Boozer, Grant, Edey e Pippen Jr.)",
-   "data": "2026-12-01",
-   "status": "usado (pré-jogo, reel)"
-  },
-  {
-   "url": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
-   "titulo": "Grizzlies 95 x 103 Lakers (29/11): Memphis 15-6, fim de 3 vitórias seguidas",
-   "data": "2026-12-01",
-   "status": "usado (reel duelo de topo, cola)"
-  },
-  {
-   "url": "https://www.nba.com/sixers/news/sixers-to-debut-new-specter-edition-uniform-vs-grizzlies-game-preview-injury-report-and-how-to-watch-12-01-2026",
-   "titulo": "Matt Murphy (sixers.com, 1/12): estreia do uniforme preto Specter Edition (também 12/12 e 17/12); 60º duelo, uma vitória para empatar a série histórica; lesões sem mudança",
-   "data": "2026-12-01",
-   "status": "usado (X 13h10, Instagram 13h30)"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html",
-   "titulo": "AP (Dan Gelston): 76ers 103 x 97 Grizzlies, 15 a 2 no fim; back-to-back praticamente descarta Embiid e LeBron contra o Nuggets",
-   "data": "2026-12-02",
-   "status": "usado (Raio-X, pré-jogo, aquecimento)"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-grizzlies-analysis-lebron-james-joel-embiid-tyrese-maxey/770971/",
-   "titulo": "Noah Levick: observações do Grizzlies, 13-0 no clutch, Barlow 16, Simons 0 em 20 minutos",
-   "data": "2026-12-02",
-   "status": "usado (Raio-X)"
-  },
-  {
-   "url": "https://inquirer.com/sixers/sixers-grizzlies-score-highlights-lebron-james-tyrese-maxey-20261201.html",
-   "titulo": "Gina Mizell: 13-0 no clutch, banco 40 a 13",
-   "data": "2026-12-02",
-   "status": "usado (Raio-X)"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/articles/sixers-ultimate-goals-far-more-144358536.html",
-   "titulo": "Paul Hudrick (Liberty Ballers): metas do time importam mais que Embiid x Jokic",
-   "data": "2026-12-02",
-   "status": "usado (Na Filadélfia)"
-  },
-  {
-   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/nba-eastern-conference-coach-of-month-nick-nurse-sixers/771340/",
-   "titulo": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch; primeiro no 76ers, 3 no Raptors; Oeste: Iisalo (Noah Levick, NBC; Gina Mizell, Inquirer)",
-   "data": "2026-12-02",
-   "status": "usado (radar 17h51: X 18h20, Instagram 21h)"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-vs-nuggets-injury-report-lebron-james-status-joel-embiid-vs-jokic-jaylen-brown-nuggets-nick-nurse-nba-rumors/",
-   "titulo": "Adam Aaronson: relatório 76ers x Nuggets: Embiid, Brown, Wade e Barlow fora, LeBron improvável; Nuggets: Spencer Jones fora, Braun dúvida",
-   "data": "2026-12-02",
-   "status": "usado (aquecimento corrigido, cola)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/sixers-nuggets-score-vj-edgecombe-tyrese-maxey-tacko-fall-20261202.html",
-   "titulo": "Gabriela Carroll: Edgecombe 26 (recorde na temporada), Bona primeiro duplo-duplo, Fall recorde da carreira",
-   "data": "2026-12-03",
-   "status": "usado (Raio-X e reel)"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103123284.html",
-   "titulo": "Ky Carlin (Sixers Wire): Edwards chegou com 1,8 de média; Maxey e Gordon com técnica; Bona 8 rebotes de ataque",
-   "data": "2026-12-03",
-   "status": "usado (número do dia)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-vj-edgecombe-denver-nuggets-lebron-james-20261203.html",
-   "titulo": "Chris Hine: 'Mad Tyrese', Maxey defende Edwards de Gordon, técnicas, 15-7 vira 36-27 no 1º quarto",
-   "data": "2026-12-03",
-   "status": "usado (radar 12h51: X 13h10, Instagram 14h carrossel de 2)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/nuggets-win-tacko-fall-justin-edwards-adem-bona-20261203.html",
-   "titulo": "Gina Mizell: reservas (Fall, Edwards, Bona) no Nuggets",
-   "data": "2026-12-03",
-   "status": "descartado (já coberto pelo número do dia e pelo reel do garrafão)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/nba-power-rankings-sixers-eastern-conference-standings-20261203.html",
-   "titulo": "Mike Livingston: 18-5, empatado na melhor campanha, mas caindo nos power rankings (ESPN 3-4, NBC 4-5, NBA.com 3-6, CBS 5)",
-   "data": "2026-12-03",
-   "status": "usado (radar 17h51: X 18h12)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
-   "titulo": "Ariel Simpson: festa dos 30 anos do tênis Question, de Allen Iverson, na Filadélfia",
-   "data": "2026-12-03",
-   "status": "na fila (2001: 25 anos)"
-  },
-  {
-   "url": "https://www.inquirer.com/sixers/sixers-lebron-james-nick-nurse-joel-embiid-nba-cup-20261201.html",
-   "titulo": "Gina Mizell: prêmios da Copa NBA e frase de Jabari Walker",
-   "data": "2026-12-04",
-   "status": "usado (Na Filadélfia, X 15h30 e carrosséis)"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-vs-hawks-injury-report-lebron-james-status-joel-embiid-jaylen-brown-dean-wade-dominick-barlow-nba-cup/",
-   "titulo": "Adam Aaronson: Embiid, LeBron e Barlow devem voltar; Brown e Wade fora",
-   "data": "2026-12-04",
-   "status": "usado (pré-jogo, aquecimento, cola)"
-  },
-  {
-   "url": "https://sports.yahoo.com/nba/article/nba-cup-2026-what-to-know-for-76ers-hawks-spurs-mavericks-and-every-quarterfinal-matchup-161143405.html",
-   "titulo": "Dan Devine: 76ers menos bolas perdidas, Hawks 2º em roubos; semifinal 8/12, final em Indianápolis",
-   "data": "2026-12-04",
-   "status": "usado (comparativo, cola)"
-  },
-  {
-   "url": "https://www.si.com/nba/76ers/onsi/76ers-cup-game-vs-hawks-just-became-even-more-interesting-01m8ypvqawar",
-   "titulo": "Kaskey-Blomain (On SI): Nurse trata como jogo de playoff; primeira vez do 76ers nas quartas",
-   "data": "2026-12-04",
-   "status": "apoio (sem post)"
-  },
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-roster-cap-sheet-nba-trade-rumors-free-agents-nick-nurse-depth-chart/",
-   "titulo": "Adam Aaronson: a 15ª vaga do elenco; US$ 1,8 milhão abaixo do teto, contratar agora deixaria US$ 12.577; Tacko Fall, 10 dias (5/1) ou liberados em fevereiro",
-   "data": "2026-12-04",
-   "status": "usado (radar 12h51: X 13h10, Instagram 14h30 carrossel de 2)"
-  }
- ],
- "curiosidades": [
-  {
-   "tema": "Número do dia: Maxey 26,7 pontos por jogo",
-   "data": "2026-11-12"
-  },
-  {
-   "tema": "Número do dia: Edgecombe 38,8% de três",
-   "data": "2026-11-13"
-  },
-  {
-   "tema": "Número do dia: 8-0 nos jogos apertados",
-   "data": "2026-11-14"
-  },
-  {
-   "tema": "Número do dia: 10-0 no clutch",
-   "data": "2026-11-17"
-  },
-  {
-   "tema": "2001: 25 anos: 4 prêmios em 2000-01 (MVP Iverson, Defensor Mutombo, Sexto Homem McKie, Técnico Larry Brown)",
-   "data": "2026-11-18"
-  },
-  {
-   "tema": "Número do dia: 7-1 fora de casa",
-   "data": "2026-11-19"
-  },
-  {
-   "tema": "Você sabia? Fo, fo, fo: Moses Malone e o 12-1 de 1983",
-   "data": "2026-11-19"
-  },
-  {
-   "tema": "Número do dia: 13-3, melhor começo em 26 anos",
-   "data": "2026-11-20"
-  },
-  {
-   "tema": "2001: Iverson 44 no jogo 7 da final do Leste contra o Bucks",
-   "data": "2026-11-21"
-  },
-  {
-   "tema": "Número do dia: LeBron 24 temporadas",
-   "data": "2026-11-22"
-  },
-  {
-   "tema": "Você sabia? 46-4 do 76ers de 1966-67",
-   "data": "2026-11-22"
-  },
-  {
-   "tema": "História: final de 1977 contra o Portland (2 a 0 e 4 derrotas seguidas)",
-   "data": "2026-11-23"
-  },
-  {
-   "tema": "Número do dia: 6 viradas de 10+ em 14 vitórias",
-   "data": "2026-11-24"
-  },
-  {
-   "tema": "2001: 25 anos: All-Star de 2001, virada de 21 e Iverson MVP",
-   "data": "2026-11-25"
-  },
-  {
-   "tema": "Número do dia: LeBron 126 triplos-duplos, primeiro pelo 76ers",
-   "data": "2026-11-26"
-  },
-  {
-   "tema": "Adivinha quem é: Hal Greer (21.586 pontos, 1967, camisa 15 aposentada em 1976)",
-   "data": "2026-11-29"
-  },
-  {
-   "tema": "Número do dia: saldo +1,2 e 11-10 na conta",
-   "data": "2026-11-30"
-  },
-  {
-   "tema": "Você sabia? Wilt Chamberlain, 702 assistências em 1967-68",
-   "data": "2026-11-30"
-  },
-  {
-   "tema": "Adivinha quem é: Joel Embiid (70 pontos em 22/1/2024, recorde do 76ers; MVP 2022-23 com 33,1)",
-   "data": "2026-12-01"
-  },
-  {
-   "tema": "2001: 25 anos: Iverson 48 pontos no jogo 1 da final, 107 x 101 Lakers na prorrogação",
-   "data": "2026-12-02"
-  },
-  {
-   "tema": "Número do dia: Justin Edwards 14 pontos, média de 1,8",
-   "data": "2026-12-03"
-  },
-  {
-   "tema": "Adivinha quem é: VJ Edgecombe",
-   "data": "2026-12-03"
-  },
-  {
-   "tema": "História: Hawks eliminou o 76ers em 2021 (4 a 3, jogo 7 103 x 96)",
-   "data": "2026-12-04"
-  }
- ],
- "reels": [
-  {
-   "tema": "Raio-X 76ers x Celtics",
-   "data": "2026-11-11"
-  },
-  {
-   "tema": "Contagem 76ers x Raptors",
-   "data": "2026-11-12"
-  },
-  {
-   "tema": "Raio-X 76ers x Raptors",
-   "data": "2026-11-13"
-  },
-  {
-   "tema": "O começo do 76ers em 3 números (10-3, 8-0, Maxey 26,7)",
-   "data": "2026-11-14"
-  },
-  {
-   "tema": "Contagem 76ers x Pacers",
-   "data": "2026-11-15"
-  },
-  {
-   "tema": "História Nets x 76ers: 1984, o Nets derrubou o campeão",
-   "data": "2026-11-16"
-  },
-  {
-   "tema": "Vitrine: Adivinha quem é (Julius Erving: mais de 30 mil pontos ABA+NBA, MVP 1980-81, Hall da Fama 1993)",
-   "data": "2026-11-17"
-  },
-  {
-   "tema": "História Magic x 76ers nos playoffs: 1999 (76ers 3-1), 2009 (Magic 4-2), play-in 2026 (109 x 97)",
-   "data": "2026-11-18"
-  },
-  {
-   "tema": "Raio-X Magic x 76ers (TikTok): Embiid 12 de 14 no lance livre, Simons 18, Tacko Fall +7",
-   "data": "2026-11-19"
-  },
-  {
-   "tema": "Você sabia? Fo, fo, fo (1983: 12-1 nos playoffs, 65-17)",
-   "data": "2026-11-19"
-  },
-  {
-   "tema": "Na Filadélfia: VJ Edgecombe, o que Nick Nurse viu (24, 13 no último quarto)",
-   "data": "2026-11-20"
-  },
-  {
-   "tema": "História 76ers x Bucks: 2001, Iverson 44 no jogo 7 (108 x 91)",
-   "data": "2026-11-21"
-  },
-  {
-   "tema": "Raio-X Bucks (TikTok): Herro 50, 38 no terceiro quarto",
-   "data": "2026-11-22"
-  },
-  {
-   "tema": "Na Filadélfia: 14-3 e o 76ers saiu cobrando (Nurse e Maxey)",
-   "data": "2026-11-22"
-  },
-  {
-   "tema": "Você sabia? 46-4 em 1966-67",
-   "data": "2026-11-22"
-  },
-  {
-   "tema": "História 76ers x Trail Blazers: final de 1977, 2 a 0 e Portland 4-2, Walton MVP",
-   "data": "2026-11-23"
-  },
-  {
-   "tema": "Vitrine: Adivinha quem é, Charles Barkley (7.079 rebotes)",
-   "data": "2026-11-24"
-  },
-  {
-   "tema": "2001: 25 anos, Iverson e a virada do All-Star de 2001",
-   "data": "2026-11-25"
-  },
-  {
-   "tema": "História 76ers x Heat nos playoffs: 2011, 2018, 2022",
-   "data": "2026-11-25"
-  },
-  {
-   "tema": "Copa NBA: o 76ers se decide na sexta (2-1 no Grupo B)",
-   "data": "2026-11-26"
-  },
-  {
-   "tema": "Duelo da noite: Maxey x Siakam (Pacers)",
-   "data": "2026-11-27"
-  },
-  {
-   "tema": "Quartas da Copa: Hawks x 76ers, 4/12, 21h em Atlanta",
-   "data": "2026-11-28"
-  },
-  {
-   "tema": "Adivinha quem é: Hal Greer, maior cestinha da franquia (21.586)",
-   "data": "2026-11-29"
-  },
-  {
-   "tema": "Na Filadélfia: líder do Leste, mas com 3 dúvidas (Gina Mizell, Inquirer)",
-   "data": "2026-11-30"
-  },
-  {
-   "tema": "Vitrine: Adivinha quem é, Joel Embiid (70 pontos, MVP 2023)",
-   "data": "2026-12-01"
-  },
-  {
-   "tema": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6",
-   "data": "2026-12-01"
-  },
-  {
-   "tema": "Duelo da noite: Maxey 25,1 x Murray 25,9",
-   "data": "2026-12-02"
-  },
-  {
-   "tema": "Sem Embiid, quem segurou o garrafão? (Bona e Tacko Fall)",
-   "data": "2026-12-03"
-  },
-  {
-   "tema": "O carrasco do 76ers? Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
-   "data": "2026-12-04"
-  }
- ],
- "prejogos": [
-  {
-   "jogo": "76ers x Raptors",
-   "data": "2026-11-12"
-  },
-  {
-   "jogo": "76ers x Pacers",
-   "data": "2026-11-15"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data": "2026-11-16"
-  },
-  {
-   "jogo": "Magic x 76ers",
-   "data": "2026-11-18"
-  },
-  {
-   "jogo": "76ers x Trail Blazers",
-   "data": "2026-11-23"
-  },
-  {
-   "jogo": "76ers x Heat",
-   "data": "2026-11-25",
-   "publicado": "X, Instagram e TikTok 12h"
-  },
-  {
-   "jogo": "Pacers x 76ers",
-   "data": "2026-11-27",
-   "publicado": "X, Instagram e TikTok 12h"
-  },
-  {
-   "jogo": "Rockets x 76ers",
-   "data": "2026-11-28",
-   "publicado": "X e Instagram 14h, TikTok 17h"
-  },
-  {
-   "jogo": "76ers x Grizzlies",
-   "data": "2026-12-01",
-   "publicado": "X, Instagram e TikTok 12h"
-  },
-  {
-   "jogo": "76ers x Nuggets",
-   "data": "2026-12-02",
-   "publicado": "X e Instagram 14h, TikTok 17h"
-  },
-  {
-   "jogo": "Hawks x 76ers (quartas da Copa NBA)",
-   "data": "2026-12-04",
-   "publicado": "X, Instagram e TikTok 12h"
-  }
- ],
- "posjogo": [
-  {
-   "jogo": "76ers x Pacers",
-   "data_jogo": "2026-11-15",
-   "gatilho": "trig_0129YJu5PNQ5xQDJSpzWJmcb",
-   "tentativa": 1,
-   "horario": "17h15"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data_jogo": "2026-11-16",
-   "gatilho": "trig_01DXEemwPkj66HzXaGaf5V3W",
-   "tentativa": 1,
-   "horario": "00h00 de 17/11"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data_jogo": "2026-11-16",
-   "gatilho": "trig_011VwUqLP6KgDtCBb9hWxXxL",
-   "tentativa": 2,
-   "horario": "00h35 de 17/11"
-  },
-  {
-   "jogo": "Magic x 76ers",
-   "data_jogo": "2026-11-18",
-   "gatilho": "Claude na conversa (ao vivo)",
-   "tentativa": 1,
-   "horario": "23h37"
-  }
- ],
- "tiktok": [
-  {
-   "formato": "Adivinha quem é",
-   "tema": "Allen Iverson (1,83 m, 31,1 pontos, 56 vitórias em 2000-01)",
-   "data": "2026-11-13"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "8-0 nos jogos apertados (número, LeBron, Maxey)",
-   "data": "2026-11-14"
-  },
-  {
-   "formato": "Reel",
-   "tema": "O começo do 76ers em 3 números",
-   "data": "2026-11-14"
-  },
-  {
-   "formato": "Explicando o 76ers",
-   "tema": "Quem é quem: Maxey, Brown, Embiid, LeBron, Edgecombe, Simons",
-   "data": "2026-11-14"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Pacers + agenda 15 a 23/11",
-   "data": "2026-11-15"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Contagem 76ers x Pacers",
-   "data": "2026-11-15"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "Miller x Iverson: 1999, 2000 e 2001",
-   "data": "2026-11-15"
-  },
-  {
-   "formato": "Pós-jogo",
-   "tema": "76ers 131 x 124 Pacers, LeBron passa Jason Kidd",
-   "data": "2026-11-15"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Raio-X Pacers: 18 x 8 de três, 20 x 7 contra-ataque, 39 x 30 no terceiro quarto",
-   "data": "2026-11-16"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Nets x 76ers: comparativo, pré-jogo, Na Filadélfia",
-   "data": "2026-11-16"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos",
-   "data": "2026-11-16"
-  },
-  {
-   "formato": "Placar em vídeo",
-   "tema": "Nets 123 x 135 76ers: Embiid 37 na volta, Maxey 24 e 9 assistências, 12-3",
-   "data": "2026-11-17"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Raio-X Nets: +10 no lance livre (32/38 x 22/34), 45 no segundo quarto, 47 x 38 rebotes",
-   "data": "2026-11-17"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "10-0 no clutch, 4-0 sem LeBron, frase de Embiid (força)",
-   "data": "2026-11-17"
-  },
-  {
-   "formato": "Adivinha quem é (vitrine)",
-   "tema": "Julius Erving (Dr. J)",
-   "data": "2026-11-17"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Magic x 76ers: comparativo (azul), pré-jogo, Brown fora",
-   "data": "2026-11-18"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "76ers x Magic nos playoffs: 1999, 2009 e play-in 2026",
-   "data": "2026-11-18"
-  },
-  {
-   "formato": "Placar em vídeo",
-   "tema": "Magic 116 x 121 76ers: virada depois de perder por 17",
-   "data": "2026-11-18"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Raio-X Magic: sem Maxey, Embiid 12 de 14 no lance livre, Simons 18, Tacko Fall +7",
-   "data": "2026-11-19"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "7-1 fora de casa + Maxey com dor no pé direito",
-   "data": "2026-11-19"
-  },
-  {
-   "formato": "Você sabia?",
-   "tema": "Fo, fo, fo: Moses Malone e o 12-1 de 1983",
-   "data": "2026-11-19"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "13-3 melhor começo em 26 anos + 2000-01 + cautela de Nurse",
-   "data": "2026-11-20"
-  },
-  {
-   "formato": "Reel",
-   "tema": "VJ Edgecombe, o que Nick Nurse viu",
-   "data": "2026-11-20"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo 76ers x Bucks: prejogo, comparativo, relatório",
-   "data": "2026-11-21"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "2001: Iverson 44 no jogo 7 contra o Bucks",
-   "data": "2026-11-21"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Raio-X Bucks: Herro 50, 38 no terceiro quarto, pergunta quem decidiu",
-   "data": "2026-11-22"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "LeBron 24 temporadas, 21 pontos aos 41",
-   "data": "2026-11-22"
-  },
-  {
-   "formato": "Você sabia?",
-   "tema": "1966-67: 46-4, 68-13 e o fim dos 8 títulos do Celtics",
-   "data": "2026-11-22"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo 76ers x Blazers: capa, comparativo, prejogo, Brown provável, palpite",
-   "data": "2026-11-23"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "1977: 2 a 0 e o título escapou",
-   "data": "2026-11-23"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Blazers: 59 a 42, LeBron 23, defesa 122,6",
-   "data": "2026-11-24"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "6 das 14 vitórias foram viradas",
-   "data": "2026-11-24"
-  },
-  {
-   "formato": "Adivinha quem é",
-   "tema": "Charles Barkley (vitrine)",
-   "data": "2026-11-24"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo 76ers x Heat: capa, comparativo, prejogo, pivô reserva, palpite",
-   "data": "2026-11-25"
-  },
-  {
-   "formato": "História do confronto",
-   "tema": "Playoffs: Heat 2 de 3 séries (2011, 2018, 2022)",
-   "data": "2026-11-25"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Heat: 1 de 7, 4 de 6, 29 assistências",
-   "data": "2026-11-26"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "LeBron 126 triplos-duplos",
-   "data": "2026-11-26"
-  },
-  {
-   "formato": "Explicando o 76ers",
-   "tema": "Copa NBA: 2-1 no Grupo B, decide na sexta",
-   "data": "2026-11-26"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Pacers x 76ers: capa, comparativo, prejogo, Na Filadélfia, palpite",
-   "data": "2026-11-27"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Duelo Maxey x Siakam",
-   "data": "2026-11-27"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Pacers: 30 a 14, Barlow 6 de 7, LeBron 11 de 17",
-   "data": "2026-11-28"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Rockets x 76ers: prejogo, desfalques, palpite",
-   "data": "2026-11-28"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Quartas da Copa: Hawks x 76ers",
-   "data": "2026-11-28"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Rockets: 59%, 36 assistências, 9 de 34",
-   "data": "2026-11-29"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Agenda da semana e Na Filadélfia (zona)",
-   "data": "2026-11-29"
-  },
-  {
-   "formato": "Adivinha quem é",
-   "tema": "Hal Greer",
-   "data": "2026-11-29"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "16-5 com saldo de time mediano (+1,2)",
-   "data": "2026-11-30"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Você sabia? Wilt 702 assistências",
-   "data": "2026-11-30"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Na Filadélfia: 3 dúvidas (Mizell)",
-   "data": "2026-11-30"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo 76ers x Grizzlies: capa Embiid e LeBron voltam, prejogo, Na Filadélfia, palpite",
-   "data": "2026-12-01"
-  },
-  {
-   "formato": "Adivinha quem é",
-   "tema": "Joel Embiid, 70 pontos (vitrine)",
-   "data": "2026-12-01"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Grizzlies: 15 a 2, banco 40 a 13, Barlow 16",
-   "data": "2026-12-02"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo 76ers x Nuggets: prejogo, comparativo, Hudrick, palpite",
-   "data": "2026-12-02"
-  },
-  {
-   "formato": "Reel",
-   "tema": "Duelo Maxey x Murray",
-   "data": "2026-12-02"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Raio-X Nuggets: 55 a 38 nos rebotes, 12 roubos, Edgecombe 26",
-   "data": "2026-12-03"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Número do dia: Justin Edwards 14 (média de 1,8)",
-   "data": "2026-12-03"
-  },
-  {
-   "formato": "Adivinha quem é",
-   "tema": "VJ Edgecombe (Bahamas, escolha 3 de 2025)",
-   "data": "2026-12-03"
-  },
-  {
-   "formato": "Carrossel",
-   "tema": "Pré-jogo Hawks x 76ers (Copa): capa jogo único, prejogo, prêmio, comparativo, palpite",
-   "data": "2026-12-04"
-  },
-  {
-   "formato": "Reel",
-   "tema": "O carrasco do 76ers? (Hawks)",
-   "data": "2026-12-04"
-  }
- ],
- "agendas": [
-  {
-   "periodo": "15/11 a 23/11",
-   "data": "2026-11-15"
-  },
-  {
-   "periodo": "30/11 a 06/12",
-   "data": "2026-11-29"
-  }
- ],
- "trilhas": [
-  {
-   "estilo": "drumline",
-   "video": "tiktok-historia-pacers.mp4",
-   "data": "2026-11-15"
-  },
-  {
-   "estilo": "arena",
-   "video": "tiktok-posjogo-pacers.mp4",
-   "data": "2026-11-15"
-  },
-  {
-   "estilo": "trap",
-   "video": "tiktok-raiox-pacers.mp4",
-   "data": "2026-11-16"
-  },
-  {
-   "estilo": "drumline",
-   "video": "reel-historia-nets.mp4",
-   "data": "2026-11-16"
-  },
-  {
-   "estilo": "arena",
-   "video": "tiktok-posjogo-nets.mp4",
-   "data": "2026-11-17"
-  },
-  {
-   "estilo": "trap",
-   "video": "tiktok-raiox-nets.mp4",
-   "data": "2026-11-17"
-  },
-  {
-   "estilo": "pop",
-   "video": "reel-vitrine-adivinha-erving.mp4",
-   "data": "2026-11-17"
-  },
-  {
-   "estilo": "drumline",
-   "video": "reel-historia-magic.mp4",
-   "data": "2026-11-18"
-  },
-  {
-   "estilo": "house",
-   "video": "tiktok-posjogo-magic.mp4",
-   "data": "2026-11-18"
-  },
-  {
-   "estilo": "trap",
-   "video": "tiktok-raiox-magic.mp4",
-   "data": "2026-11-19"
-  },
-  {
-   "estilo": "lofi",
-   "video": "reel-vocesabia-1983.mp4",
-   "data": "2026-11-19"
-  },
-  {
-   "estilo": "house",
-   "video": "reel-edgecombe.mp4",
-   "data": "2026-11-20"
-  },
-  {
-   "estilo": "drumline",
-   "video": "reel-historia-bucks.mp4",
-   "data": "2026-11-21"
-  },
-  {
-   "estilo": "arena",
-   "video": "tiktok-posjogo-bucks.mp4",
-   "data": "2026-11-21"
-  },
-  {
-   "estilo": "trap",
-   "video": "tiktok-raiox-bucks.mp4",
-   "data": "2026-11-22"
-  },
-  {
-   "estilo": "house",
-   "video": "reel-nurse-cobra.mp4",
-   "data": "2026-11-22"
-  },
-  {
-   "estilo": "lofi",
-   "video": "reel-vocesabia-1967.mp4",
-   "data": "2026-11-22"
-  },
-  {
-   "estilo": "arena",
-   "video": "reel-historia-blazers.mp4",
-   "data": "2026-11-23"
-  },
-  {
-   "estilo": "pop",
-   "video": "reel-vitrine-barkley.mp4",
-   "data": "2026-11-24"
-  },
-  {
-   "estilo": "lofi",
-   "video": "reel-2001-allstar.mp4",
-   "data": "2026-11-25"
-  },
-  {
-   "estilo": "drumline",
-   "video": "reel-historia-heat.mp4",
-   "data": "2026-11-25"
-  },
-  {
-   "estilo": "house",
-   "video": "reel-copa.mp4",
-   "data": "2026-11-26"
-  },
-  {
-   "estilo": "trap",
-   "video": "reel-duelo-pacers.mp4",
-   "data": "2026-11-27"
-  },
-  {
-   "estilo": "arena",
-   "video": "reel-quartas.mp4",
-   "data": "2026-11-28"
-  },
-  {
-   "estilo": "lofi",
-   "video": "reel-greer.mp4",
-   "data": "2026-11-29"
-  },
-  {
-   "estilo": "house",
-   "video": "reel-duvidas.mp4",
-   "data": "2026-11-30"
-  },
-  {
-   "estilo": "pop",
-   "video": "reel-vitrine-embiid.mp4",
-   "data": "2026-12-01"
-  },
-  {
-   "estilo": "drumline",
-   "video": "reel-topo.mp4",
-   "data": "2026-12-01"
-  },
-  {
-   "estilo": "trap",
-   "video": "reel-duelo.mp4",
-   "data": "2026-12-02"
-  },
-  {
-   "estilo": "house",
-   "video": "reel-garrafao.mp4",
-   "data": "2026-12-03"
-  },
-  {
-   "estilo": "lofi",
-   "video": "reel-adivinha-edgecombe.mp4",
-   "data": "2026-12-03"
-  },
-  {
-   "estilo": "arena",
-   "video": "reel-carrasco.mp4",
-   "data": "2026-12-04"
-  }
- ],
- "fatos": [
-  {
-   "fato": "76ers x Pacers: 4 séries de playoff (1981, 1999, 2000, 2001), 116 a 89 na temporada regular",
-   "canal": "tiktok, x, instagram story",
-   "data": "2026-11-15"
-  },
-  {
-   "fato": "Metro Philadelphia (Tim Sullivan): sem Embiid, bola precisa girar; palpite 113 x 108",
-   "canal": "x",
-   "data": "2026-11-15"
-  },
-  {
-   "fato": "Pré-jogo Pacers: Embiid fora, primeiro duelo 114 x 109",
-   "canal": "todos",
-   "data": "2026-11-15"
-  },
-  {
-   "fato": "Placar 76ers 131 x 124 Pacers; Brown 31, Maxey 27; LeBron passa Jason Kidd (terceiro em assistências, 12.092)",
-   "canal": "x, instagram",
-   "data": "2026-11-15"
-  },
-  {
-   "fato": "LeBron passa Jason Kidd: 12.092 assistências, terceiro da história",
-   "canal": "todos",
-   "data": "2026-11-15"
-  },
-  {
-   "fato": "Raio-X Pacers: 18 x 8 bolas de três, 20 x 7 contra-ataque (12 de Maxey), 39 x 30 no terceiro quarto, 62 pontos do Pacers no garrafão",
-   "canal": "todos",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "Pré-jogo Nets x 76ers: Embiid dúvida (ESPN), segundo jogo em duas noites, 11-3 x 3-9",
-   "canal": "todos",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "Na Filadélfia: Bryan Toporek (Liberty Ballers) e a falta de pivô reserva",
-   "canal": "x, instagram story, tiktok",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "Comparativo Nets x 76ers: 112,6 x 110,2 pontos, 110,4 x 116,4 sofridos, 76ers 5-1 fora, Nets 1-3 em casa",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos; 76ers 3 x 1 em séries (1979, 2019, 2023)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "LeBron terceiro em assistências na história (12.092, passou Kidd)",
-   "canal": "x",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "LeBron fora contra o Nets (controle das costas, segundo jogo em duas noites); Embiid dúvida",
-   "canal": "x",
-   "data": "2026-11-16"
-  },
-  {
-   "fato": "Placar Nets 123 x 135 76ers: Embiid 37 na volta (13 de 22, 9 de 10 nos lances livres), Maxey 24 e 9 assistências, Edgecombe 14 e 9 rebotes, sem LeBron, maior vantagem 24, 12-3",
-   "canal": "todos",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "Embiid: 'Tudo o que eu faço tem que ser com força' (ESPN, Kris Rhim)",
-   "canal": "x, instagram story, tiktok",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "Raio-X Nets: 32/38 x 22/34 no lance livre, 45 x 33 no segundo quarto (78 x 59 no intervalo), 47 x 38 rebotes (Brown 13, Wade 11); Brown faz exames",
-   "canal": "todos",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "76ers 10-0 no clutch (Nets chegou a 4 com 1min14, Embiid fechou de três)",
-   "canal": "todos",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "76ers 4-0 sem LeBron",
-   "canal": "tiktok (apoio no Raio-X)",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "Adivinha quem é: Julius Erving (mais de 30 mil pontos ABA+NBA, MVP 1980-81, Hall da Fama 1993); Iverson já saiu em 13/11",
-   "canal": "todos",
-   "data": "2026-11-17"
-  },
-  {
-   "fato": "Pré-jogo Magic x 76ers: 12-3 e 6-1 fora x 6-7 e 1-4 em casa, Magic com 4 seguidas; LeBron e Embiid fora do relatório",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "Jaylen Brown fora contra o Magic (posterior da coxa esquerda), 31 pontos nos 2 últimos jogos (Inquirer, Gina Mizell)",
-   "canal": "x, instagram story, tiktok",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "2001: 4 prêmios em 2000-01 (Iverson MVP, Mutombo Defensor, McKie Sexto Homem, Larry Brown Técnico), 56 vitórias",
-   "canal": "x, instagram",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "76ers x Magic nos playoffs: 1-1 em séries (1999 76ers 3-1, 2009 Magic 4-2); play-in 15/04/2026 76ers 109 x 97, Maxey 31",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "Franz Wagner, o desafio: 24,2 pontos, 6,8 rebotes e 8,3 assistências; 4 jogos seguidos de 30+ até os 21 de segunda; Wade e Caldwell-Pope na marcação (Liberty Ballers, Harrison Grimm)",
-   "canal": "x, instagram",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "Dean Wade dúvida contra o Magic, dor no posterior da coxa esquerda (relatório da NBA, CBS Sports, Sixer Sense)",
-   "canal": "x",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "Virada sobre o Magic, 116 x 121: perdia por 17 no 1º tempo, 4º quarto de 29 x 19, Edgecombe 13 no quarto (24 no jogo), Embiid 26, LeBron 22",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-18"
-  },
-  {
-   "fato": "Raio-X Magic: vitória sem Maxey (dor no pé direito) e Brown; Embiid 12 de 14 no lance livre x Magic 9 de 17; Simons 18 como titular pela primeira vez na temporada e a bola de três final; Tacko Fall +7 em 10 minutos com 3 tocos; Edgecombe 24, recorde dele na temporada; Philon Jr. 10 em 17 min",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-19"
-  },
-  {
-   "fato": "76ers 7-1 fora de casa, 6-2 em casa (ESPN e Yardbarker)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-19"
-  },
-  {
-   "fato": "Maxey fora contra o Magic, dor no pé direito, saiu do aquecimento; tinha jogado os 15 jogos (TSN, RotoWire/Inquirer)",
-   "canal": "instagram story, tiktok",
-   "data": "2026-11-19"
-  },
-  {
-   "fato": "Você sabia? Moses Malone, fo fo fo: 1983, 4-0 Knicks, 4-1 Bucks, 4-0 Lakers, 12-1; 65-17; Malone MVP e MVP das finais",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-19"
-  },
-  {
-   "fato": "76ers 13-3, melhor começo em 26 anos; 2000-01 abriu 14-2 e foi à final (AP via CBS Philadelphia; SB Nation, Paul Hudrick)",
-   "canal": "x, instagram, tiktok, instagram story",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "From Brazil: virada em Orlando, down 17, sem Maxey e Brown; Edgecombe 13 no último quarto, Simons a bola de três final",
-   "canal": "x, instagram",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Nurse sobre Edgecombe: 'ele sente onde a bola vai estar, e é bem atlético' (NBC Sports Philadelphia via ClutchPoints); 24 pontos (recorde na temporada), 13 no último quarto, 8 rebotes, 6 assistências, 2 roubos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey, Brown e Wade: cautela, segundo Nurse (Kris Rhim, ESPN, via The Sixer Sense); sem status para o Bucks",
-   "canal": "tiktok",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
-   "canal": "x",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
-   "canal": "instagram",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Relatório 76ers x Bucks (20/11): Maxey dúvida (pé direito), Brown e Wade fora, Barlow provável (pode estrear), Bona fora (PhillyVoice, Heavy)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-21"
-  },
-  {
-   "fato": "Barlow pode estrear: perdeu os 16 primeiros jogos (costas); Nurse: deve jogar mais de pivô (PhillyVoice)",
-   "canal": "x",
-   "data": "2026-11-21"
-  },
-  {
-   "fato": "Comparativo 76ers x Bucks: 13-3 x 1-15; 114,5/111,6 x 108,1/121,1; Bucks 15 bolas de três por jogo (Fox Sports)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-21"
-  },
-  {
-   "fato": "Último duelo 24/10: 76ers 127 x 116 Bucks, Embiid 28/11/10 (10º triplo-duplo na carreira), Brown 27, Maxey 26 (NBC Philadelphia)",
-   "canal": "instagram",
-   "data": "2026-11-21"
-  },
-  {
-   "fato": "2001, final do Leste, jogo 7 (3/6/2001): 76ers 108 x 91 Bucks, Iverson 44 (17 de 33), Mutombo 23 e 19 (NBA.com, UPI, KYW)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-21"
-  },
-  {
-   "fato": "Agenda 23 a 28/11: Blazers 21h, Heat 19h, Pacers x 76ers 21h30, Rockets x 76ers 22h30 (ESPN)",
-   "canal": "x, instagram",
-   "data": "2026-11-22"
-  },
-  {
-   "fato": "Raio-X Bucks: 38 no terceiro quarto (60-59 para 98-92), 30 de Simons 18 e Barlow 12, 37 do Bucks no último quarto; vencia por 10 a 2 min do fim; 12-0 no clutch (ESPN Kris Rhim, SB Nation, B/R)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-22"
-  },
-  {
-   "fato": "LeBron 24 temporadas, primeiro da história; 41 anos; 21/6/6/3 contra o Bucks (NBA.com, Reuters, B/R)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-22"
-  },
-  {
-   "fato": "Nurse 'temos que fechar um pouco melhor', LeBron 'queríamos fechar muito melhor', Maxey 'temos que jogar 48 minutos' (ESPN, Kris Rhim)",
-   "canal": "x, instagram",
-   "data": "2026-11-22"
-  },
-  {
-   "fato": "1966-67: começo 46-4, 68-13, campeão (4-1 no Celtics octacampeão, 4-2 no Warriors), Chamberlain MVP (NBA.com, Inquirer)",
-   "canal": "tiktok, instagram story",
-   "data": "2026-11-22"
-  },
-  {
-   "fato": "Pré-jogo Blazers: 76ers 14-3, 5 seguidas; Blazers 10-6 (Yahoo/Heavy, Sports Mole, Rip City Radio)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-23"
-  },
-  {
-   "fato": "Relatório: Brown, Wade e Bona prováveis; Morant fora no Blazers (PhillyVoice, Adam Aaronson)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-23"
-  },
-  {
-   "fato": "Comparativo Blazers: 115,5/112,6 x 116,1/110,3; três por jogo 12,1 x 15,4 (Rip City Radio)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-23"
-  },
-  {
-   "fato": "Simons: 7 temporadas no Portland, troca de 2025 com o Boston por Jrue Holiday (Sports Mole, NBA.com, CBS)",
-   "canal": "instagram",
-   "data": "2026-11-23"
-  },
-  {
-   "fato": "Final de 1977: 76ers 2-0, Portland ganhou 4 seguidas, 4-2, Walton MVP (Basketball-Reference, NBA.com, Inquirer)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-23"
-  },
-  {
-   "fato": "Raio-X Blazers: 69 x 69 no intervalo, 59 a 42 no segundo tempo; LeBron 23 (máximo pelo 76ers), 4 de 5 de três (AP, NBC)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-24"
-  },
-  {
-   "fato": "Defesa 29ª nos últimos 6 jogos, 122,6 pontos por 100 posses (Inquirer, Gina Mizell)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-24"
-  },
-  {
-   "fato": "6 das 14 vitórias foram viradas de 10 pontos ou mais (NBC Sports Philadelphia, Cole Weintraub)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-24"
-  },
-  {
-   "fato": "Barkley: 7.079 rebotes pelo 76ers, terceiro do time; 1984-1992; Sir Charles (NBA.com, Land of Basketball)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-24"
-  },
-  {
-   "fato": "Pré-jogo Heat: Copa NBA, 19h; Embiid improvável (doença), Giannis dúvida (PhillyVoice, Adam Aaronson); 14-4 x 10-6, Heat 10 de 12 (Keith Pompey)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-25"
-  },
-  {
-   "fato": "Heat ganhou 6 dos últimos 7 duelos; 77-68 Heat na temporada regular (Keith Pompey, Champs or Chumps)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-25"
-  },
-  {
-   "fato": "Murphy (Inquirer): precisa de pivô reserva; sem Embiid, 2 derrotas em 4, por 30 somados",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-25"
-  },
-  {
-   "fato": "2001: All-Star, Leste 21 atrás a 9 min, Iverson 15 dos 25, 111 x 110, MVP; técnico Larry Brown",
-   "canal": "x, instagram",
-   "data": "2026-11-25"
-  },
-  {
-   "fato": "Playoffs 76ers x Heat: 2011 Heat 4-1, 2018 76ers 4-1, 2022 Heat 4-2",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-25"
-  },
-  {
-   "fato": "Raio-X Heat: Heat 1 de 7 de três no 2º quarto, 62 x 53 no intervalo; LeBron 4 de 6 de três; 29 assistências; Maxey 30 (maior desde 38 em 31/10); Brown saiu no intervalo (coxa)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-26"
-  },
-  {
-   "fato": "LeBron 126 triplos-duplos, primeiro pelo 76ers, quinto da história, mais velho da NBA a fazer um (AP, Inquirer, sixers.com)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-26"
-  },
-  {
-   "fato": "Copa NBA: 76ers 2-1 no Grupo B, igual ao Heat; Cavaliers tem desempate sobre o 76ers, 76ers sobre o Heat; sexta contra o Pacers decide (Inquirer, NBC Sports Philadelphia)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-26"
-  },
-  {
-   "fato": "Jaylen Brown faz exame na coxa esquerda, dúvida para o Pacers",
-   "canal": "x, instagram",
-   "data": "2026-11-26"
-  },
-  {
-   "fato": "Copa NBA: vitória sobre o Pacers dá as quartas pela primeira vez, derrota elimina (Noah Levick, NBC Sports Philadelphia); Brown fora, Embiid dúvida",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-27"
-  },
-  {
-   "fato": "Comparativo Pacers x 76ers: 15-4 x 6-12, 7 x 4 nos últimos 10, 76ers 2-0 na temporada (114 x 109 e 131 x 124) (NBA.com)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-27"
-  },
-  {
-   "fato": "Duelo Maxey x Siakam: Maxey 27 nos dois jogos contra o Pacers, Siakam 23 por jogo e cestinha há 9 jogos (NBA.com)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-27"
-  },
-  {
-   "fato": "From Brazil: Maxey 30 e primeiro triplo-duplo de LeBron pelo 76ers (111 x 104 Heat)",
-   "canal": "x, instagram",
-   "data": "2026-11-27"
-  },
-  {
-   "fato": "3-2 sem Embiid nesta temporada (NBA.com)",
-   "canal": "instagram story",
-   "data": "2026-11-27"
-  },
-  {
-   "fato": "LeBron (lombar), Embiid (pé direito) e Brown (coxa) fora contra o Rockets, segunda noite seguida (Kris Rhim, ESPN)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "Raio-X Pacers: 30 a 14 no terceiro quarto; Barlow 6 de 7 no primeiro jogo como titular; LeBron 11 de 17 de três em 3 jogos e 5 seguidos com 20+",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "Pré-jogo Rockets: 22h30, NBA League Pass, 16-4 e 7 de 8",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "Na Filadélfia: Levick, a zona cobriu a noite ruim de Maxey (1 de 7 no primeiro tempo)",
-   "canal": "x, instagram",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "Quartas da Copa: Hawks x 76ers, 4/12, 21h, Atlanta; final 11/12 em Indianápolis (AP)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "7 de 8 vitórias (AP); quem assume em Houston",
-   "canal": "instagram story",
-   "data": "2026-11-28"
-  },
-  {
-   "fato": "Raio-X Rockets: 59% de acerto do Rockets, 36 assistências contra 23, 76ers 9 de 34 de três (4 de 5 no início)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-29"
-  },
-  {
-   "fato": "Agenda 30/11 a 06/12: Grizzlies, Nuggets, Hawks (quartas da Copa)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-29"
-  },
-  {
-   "fato": "Na Filadélfia: Levick, o Rockets estava pronto para a zona",
-   "canal": "x, tiktok",
-   "data": "2026-11-29"
-  },
-  {
-   "fato": "Hal Greer, maior cestinha da franquia, 21.586 pontos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-29"
-  },
-  {
-   "fato": "Stories: a zona continua? e quem volta primeiro?",
-   "canal": "instagram story",
-   "data": "2026-11-29"
-  },
-  {
-   "fato": "Saldo de +1,2 por jogo (113,8 x 112,6), campanha esperada 11-10 contra 16-5 real (Basketball-Reference)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Wilt Chamberlain, 702 assistências em 1967-68, líder da NBA no total, e MVP (NBA.com e Land of Basketball)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Na Filadélfia: Gina Mizell, balanço de 21 jogos: titulares -4,1 em 120 minutos, pivô reserva, saúde",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Stories: Maxey décimo no MVP Ladder da NBA.com e palpite do Grizzlies",
-   "canal": "instagram story",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
-   "canal": "x",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
-   "canal": "instagram",
-   "data": "2026-11-30"
-  },
-  {
-   "fato": "Pré-jogo Grizzlies: 21h, NBA League Pass, Embiid e LeBron voltam, Brown e Wade fora",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "Na Filadélfia: Levick, Embiid e LeBron jogam hoje e devem folgar contra o Nuggets (back-to-back)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "Vitrine Adivinha quem é: Embiid, 70 pontos, recorde do 76ers (Wilt 68); MVP 2023 com 33,1",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6; Memphis perdeu para o Lakers 103 x 95 e vem sem Edey e Boozer",
-   "canal": "x, instagram",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "Stories: duelo de topo e você poupava a dupla?",
-   "canal": "instagram story",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "estreia do uniforme preto Specter Edition",
-   "canal": "x",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "estreia do uniforme preto Specter Edition",
-   "canal": "instagram",
-   "data": "2026-12-01"
-  },
-  {
-   "fato": "Raio-X Grizzlies: 15 a 2 nos 6 minutos finais (Memphis 4min06 sem cesta), banco 40 a 13, Barlow 16 e 3 roubos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "2001: Iverson 48 no jogo 1 da final, 76ers 107 x 101 Lakers na prorrogação",
-   "canal": "x, instagram story",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Pré-jogo Nuggets: 21h, NBA League Pass, back-to-back, Embiid e LeBron devem folgar (AP), Brown e Wade fora",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Na Filadélfia: Hudrick (Liberty Ballers), Embiid não foge do Jokic; quinteto completo em 8 de 21 jogos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Comparativo: Nuggets sofre 115,0 pontos e 14,1 bolas de três por jogo (B-Ref até 30/11)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Duelo Maxey 25,1 x Murray 25,9",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Stories: você viu a final de 2001? e quem é o cestinha hoje?",
-   "canal": "instagram story",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch, primeiro no 76ers",
-   "canal": "x",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch, primeiro no 76ers",
-   "canal": "instagram",
-   "data": "2026-12-02"
-  },
-  {
-   "fato": "Raio-X Nuggets: rebotes 55 a 38 (19 de ataque), 12 roubos x 4, Edgecombe 26 (recorde na temporada)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Justin Edwards 14 pontos, chegou com média de 1,8 (Sixers Wire)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Garrafão sem Embiid: Bona 14 e 15 (8 de ataque), Fall 8 e 3 tocos",
-   "canal": "x, instagram",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Adivinha quem é: VJ Edgecombe (Bahamas, escolha 3 de 2025, 16 pontos como novato)",
-   "canal": "tiktok",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Stories: o 76ers passa pelo Hawks na Copa? e quem é o cara do 76ers?",
-   "canal": "instagram story",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Maxey bravo: briga com Gordon por Edwards, técnicas, virada no 1º quarto (Inquirer)",
-   "canal": "x",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Maxey bravo: briga com Gordon por Edwards, técnicas, virada no 1º quarto (Inquirer)",
-   "canal": "instagram",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Power rankings: 18-5 e caindo (ESPN 4º, NBC 5º, NBA.com 6º), Inquirer",
-   "canal": "x",
-   "data": "2026-12-03"
-  },
-  {
-   "fato": "Pré-jogo Hawks x 76ers, quartas da Copa: jogo único, primeira semifinal em jogo, Embiid e LeBron voltam",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "Prêmio da Copa: US$ 60.499 nas quartas, 120.997 na semifinal, 604.985 no título (Gina Mizell, Inquirer)",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "From Brazil: 119 x 103 Nuggets sem LeBron, Embiid e Brown",
-   "canal": "x, instagram",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "Comparativo: 76ers menos bolas perdidas da NBA (11,5) x Hawks 2º em roubos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "Carrasco: Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "Stories: Daniels 3,0 roubos e quem decide hoje?",
-   "canal": "instagram story",
-   "data": "2026-12-04"
-  },
-  {
-   "fato": "Na Filadélfia: 14 no elenco, vaga 15 espera (teto, US$ 12 mil de folga se contratar agora), Aaronson/PhillyVoice",
-   "canal": "x, instagram",
-   "data": "2026-12-04"
-  }
- ],
- "rodadas": {
-  "manha": "2026-12-04 08:02 feito (13 posts agendados: X 12h pré-jogo, 15h30 prêmio da Copa, 16h From Brazil, 16h30 comparativo, 18h reel carrasco, 20h aquecimento; Instagram 12h carrossel de 5, 16h From Brazil, 18h reel, stories 13h30 e 20h; TikTok 12h carrossel de 5, 18h reel). Hawks x 76ers 21h, quartas da Copa: o ao vivo é da rodada das 10h47. Sem promoção hoje (houve ontem). Sem notícia nova na varredura.",
-  "radar": "2026-12-04 12:58 feito (turno das 12h51: a 15ª vaga do elenco, Adam Aaronson/PhillyVoice; X 13h10, Instagram 14h30 carrossel de 2, feed com 4; relatório de lesões sem mudança desde a manhã; canais conectados)",
-  "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
-  "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
-  "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
-  "vigia": "2026-11-29 não rodou"
- },
- "plano": [
-  {
-   "canal": "x",
-   "hora": "12:00",
-   "formato": "prejogo (amarelo)",
-   "gancho": "Hoje tem Hawks x 76ers, quartas da Copa NBA",
-   "fato": "jogo único, Embiid e LeBron voltam, Brown e Wade fora"
-  },
-  {
-   "canal": "instagram, tiktok",
-   "hora": "12:00",
-   "formato": "carrossel de 5 (capa azul, prejogo, manchete, comparativo, palpite)",
-   "gancho": "Hoje tem Hawks x 76ers / Onde assistir 76ers hoje",
-   "fato": "jogo único, semifinal inédita"
-  },
-  {
-   "canal": "instagram story",
-   "hora": "13:30",
-   "formato": "número azul",
-   "gancho": "3,0 roubos de Dyson Daniels",
-   "fato": "76ers é quem menos perde a bola"
-  },
-  {
-   "canal": "x",
-   "hora": "15:30",
-   "formato": "manchete (branco, Notícia)",
-   "gancho": "Semifinal vale US$ 120.997 por jogador",
-   "fato": "prêmios da Copa (Gina Mizell, Inquirer)"
-  },
-  {
-   "canal": "x, instagram",
-   "hora": "16:00",
-   "formato": "From Brazil (amarelo, inglês, @sixers)",
-   "gancho": "No LeBron, no Embiid, no problem",
-   "fato": "119 x 103 Nuggets, Edgecombe 26, Maxey 26-11-7"
-  },
-  {
-   "canal": "x",
-   "hora": "16:30",
-   "formato": "comparativo (branco)",
-   "gancho": "Quem menos perde a bola x quem mais rouba",
-   "fato": "bolas perdidas 11,5 x 14,7 (Fox), ranking (Yahoo)"
-  },
-  {
-   "canal": "x, instagram, tiktok",
-   "hora": "18:00",
-   "formato": "reel (gancho azul, arena)",
-   "gancho": "O carrasco do 76ers?",
-   "fato": "2021 Hawks 4 a 3; 4 a 0 na temporada passada"
-  },
-  {
-   "canal": "x",
-   "hora": "20:00",
-   "formato": "aquecimento (texto)",
-   "gancho": "Falta 1 hora: Hawks x 76ers",
-   "fato": "18-5 x 13-8, palpite 114 x 109"
-  },
-  {
-   "canal": "instagram story",
-   "hora": "20:00",
-   "formato": "cartaz amarelo",
-   "gancho": "Quem decide hoje?",
-   "fato": "Maxey, LeBron ou Embiid"
-  },
-  {
-   "canal": "x",
-   "hora": "13:10",
-   "formato": "numero (branco, Na Filadélfia)",
-   "gancho": "O 76ers joga com 14 no elenco",
-   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
-  },
-  {
-   "canal": "instagram",
-   "hora": "14:30",
-   "formato": "carrossel de 2 (numero branco, pergunta amarela)",
-   "gancho": "O 76ers joga com 14 no elenco principal",
-   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
-  }
- ],
- "fios": [
-  {
-   "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-   "valor": "13-0, melhor da NBA",
-   "ate": "jogo de 1/12 (Grizzlies)",
-   "fonte": "Inquirer (Gina Mizell) e NBC Sports Philadelphia (Noah Levick), 1/12",
-   "ultimo_post": "10-0, em 17/11; o 12-0 entrou como apoio no número do dia de 30/11",
-   "proximo_marco": "15-0 ou recorde; 11-0 não sai"
-  },
-  {
-   "fio": "LeBron James em assistências na carreira",
-   "valor": "12.092, terceiro da história; o próximo é Chris Paul",
-   "ate": "jogo de 15/11 (Pacers)",
-   "fonte": "radar de 16/11",
-   "ultimo_post": "16/11 no X (radar das 12h51)",
-   "proximo_marco": "passar Chris Paul e virar o segundo da história"
-  },
-  {
-   "fio": "Campanha sem LeBron James",
-   "valor": "4-1 (a sequência sem LeBron acabou: Rockets 131 x 93 em 28/11)",
-   "ate": "jogo de 28/11 (Rockets)",
-   "fonte": "AP e NBC Sports Philadelphia (28/11), sobre o 4-0 anterior",
-   "ultimo_post": "17/11 (TikTok, carrossel; apoio no Raio-X)",
-   "proximo_marco": "só volta se for marca notável"
-  },
-  {
-   "fio": "Campanha fora de casa",
-   "valor": "7-1 (6-2 em casa)",
-   "ate": "jogo de 18/11 (Magic); desde então perdeu em Houston (28/11), número atual a conferir",
-   "fonte": "ESPN e Yardbarker",
-   "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
-   "proximo_marco": "só volta se virar a melhor da liga, com fonte"
-  },
-  {
-   "fio": "Melhor começo desde 2000-01",
-   "valor": "14-3 (2000-01 abriu 14-2; marca de 2000-01 não é mais igualável)",
-   "ate": "jogo de 21/11 (Bucks, 132 x 129)",
-   "fonte": "PhillyVoice (Adam Aaronson, 21/11): 14-3; ESPN (Kris Rhim): melhor começo em 17 jogos desde 2000-01, empatado na melhor campanha da NBA",
-   "ultimo_post": "20/11 (número do dia em todos os canais)",
-   "proximo_marco": "a definir; 14-2 de 2000-01 ficou para trás"
-  },
-  {
-   "fio": "Viradas de 10 pontos ou mais",
-   "valor": "6 das 14 vitórias",
-   "ate": "jogo de 21/11 (Bucks)",
-   "fonte": "NBC Sports Philadelphia (Cole Weintraub, 23/11)",
-   "ultimo_post": "24/11 (número do dia em todos os canais)",
-   "proximo_marco": "só volta com número redondo ou recorde"
-  },
-  {
-   "fio": "Triplos-duplos de LeBron James",
-   "valor": "126 na carreira (quinto da história), 1 pelo 76ers",
-   "ate": "jogo de 25/11 (Heat)",
-   "fonte": "AP, Inquirer e sixers.com",
-   "ultimo_post": "26/11 (número do dia em todos os canais)",
-   "proximo_marco": "subir no ranking histórico"
-  },
-  {
-   "fio": "Campanha sem Joel Embiid",
-   "valor": "3-2",
-   "ate": "jogo de 25/11 (Heat)",
-   "fonte": "NBA.com (prévia do Pacers, 26/11)",
-   "ultimo_post": "27/11 (story do Instagram)",
-   "proximo_marco": "só volta com sequência ou número redondo"
-  },
-  {
-   "fio": "Jogos seguidos de LeBron James com 20 pontos ou mais",
-   "valor": "5",
-   "ate": "jogo de 27/11 (Pacers)",
-   "fonte": "Noah Levick, NBC Sports Philadelphia",
-   "ultimo_post": "28/11 (apoio no Raio-X)",
-   "proximo_marco": "10 seguidos ou recorde pessoal na temporada"
-  },
-  {
-   "fio": "Saldo de pontos x campanha",
-   "valor": "+1,2 por jogo (113,8 x 112,6), campanha esperada 11-10, real 16-5",
-   "ate": "jogo de 28/11 (Rockets)",
-   "fonte": "Basketball-Reference (29/11) e Inquirer (saldo +1)",
-   "ultimo_post": "30/11 (número do dia em todos os canais)",
-   "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
-  }
- ],
- "fila_pautas": [
-  {
-   "pauta": "30 anos do tênis Question de Allen Iverson: festa com torcedores na Filadélfia (gancho para 2001: 25 anos, quarta 9/12)",
-   "quando": "até 2026-12-09",
-   "fonte": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
-   "sugerida_por": "radar"
-  }
- ],
- "promovidos": [
-  {
-   "canal": "tiktok",
-   "video": "tiktok-adivinha-iverson.mp4",
-   "data": "2026-11-13"
-  },
-  {
-   "canal": "tiktok",
-   "video": "reel-raiox-raptors-v3.mp4",
-   "data": "2026-11-13"
-  },
-  {
-   "canal": "tiktok",
-   "video": "tiktok-explicando-76ers (Quem é quem no 76ers)",
-   "data": "2026-11-14"
-  },
-  {
-   "canal": "tiktok",
-   "video": "reel-comeco-3-numeros (O começo do 76ers em 3 números)",
-   "data": "2026-11-14"
-  },
-  {
-   "canal": "tiktok",
-   "video": "tiktok-posjogo-pacers.mp4",
-   "data": "2026-11-15"
-  },
-  {
-   "canal": "instagram",
-   "video": "Raio-X 76ers 123 x 112 Raptors (capa)",
-   "data": "2026-11-13"
-  },
-  {
-   "canal": "tiktok",
-   "video": "mais 1 post no pedido de 14/11, não identificado no print",
-   "data": "2026-11-14"
-  },
-  {
-   "canal": "tiktok",
-   "video": "carrossel 8-0 nos jogos apertados",
-   "data": "2026-11-14"
-  },
-  {
-   "canal": "tiktok",
-   "video": "tiktok-posjogo-nets (placar em vídeo Nets 123 x 135 76ers)",
-   "data": "2026-11-17"
-  },
-  {
-   "canal": "tiktok",
-   "video": "Raio-X de Nets 123 x 135 76ers",
-   "data": "2026-11-17"
-  },
-  {
-   "canal": "tiktok",
-   "video": "carrossel 10-0 nos jogos apertados",
-   "data": "2026-11-17"
-  },
-  {
-   "canal": "tiktok",
-   "video": "Adivinha quem é: só fã raiz acerta (vitrine)",
-   "data": "2026-11-17"
-  },
-  {
-   "canal": "tiktok",
-   "video": "carrossel 7-1 fora de casa",
-   "data": "2026-11-19"
-  },
-  {
-   "canal": "tiktok",
-   "video": "Você sabia? A previsão de Moses Malone (fo, fo, fo)",
-   "data": "2026-11-19"
-  },
-  {
-   "canal": "tiktok",
-   "video": "mais 3 posts no pedido de 19/11, ainda ativo em 20/11, não identificados no print",
-   "data": "2026-11-19"
-  }
- ],
- "aovivo_agenda": [
-  {
-   "jogo": "76ers x Bucks",
-   "data": "2026-11-21",
-   "inicio": "15:00",
-   "game_id": "377196f0-d137-45cc-8e14-3848e3d51fb4",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_01Tkgu3tsHqZ86WonMzCpM9w",
-    "rede1": "trig_019xmLCTd5pUMCvgiQWMEeW9",
-    "rede2": "trig_01AVn9tD7xDpXsT6aAKU7qCv",
-    "rede3": "trig_01GSfRwJcsowsxanUmrdLcJs"
-   }
-  },
-  {
-   "jogo": "76ers x Trail Blazers",
-   "data": "2026-11-23",
-   "inicio": "21:00",
-   "game_id": "1b21d790-bdd8-423a-aba2-d2d18930c129",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_01F6ocKtUc28fb3rdP6s1xFn",
-    "rede1": "trig_017fA9XE8oK7G9xu2RD13bNq",
-    "rede2": "trig_01KHEG1SMoGs4EU4C2tdGGwi",
-    "rede3": "trig_01LWL5ai4gPL6XUQKVVqc2Q9"
-   }
-  },
-  {
-   "jogo": "76ers x Heat",
-   "data": "2026-11-25",
-   "inicio": "19:00",
-   "game_id": "e2aee412-86a9-4b7f-be61-e88af45f5b8a",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_01RhnqvAhhNmtUwU6oLFa3YP",
-    "rede1": "trig_01PQkdjoPPpZUBa3w6WW3HG7",
-    "rede2": "trig_011f9K67SLeLU64jKKiF3rgU",
-    "rede3": "trig_013HzAoKosnkgHYcGmVVDJnf"
-   }
-  },
-  {
-   "jogo": "Pacers x 76ers",
-   "data": "2026-11-27",
-   "inicio": "21:30",
-   "game_id": "09cee659-3d67-45f7-b644-cee1ea6e372a",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_01NtYRzB7kQ3fFFqAx3gpHZX",
-    "rede1": "trig_013rtxVR2MxNCCGywDqFwYUU",
-    "rede2": "trig_01UnuZfyTfgGivt5H28p374a",
-    "rede3": "trig_01Vn8dvsKq68W7BbicAhRNTu"
-   }
-  },
-  {
-   "jogo": "Rockets x 76ers",
-   "data": "2026-11-28",
-   "inicio": "22:30",
-   "game_id": "c171ec75-10ea-493d-89d6-1581f12d4a40",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_017cEamEFtHRXorvEnkTivXE",
-    "rede1": "trig_01Pzddu5Y2dWpt8KxEoG4qoy",
-    "rede2": "trig_017UToH32aZp3hvTniFB1GZ2",
-    "rede3": "trig_01SheSB1ESCgKWRQvdsiXqX3"
-   }
-  },
-  {
-   "jogo": "76ers x Grizzlies",
-   "data": "2026-12-01",
-   "inicio": "21:00",
-   "comentarios": true,
-   "ids": {
-    "inicio": "trig_01CVBPfco3wjmEQKfLsvVvJf"
-   },
-   "obs": "tarefa avulsa criada na conversa; daqui em diante a rodada do dia marca"
-  }
- ],
- "from_brazil": [
-  {
-   "tema": "virada em Orlando (Magic 116 x 121)",
-   "data": "2026-11-20"
-  },
-  {
-   "tema": "Maxey 30 e o primeiro triplo-duplo de LeBron pelo 76ers (Heat)",
-   "data": "2026-11-27"
-  },
-  {
-   "tema": "no LeBron, no Embiid, no problem (Nuggets 119 x 103)",
-   "data": "2026-12-04"
-  }
- ],
- "seguidores": [
-  {
-   "data": "2026-11-20",
-   "tiktok": 511,
-   "x": 134,
-   "instagram": 32,
-   "fonte": "prints dos perfis enviados pelo Rodrigo"
-  }
- ],
- "testes": [
-  {
-   "desde": "2026-11-23",
-   "ate": "2026-11-29",
-   "teste": "TikTok: Raio-X e placar do pós-jogo em carrossel, 1 vídeo por dia",
-   "base": "21 e 22/11 sem impulso: carrossel 104 visualizações e 3,1 s; vídeo 70 e 1,5 s",
-   "medir": "visualizações e averageTimeWatched dos carrosséis e vídeos de 23 a 29/11",
-   "resultado": "FICA: carrosséis 164 visualizações e 2,6 s em média (15 posts) contra vídeos 151 e 1,3 s (7 posts). (balanço de 30/11)"
-  },
-  {
-   "desde": "2026-11-23",
-   "ate": "2026-11-29",
-   "teste": "Ao vivo com até 10 comentários por jogo (meio dos quartos e clutch) e cartaz no intervalo",
-   "base": "18 e 21/11: 146 impressões por comentário, média do X 84; X com 134 seguidores em 20/11",
-   "medir": "impressões por comentário e seguidores do X no print de segunda",
-   "resultado": "FICA, sem ganho claro: 114 impressões por comentário (24 posts) contra 146 da base; falta o print de seguidores do X. (balanço de 30/11)"
-  },
-  {
-   "desde": "2026-11-23",
-   "ate": "2026-11-29",
-   "teste": "Aquecimento no X 1 hora antes de cada jogo",
-   "base": "pré-jogo no X: 212 impressões em média até 22/11",
-   "medir": "impressões do aquecimento e dos comentários ao vivo do mesmo jogo",
-   "resultado": "FICA: 208 impressões em média (97, 485, 85, 164) contra 82 do pré-jogo no X na mesma semana. (balanço de 30/11)"
-  },
-  {
-   "desde": "2026-11-23",
-   "ate": "2026-11-29",
-   "teste": "Instagram: pelo menos 2 Reels por dia quando houver 2 vídeos, mantendo 4 posts no feed",
-   "base": "20 a 22/11: Reel alcançou 20 a 43 contas; carrossel e foto, 2 a 6",
-   "medir": "alcance (reach) por formato e seguidores no print de segunda",
-   "resultado": "FICA: Reel 26 visualizações e 21 contas alcançadas em média contra carrossel 4,6 e 1,9. (balanço de 30/11)"
-  }
- ]
+  "placares": [
+    {
+      "jogo": "76ers 101 x 123 Celtics",
+      "data_jogo": "2026-11-10",
+      "publicado": "2026-11-11"
+    },
+    {
+      "jogo": "76ers 123 x 112 Raptors",
+      "data_jogo": "2026-11-12",
+      "publicado": "2026-11-13"
+    },
+    {
+      "jogo": "76ers 131 x 124 Pacers",
+      "data_jogo": "2026-11-15",
+      "publicado": "2026-11-15",
+      "obs": "radar 17h51: X 18h14 e Instagram feed 18h20; TikTok (vídeo) e story completados às 19h25 pelo Claude"
+    },
+    {
+      "jogo": "Nets 123 x 135 76ers",
+      "data_jogo": "2026-11-16",
+      "publicado": "2026-11-17: X 00h45, Instagram feed 00h47 e story 00h48, TikTok (vídeo) 00h59, feitos pelo Claude na conversa",
+      "obs": "Tentativa 1 (00h00) não conseguiu abrir a ESPN (pediu permissão); tentativa 2 (00h35) travou na plataforma."
+    },
+    {
+      "jogo": "Magic 116 x 121 76ers",
+      "data_jogo": "2026-11-18",
+      "publicado": "2026-11-18: X 23h37 (cartaz), story Instagram 23h37, TikTok (vídeo) 23h41, feitos pelo Claude na conversa; feed Instagram agendado para 0h01 de 19/11 (feed de 18/11 cheio)",
+      "obs": "Rodrigo em voo; comentários ao vivo no X pela conversa (aovivo.md)."
+    },
+    {
+      "jogo": "76ers 132 x 129 Bucks",
+      "data_jogo": "2026-11-21",
+      "publicado": "2026-11-21: X 17h39 (cartaz), Instagram feed e story 17h39, TikTok (vídeo) 17h39, feitos pelo Claude na conversa",
+      "obs": "Comentários ao vivo no X em todo jogo (combinado de 20/11): 5 comentários e o placar."
+    },
+    {
+      "jogo": "76ers 111 x 128 Trail Blazers",
+      "data_jogo": "2026-11-23",
+      "publicado": "2026-11-23: X 23h31 (cartaz), Instagram feed em carrossel de 4 (placar, 19 bolas de três, campanha, pergunta) e story 23h31, TikTok em carrossel de 3 23h31, feitos pelo Claude na conversa",
+      "obs": "Primeiro jogo da rota de 23/11: 8 comentários ao vivo no X e o placar; clutch pulado (diferença de 18 a 4min37 do fim). 76ers 14-4, 1º no Leste."
+    },
+    {
+      "jogo": "76ers 111 x 104 Heat",
+      "data_jogo": "2026-11-25",
+      "publicado": "2026-11-25: X 21h34 (cartaz), Instagram feed em carrossel de 4 (placar, 12 assistências de LeBron, campanha, pergunta) e story 21h34, TikTok em carrossel de 3 21h35, feitos pelo Claude na conversa",
+      "obs": "9 comentários ao vivo no X e o placar (clutch pulado, diferença de 11 a 1min08; o 9º foi o triplo-duplo do LeBron, assunto do dia). LeBron 25/10/12, Maxey 30, Giannis 32. 76ers 15-4."
+    },
+    {
+      "jogo": "Pacers 87 x 111 76ers",
+      "data_jogo": "2026-11-27",
+      "publicado": "2026-11-28: X 00h03 (cartaz), Instagram feed em carrossel de 4 (placar, 5 de 37 de três do Pacers, campanha, pergunta) e story 00h03, TikTok em carrossel de 3 00h03, feitos pelo Claude na conversa",
+      "obs": "Copa NBA: vitória dá as quartas pela primeira vez (Noah Levick, NBC Sports Philadelphia). 8 comentários ao vivo no X e o placar (clutch pulado, maior vantagem 32). LeBron 21, Simons 19, Embiid 14 e 11. 76ers 16-4."
+    },
+    {
+      "jogo": "Rockets 131 x 93 76ers",
+      "data_jogo": "2026-11-28",
+      "publicado": "2026-11-29: X 12h24 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha, pergunta) e story 12h25, TikTok em carrossel de 3 12h25, feitos pelo Claude na conversa, com 12 horas de atraso",
+      "obs": "Sem LeBron, Embiid e Brown (2º jogo em duas noites). Atraso: o limite de uso da conta foi atingido no sábado à noite; o ao vivo não rodou e as rotinas de 0h51, 7h51 e 9h17 falharam. 76ers 16-5."
+    },
+    {
+      "jogo": "76ers 103 x 97 Grizzlies",
+      "data_jogo": "2026-12-01",
+      "publicado": "2026-12-01: X 23h24 (cartaz), Instagram feed em carrossel de 4 (placar, 60 pontos no garrafão, campanha 17-5, pergunta) e story 23h25, TikTok em carrossel de 3 23h25, feitos pelo Claude na conversa",
+      "obs": "Virada no 4º quarto (23 a 12) depois de perder o intervalo por 52 a 58. Maxey 29; LeBron 20 (9 de 12); Embiid 14 pts, 11 reb, 8 ast; Barlow 16. 76ers 6 de 26 de três, garrafão 60 a 40. Pelo Grizzlies, Coward 24 e Spencer 21. 7 comentários ao vivo no X (meio2, intervalo com cartaz, meio3, q3, reta, clutch e placar); bola, meio1 e q1 perdidos porque o WebFetch da sessão nova travou."
+    },
+    {
+      "jogo": "76ers 119 x 103 Nuggets",
+      "data_jogo": "2026-12-02",
+      "publicado": "2026-12-02: X 23h26 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha 18-5, pergunta) e story 23h27, TikTok em carrossel de 3 23h27, feitos pelo Claude na conversa",
+      "obs": "Sem LeBron e Embiid, 2º jogo em duas noites. Edgecombe 26 (5 de 8 de três), Maxey 26 pts 11 reb 7 ast, Bona 14 pts 15 reb, Edwards 14, Simons 13; banco 41. Contra-ataque 32 x 11, rebotes de ataque 19 x 5. Pelo Nuggets, Murray 39 (7 de 9 de três) e Jokic 18 pts 13 reb 11 ast. 6 comentários ao vivo no X (bola, meio1, q1, q3, reta e placar); meio2, intervalo e meio3 perdidos porque a conversa parou das 21h56 às 22h53."
+    }
+  ],
+  "raiox": [
+    {
+      "jogo": "76ers 101 x 123 Celtics",
+      "data_jogo": "2026-11-10",
+      "carrossel": "2026-11-11 16h",
+      "reel": "2026-11-11 20h30"
+    },
+    {
+      "jogo": "76ers 123 x 112 Raptors",
+      "data_jogo": "2026-11-12",
+      "carrossel": "2026-11-13 12h",
+      "reel": "2026-11-13 19h30"
+    },
+    {
+      "jogo": "76ers 131 x 124 Pacers",
+      "data_jogo": "2026-11-15",
+      "tiktok": "2026-11-16 11h10",
+      "carrossel": "2026-11-16 11h30"
+    },
+    {
+      "jogo": "Nets 123 x 135 76ers",
+      "data_jogo": "2026-11-16",
+      "tiktok": "2026-11-17 12h",
+      "carrossel": "2026-11-17 12h"
+    },
+    {
+      "jogo": "Magic 116 x 121 76ers",
+      "data_jogo": "2026-11-18",
+      "tiktok": "2026-11-19 12h",
+      "carrossel": "2026-11-19 12h"
+    },
+    {
+      "jogo": "76ers 132 x 129 Bucks",
+      "data_jogo": "2026-11-21",
+      "tiktok": "2026-11-22 11h",
+      "carrossel": "2026-11-22 12h (X), 12h30 (Instagram)"
+    },
+    {
+      "jogo": "76ers 111 x 128 Trail Blazers",
+      "data_jogo": "2026-11-23",
+      "tiktok": "2026-11-24 12h (carrossel)",
+      "carrossel": "2026-11-24 12h"
+    },
+    {
+      "jogo": "76ers 111 x 104 Heat",
+      "data_jogo": "2026-11-25",
+      "tiktok": "2026-11-26 12h (carrossel)",
+      "carrossel": "2026-11-26 12h"
+    },
+    {
+      "jogo": "Pacers 87 x 111 76ers",
+      "data_jogo": "2026-11-27",
+      "tiktok": "2026-11-28 11h30 (carrossel)",
+      "carrossel": "2026-11-28 11h30"
+    },
+    {
+      "jogo": "Rockets 131 x 93 76ers",
+      "data_jogo": "2026-11-28",
+      "tiktok": "2026-11-29 13h45 (carrossel)",
+      "carrossel": "2026-11-29 13h30 (X), 14h (Instagram)"
+    },
+    {
+      "jogo": "76ers 103 x 97 Grizzlies",
+      "data_jogo": "2026-12-01",
+      "tiktok": "2026-12-02 12h (carrossel)",
+      "carrossel": "2026-12-02 11h30"
+    },
+    {
+      "jogo": "76ers 119 x 103 Nuggets",
+      "data_jogo": "2026-12-02",
+      "tiktok": "2026-12-03 12h (carrossel)",
+      "carrossel": "2026-12-03 12h"
+    }
+  ],
+  "noticias": [
+    {
+      "url": "https://nesn.com/boston-celtics/news/celtics-familiar-tune-not-so-subtle-message-76ers/ff711c4f6b0de7b91fd5d5a4",
+      "titulo": "Why Can't We Be Friends? no treino do Celtics",
+      "data": "2026-11-10",
+      "status": "publicado"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-paul-george-middle-finger-36-points-celtics/766206/",
+      "titulo": "Paul George: gesto para torcedor e frase de Maxey",
+      "data": "2026-11-11",
+      "status": "publicado"
+    },
+    {
+      "url": "https://sports.yahoo.com/articles/joel-embiid-addresses-injury-shooting-174030268.html",
+      "titulo": "Embiid: torção no tornozelo, estou bem; arremesso é trabalho em andamento",
+      "data": "2026-11-11",
+      "status": "publicado"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-raptors/766323/",
+      "titulo": "Embiid e LeBron dúvida contra o Raptors (relatório de lesões)",
+      "data": "2026-11-12",
+      "status": "agendado"
+    },
+    {
+      "url": "https://ca.sports.yahoo.com/news/joel-embiid-questionable-for-76ers-matchup-vs-raptors-with-foot-condition-lebron-james-sitting-out-due-to-back-management-193648795.html",
+      "titulo": "LeBron fora contra o Raptors; Embiid segue dúvida (\"Não faço ideia\")",
+      "data": "2026-11-12",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-raptors-76ers-news-analysis-box-score-joel-embiid-tyrese-maxey-jaylen-brown-lebron-james-vj-edgecombe/",
+      "titulo": "Embiid: não tenho sido agressivo; susto no joelho",
+      "data": "2026-11-13",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-tacko-fall-highlights-interview-bio-stats-jaylen-brown-nba-rumors/",
+      "titulo": "Tacko Fall: quero ser visto como jogador de basquete (gritos da torcida)",
+      "data": "2026-11-13",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.crossingbroad.com/news/sixers/the-sixers-are-the-nbas-most-clutch-team/",
+      "titulo": "8-0 nos jogos apertados (Crossing Broad, FanSided, LeBron no Fadeaway World)",
+      "data": "2026-11-14",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50484216/76ers-joel-embiid-vs-pacers-due-plantar-fascia-management",
+      "titulo": "Embiid fora contra o Pacers (fascite plantar); LeBron fora do relatório (no pré-jogo)",
+      "data": "2026-11-15",
+      "status": "agendado"
+    },
+    {
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/lebron-james-didnt-foresee-historical-nba-moment-in-76ers-pacers-game/",
+      "titulo": "LeBron passa Jason Kidd: terceiro em assistências (12.092)",
+      "data": "2026-11-16",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vs-nets-injury-report-lebron-james-status-joel-embiid-update-dominick-barlow-nba/",
+      "titulo": "LeBron fora contra o Nets (controle das costas); Embiid dúvida",
+      "data": "2026-11-16",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/jaylen-brown-injury-status-orlando-magic-20261117.html",
+      "titulo": "Jaylen Brown fora contra o Magic (posterior da coxa esquerda)",
+      "data": "2026-11-18",
+      "status": "agendado"
+    },
+    {
+      "url": "https://sports.yahoo.com/articles/sixers-head-orlando-showdown-franz-120000890.html",
+      "titulo": "Liberty Ballers: Wade e Caldwell-Pope devem marcar Franz Wagner (24,2/6,8/8,3)",
+      "data": "2026-11-18",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-dean-wade-downgraded-to-questionable-wednesday/",
+      "titulo": "Dean Wade dúvida contra o Magic (dor no posterior da coxa esquerda)",
+      "data": "2026-11-18",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.tsn.ca/nba/article/sixers-maxey-foot-a-late-scratch-vs-magic-n1-50525193/",
+      "titulo": "Maxey fora contra o Magic (dor no pé direito, saiu do aquecimento)",
+      "data": "2026-11-19",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-update-report-tyrese-maxey-jaylen-brown-dean-wade-dominick-barlow-adem-bona/",
+      "titulo": "Maxey, Wade e Barlow treinaram sem restrição na sexta; Brown só individual (PhillyVoice, Heavy)",
+      "data": "2026-11-20",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-bucks-jaylen-brown-tyrese-maxey-dominick-barlow-dean-wade-adem-bona/",
+      "titulo": "Relatório 76ers x Bucks: Maxey dúvida, Brown e Wade fora, Barlow provável",
+      "data": "2026-11-21",
+      "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-update-trail-blazers-jaylen-brown-dean-wade-adem-bona-ja-morant-nba/",
+      "titulo": "Relatório 76ers x Blazers: Brown, Wade e Bona prováveis; Morant fora",
+      "data": "2026-11-23",
+      "status": "agendado"
+    },
+    {
+      "url": "https://phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-downgraded-questionable-sixers-vs-trail-blazers-nba-rumors",
+      "titulo": "Embiid vira dúvida contra o Blazers (entrou no relatório depois do treino da manhã)",
+      "data": "2026-11-23",
+      "status": "usado no aviso de 1 hora (X) e na cola"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-blazers-score-lebron-james-jaylen-brown-deni-avdija-20261123.html",
+      "titulo": "Inquirer: defesa em 29º nos últimos 6 jogos; Blazers 128 x 111",
+      "data": "2026-11-24",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-heat-76ers-injury-report-news-analysis-lebron-james-update-joel-embiid-status-nba-giannis-antetokounmpo/",
+      "titulo": "Relatório 76ers x Heat: Embiid improvável (doença); Giannis dúvida",
+      "data": "2026-11-25",
+      "status": "agendado (pré-jogo e aquecimento)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html",
+      "titulo": "David Murphy: o 76ers precisa de um pivô reserva",
+      "data": "2026-11-25",
+      "status": "agendado (Na Filadélfia)"
+    },
+    {
+      "url": "https://keithpompey1.substack.com/p/sixers-vs-heat-which-version-of-the",
+      "titulo": "Keith Pompey: defesa 105,1 nos 9 primeiros jogos, 122,8 nos últimos 9; Heat 6 dos últimos 7 duelos",
+      "data": "2026-11-25",
+      "status": "usado no comparativo"
+    },
+    {
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/joel-embiid-playing-tonight-heat-injury/",
+      "titulo": "Embiid fora contra o Heat (doença), segundo Aaronson e Neubeck; Giannis provável",
+      "data": "2026-11-25",
+      "status": "usado na correção do aquecimento e na cola"
+    },
+    {
+      "url": "https://www.nba.com/news/lebron-james-nets-first-triple-double-with-76ers-in-win-over-heat",
+      "titulo": "AP: LeBron 126º triplo-duplo, primeiro pelo 76ers, mais velho da história",
+      "data": "2026-11-26",
+      "status": "usado no número do dia"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-heat-score-highlights-lebron-james-tyrese-maxey-jaylen-brown-injury-20261125.html",
+      "titulo": "Chris Hine (Inquirer): Heat 1 de 7 no 2º quarto, Brown fora no intervalo, Embiid dúvida para Indiana, desempates do Grupo B",
+      "data": "2026-11-26",
+      "status": "usado no Raio-X e no reel da Copa"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-heat-analysis-lebron-james-tyrese-maxey-nba-cup/769459/",
+      "titulo": "Noah Levick (NBC Sports Philadelphia): Grupo B 2-1, vantagem de 16",
+      "data": "2026-11-26",
+      "status": "usado"
+    },
+    {
+      "url": "https://www.nba.com/sixers/news/lebron-dusts-off-the-cape-for-his-signature-sixers-moment",
+      "titulo": "sixers.com (Owen Boyle): 29 assistências; Nurse e as bolas de longe",
+      "data": "2026-11-26",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/76ers-nick-nurse-reveals-crucial-023153275.html",
+      "titulo": "Brown (coxa esquerda) faz exames na quinta; Pacers na sexta é dúvida (Chris Hine, Inquirer; Ky Carlin, Sixers Wire)",
+      "data": "2026-11-26",
+      "status": "agendado (X 13h10, Instagram carrossel 14h)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-joel-embiid-nba-cup/769769/",
+      "titulo": "Noah Levick: Brown fora contra o Pacers; vitória dá as quartas inéditas, derrota elimina",
+      "data": "2026-11-27",
+      "status": "usado (pré-jogo e Na Filadélfia)"
+    },
+    {
+      "url": "https://www.nba.com/pacers/news/preview-pacers-76ers-261127",
+      "titulo": "Prévia do Pacers (Madie Chandler-Donahue): 6-12, Siakam 23, Haliburton fora, 3-2 do 76ers sem Embiid",
+      "data": "2026-11-27",
+      "status": "usado (comparativo, reel, story, cola)"
+    },
+    {
+      "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-lebron-james-wont-play-saturday-541264/",
+      "titulo": "LeBron, Embiid e Brown fora contra o Rockets (Kris Rhim, ESPN; CBS Sports, Heavy, NBC Sports)",
+      "data": "2026-11-28",
+      "status": "agendado (X 9h15, carrosséis do pré-jogo, aquecimento)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-pacers-analysis-lebron-james-joel-embiid-nba-cup/770058/",
+      "titulo": "Noah Levick: observações do 111 x 87 no Pacers (zona, Maxey 1 de 7, Barlow titular, LeBron 11 de 17 de três)",
+      "data": "2026-11-28",
+      "status": "usado no Raio-X e no Na Filadélfia"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-set-celtics-053300086.html",
+      "titulo": "AP (Tim Reynolds): quartas da Copa, 76ers no Hawks em 4/12, 19h ET; final em 11/12 em Indianápolis",
+      "data": "2026-11-28",
+      "status": "usado no reel das quartas"
+    },
+    {
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/good-news-houston-rockets-joel-embiid-decision",
+      "titulo": "Heavy (Justin Grasso): Steven Adams fora pelo Rockets; Embiid e LeBron descansam",
+      "data": "2026-11-28",
+      "status": "usado na cola"
+    },
+    {
+      "url": "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672",
+      "titulo": "AP: Rockets 131 x 93, 59% de quadra (recorde deles na temporada), 36 assistências, 76ers 9 de 34 de três",
+      "data": "2026-11-29",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-rockets-analysis-tyrese-maxey-sixers-injuries/770346/",
+      "titulo": "Noah Levick: décima formação titular, Rockets pronto para a zona (59,3% e 48,6% de três), Bona contra Sengun",
+      "data": "2026-11-29",
+      "status": "usado (Raio-X e Na Filadélfia)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/nick-nurse-eastern-conference-standings-20261130.html",
+      "titulo": "Gina Mizell (Inquirer): o que aprendemos no primeiro quarto da temporada (16-5, saldo +1, 12-0 no clutch, titulares -4,1, Maxey décimo no MVP Ladder)",
+      "data": "2026-11-30",
+      "status": "usado (número do dia, reel, story)"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury",
+      "titulo": "Kris Rhim (ESPN, 27/11): ressonância de Brown sem lesão nova; volta possível em 1/12 contra o Grizzlies",
+      "data": "2026-11-30",
+      "status": "para a cola e o pré-jogo de amanhã"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-hamstring-injury-update-status-dean-wade-nba-rumors/",
+      "titulo": "Adam Aaronson (PhillyVoice, 30/11 14h37): Brown e Dean Wade fora do treino na véspera do Grizzlies; Brown com 6 quartos nos últimos 5 jogos",
+      "data": "2026-11-30",
+      "status": "usado (X 18h15, Instagram carrossel 21h)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/",
+      "titulo": "Noah Levick: Embiid e LeBron jogam contra o Grizzlies e devem folgar contra o Nuggets; 2-2 no segundo jogo de back-to-back",
+      "data": "2026-12-01",
+      "status": "usado (Na Filadélfia, stories)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/",
+      "titulo": "Adam Aaronson: relatórios de lesões (Brown e Wade fora, Barlow provável; Memphis sem Boozer, Grant, Edey e Pippen Jr.)",
+      "data": "2026-12-01",
+      "status": "usado (pré-jogo, reel)"
+    },
+    {
+      "url": "https://www.nba.com/grizzlies/news/grizzlies-comeback-falls-short-drop-to-lakers-10395",
+      "titulo": "Grizzlies 95 x 103 Lakers (29/11): Memphis 15-6, fim de 3 vitórias seguidas",
+      "data": "2026-12-01",
+      "status": "usado (reel duelo de topo, cola)"
+    },
+    {
+      "url": "https://www.nba.com/sixers/news/sixers-to-debut-new-specter-edition-uniform-vs-grizzlies-game-preview-injury-report-and-how-to-watch-12-01-2026",
+      "titulo": "Matt Murphy (sixers.com, 1/12): estreia do uniforme preto Specter Edition (também 12/12 e 17/12); 60º duelo, uma vitória para empatar a série histórica; lesões sem mudança",
+      "data": "2026-12-01",
+      "status": "usado (X 13h10, Instagram 13h30)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-lebron-james-help-023835962.html",
+      "titulo": "AP (Dan Gelston): 76ers 103 x 97 Grizzlies, 15 a 2 no fim; back-to-back praticamente descarta Embiid e LeBron contra o Nuggets",
+      "data": "2026-12-02",
+      "status": "usado (Raio-X, pré-jogo, aquecimento)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-grizzlies-analysis-lebron-james-joel-embiid-tyrese-maxey/770971/",
+      "titulo": "Noah Levick: observações do Grizzlies, 13-0 no clutch, Barlow 16, Simons 0 em 20 minutos",
+      "data": "2026-12-02",
+      "status": "usado (Raio-X)"
+    },
+    {
+      "url": "https://inquirer.com/sixers/sixers-grizzlies-score-highlights-lebron-james-tyrese-maxey-20261201.html",
+      "titulo": "Gina Mizell: 13-0 no clutch, banco 40 a 13",
+      "data": "2026-12-02",
+      "status": "usado (Raio-X)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/sixers-ultimate-goals-far-more-144358536.html",
+      "titulo": "Paul Hudrick (Liberty Ballers): metas do time importam mais que Embiid x Jokic",
+      "data": "2026-12-02",
+      "status": "usado (Na Filadélfia)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/nba-eastern-conference-coach-of-month-nick-nurse-sixers/771340/",
+      "titulo": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch; primeiro no 76ers, 3 no Raptors; Oeste: Iisalo (Noah Levick, NBC; Gina Mizell, Inquirer)",
+      "data": "2026-12-02",
+      "status": "usado (radar 17h51: X 18h20, Instagram 21h)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-nuggets-injury-report-lebron-james-status-joel-embiid-vs-jokic-jaylen-brown-nuggets-nick-nurse-nba-rumors/",
+      "titulo": "Adam Aaronson: relatório 76ers x Nuggets: Embiid, Brown, Wade e Barlow fora, LeBron improvável; Nuggets: Spencer Jones fora, Braun dúvida",
+      "data": "2026-12-02",
+      "status": "usado (aquecimento corrigido, cola)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-nuggets-score-vj-edgecombe-tyrese-maxey-tacko-fall-20261202.html",
+      "titulo": "Gabriela Carroll: Edgecombe 26 (recorde na temporada), Bona primeiro duplo-duplo, Fall recorde da carreira",
+      "data": "2026-12-03",
+      "status": "usado (Raio-X e reel)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103123284.html",
+      "titulo": "Ky Carlin (Sixers Wire): Edwards chegou com 1,8 de média; Maxey e Gordon com técnica; Bona 8 rebotes de ataque",
+      "data": "2026-12-03",
+      "status": "usado (número do dia)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-vj-edgecombe-denver-nuggets-lebron-james-20261203.html",
+      "titulo": "Chris Hine: 'Mad Tyrese', Maxey defende Edwards de Gordon, técnicas, 15-7 vira 36-27 no 1º quarto",
+      "data": "2026-12-03",
+      "status": "usado (radar 12h51: X 13h10, Instagram 14h carrossel de 2)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/nuggets-win-tacko-fall-justin-edwards-adem-bona-20261203.html",
+      "titulo": "Gina Mizell: reservas (Fall, Edwards, Bona) no Nuggets",
+      "data": "2026-12-03",
+      "status": "descartado (já coberto pelo número do dia e pelo reel do garrafão)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/nba-power-rankings-sixers-eastern-conference-standings-20261203.html",
+      "titulo": "Mike Livingston: 18-5, empatado na melhor campanha, mas caindo nos power rankings (ESPN 3-4, NBC 4-5, NBA.com 3-6, CBS 5)",
+      "data": "2026-12-03",
+      "status": "usado (radar 17h51: X 18h12)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
+      "titulo": "Ariel Simpson: festa dos 30 anos do tênis Question, de Allen Iverson, na Filadélfia",
+      "data": "2026-12-03",
+      "status": "na fila (2001: 25 anos)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-lebron-james-nick-nurse-joel-embiid-nba-cup-20261201.html",
+      "titulo": "Gina Mizell: prêmios da Copa NBA e frase de Jabari Walker",
+      "data": "2026-12-04",
+      "status": "usado (Na Filadélfia, X 15h30 e carrosséis)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-hawks-injury-report-lebron-james-status-joel-embiid-jaylen-brown-dean-wade-dominick-barlow-nba-cup/",
+      "titulo": "Adam Aaronson: Embiid, LeBron e Barlow devem voltar; Brown e Wade fora",
+      "data": "2026-12-04",
+      "status": "usado (pré-jogo, aquecimento, cola)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/article/nba-cup-2026-what-to-know-for-76ers-hawks-spurs-mavericks-and-every-quarterfinal-matchup-161143405.html",
+      "titulo": "Dan Devine: 76ers menos bolas perdidas, Hawks 2º em roubos; semifinal 8/12, final em Indianápolis",
+      "data": "2026-12-04",
+      "status": "usado (comparativo, cola)"
+    },
+    {
+      "url": "https://www.si.com/nba/76ers/onsi/76ers-cup-game-vs-hawks-just-became-even-more-interesting-01m8ypvqawar",
+      "titulo": "Kaskey-Blomain (On SI): Nurse trata como jogo de playoff; primeira vez do 76ers nas quartas",
+      "data": "2026-12-04",
+      "status": "apoio (sem post)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-roster-cap-sheet-nba-trade-rumors-free-agents-nick-nurse-depth-chart/",
+      "titulo": "Adam Aaronson: a 15ª vaga do elenco; US$ 1,8 milhão abaixo do teto, contratar agora deixaria US$ 12.577; Tacko Fall, 10 dias (5/1) ou liberados em fevereiro",
+      "data": "2026-12-04",
+      "status": "usado (radar 12h51: X 13h10, Instagram 14h30 carrossel de 2)"
+    }
+  ],
+  "curiosidades": [
+    {
+      "tema": "Número do dia: Maxey 26,7 pontos por jogo",
+      "data": "2026-11-12"
+    },
+    {
+      "tema": "Número do dia: Edgecombe 38,8% de três",
+      "data": "2026-11-13"
+    },
+    {
+      "tema": "Número do dia: 8-0 nos jogos apertados",
+      "data": "2026-11-14"
+    },
+    {
+      "tema": "Número do dia: 10-0 no clutch",
+      "data": "2026-11-17"
+    },
+    {
+      "tema": "2001: 25 anos: 4 prêmios em 2000-01 (MVP Iverson, Defensor Mutombo, Sexto Homem McKie, Técnico Larry Brown)",
+      "data": "2026-11-18"
+    },
+    {
+      "tema": "Número do dia: 7-1 fora de casa",
+      "data": "2026-11-19"
+    },
+    {
+      "tema": "Você sabia? Fo, fo, fo: Moses Malone e o 12-1 de 1983",
+      "data": "2026-11-19"
+    },
+    {
+      "tema": "Número do dia: 13-3, melhor começo em 26 anos",
+      "data": "2026-11-20"
+    },
+    {
+      "tema": "2001: Iverson 44 no jogo 7 da final do Leste contra o Bucks",
+      "data": "2026-11-21"
+    },
+    {
+      "tema": "Número do dia: LeBron 24 temporadas",
+      "data": "2026-11-22"
+    },
+    {
+      "tema": "Você sabia? 46-4 do 76ers de 1966-67",
+      "data": "2026-11-22"
+    },
+    {
+      "tema": "História: final de 1977 contra o Portland (2 a 0 e 4 derrotas seguidas)",
+      "data": "2026-11-23"
+    },
+    {
+      "tema": "Número do dia: 6 viradas de 10+ em 14 vitórias",
+      "data": "2026-11-24"
+    },
+    {
+      "tema": "2001: 25 anos: All-Star de 2001, virada de 21 e Iverson MVP",
+      "data": "2026-11-25"
+    },
+    {
+      "tema": "Número do dia: LeBron 126 triplos-duplos, primeiro pelo 76ers",
+      "data": "2026-11-26"
+    },
+    {
+      "tema": "Adivinha quem é: Hal Greer (21.586 pontos, 1967, camisa 15 aposentada em 1976)",
+      "data": "2026-11-29"
+    },
+    {
+      "tema": "Número do dia: saldo +1,2 e 11-10 na conta",
+      "data": "2026-11-30"
+    },
+    {
+      "tema": "Você sabia? Wilt Chamberlain, 702 assistências em 1967-68",
+      "data": "2026-11-30"
+    },
+    {
+      "tema": "Adivinha quem é: Joel Embiid (70 pontos em 22/1/2024, recorde do 76ers; MVP 2022-23 com 33,1)",
+      "data": "2026-12-01"
+    },
+    {
+      "tema": "2001: 25 anos: Iverson 48 pontos no jogo 1 da final, 107 x 101 Lakers na prorrogação",
+      "data": "2026-12-02"
+    },
+    {
+      "tema": "Número do dia: Justin Edwards 14 pontos, média de 1,8",
+      "data": "2026-12-03"
+    },
+    {
+      "tema": "Adivinha quem é: VJ Edgecombe",
+      "data": "2026-12-03"
+    },
+    {
+      "tema": "História: Hawks eliminou o 76ers em 2021 (4 a 3, jogo 7 103 x 96)",
+      "data": "2026-12-04"
+    }
+  ],
+  "reels": [
+    {
+      "tema": "Raio-X 76ers x Celtics",
+      "data": "2026-11-11"
+    },
+    {
+      "tema": "Contagem 76ers x Raptors",
+      "data": "2026-11-12"
+    },
+    {
+      "tema": "Raio-X 76ers x Raptors",
+      "data": "2026-11-13"
+    },
+    {
+      "tema": "O começo do 76ers em 3 números (10-3, 8-0, Maxey 26,7)",
+      "data": "2026-11-14"
+    },
+    {
+      "tema": "Contagem 76ers x Pacers",
+      "data": "2026-11-15"
+    },
+    {
+      "tema": "História Nets x 76ers: 1984, o Nets derrubou o campeão",
+      "data": "2026-11-16"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é (Julius Erving: mais de 30 mil pontos ABA+NBA, MVP 1980-81, Hall da Fama 1993)",
+      "data": "2026-11-17"
+    },
+    {
+      "tema": "História Magic x 76ers nos playoffs: 1999 (76ers 3-1), 2009 (Magic 4-2), play-in 2026 (109 x 97)",
+      "data": "2026-11-18"
+    },
+    {
+      "tema": "Raio-X Magic x 76ers (TikTok): Embiid 12 de 14 no lance livre, Simons 18, Tacko Fall +7",
+      "data": "2026-11-19"
+    },
+    {
+      "tema": "Você sabia? Fo, fo, fo (1983: 12-1 nos playoffs, 65-17)",
+      "data": "2026-11-19"
+    },
+    {
+      "tema": "Na Filadélfia: VJ Edgecombe, o que Nick Nurse viu (24, 13 no último quarto)",
+      "data": "2026-11-20"
+    },
+    {
+      "tema": "História 76ers x Bucks: 2001, Iverson 44 no jogo 7 (108 x 91)",
+      "data": "2026-11-21"
+    },
+    {
+      "tema": "Raio-X Bucks (TikTok): Herro 50, 38 no terceiro quarto",
+      "data": "2026-11-22"
+    },
+    {
+      "tema": "Na Filadélfia: 14-3 e o 76ers saiu cobrando (Nurse e Maxey)",
+      "data": "2026-11-22"
+    },
+    {
+      "tema": "Você sabia? 46-4 em 1966-67",
+      "data": "2026-11-22"
+    },
+    {
+      "tema": "História 76ers x Trail Blazers: final de 1977, 2 a 0 e Portland 4-2, Walton MVP",
+      "data": "2026-11-23"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Charles Barkley (7.079 rebotes)",
+      "data": "2026-11-24"
+    },
+    {
+      "tema": "2001: 25 anos, Iverson e a virada do All-Star de 2001",
+      "data": "2026-11-25"
+    },
+    {
+      "tema": "História 76ers x Heat nos playoffs: 2011, 2018, 2022",
+      "data": "2026-11-25"
+    },
+    {
+      "tema": "Copa NBA: o 76ers se decide na sexta (2-1 no Grupo B)",
+      "data": "2026-11-26"
+    },
+    {
+      "tema": "Duelo da noite: Maxey x Siakam (Pacers)",
+      "data": "2026-11-27"
+    },
+    {
+      "tema": "Quartas da Copa: Hawks x 76ers, 4/12, 21h em Atlanta",
+      "data": "2026-11-28"
+    },
+    {
+      "tema": "Adivinha quem é: Hal Greer, maior cestinha da franquia (21.586)",
+      "data": "2026-11-29"
+    },
+    {
+      "tema": "Na Filadélfia: líder do Leste, mas com 3 dúvidas (Gina Mizell, Inquirer)",
+      "data": "2026-11-30"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Joel Embiid (70 pontos, MVP 2023)",
+      "data": "2026-12-01"
+    },
+    {
+      "tema": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6",
+      "data": "2026-12-01"
+    },
+    {
+      "tema": "Duelo da noite: Maxey 25,1 x Murray 25,9",
+      "data": "2026-12-02"
+    },
+    {
+      "tema": "Sem Embiid, quem segurou o garrafão? (Bona e Tacko Fall)",
+      "data": "2026-12-03"
+    },
+    {
+      "tema": "O carrasco do 76ers? Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
+      "data": "2026-12-04"
+    }
+  ],
+  "prejogos": [
+    {
+      "jogo": "76ers x Raptors",
+      "data": "2026-11-12"
+    },
+    {
+      "jogo": "76ers x Pacers",
+      "data": "2026-11-15"
+    },
+    {
+      "jogo": "Nets x 76ers",
+      "data": "2026-11-16"
+    },
+    {
+      "jogo": "Magic x 76ers",
+      "data": "2026-11-18"
+    },
+    {
+      "jogo": "76ers x Trail Blazers",
+      "data": "2026-11-23"
+    },
+    {
+      "jogo": "76ers x Heat",
+      "data": "2026-11-25",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "Pacers x 76ers",
+      "data": "2026-11-27",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "Rockets x 76ers",
+      "data": "2026-11-28",
+      "publicado": "X e Instagram 14h, TikTok 17h"
+    },
+    {
+      "jogo": "76ers x Grizzlies",
+      "data": "2026-12-01",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "76ers x Nuggets",
+      "data": "2026-12-02",
+      "publicado": "X e Instagram 14h, TikTok 17h"
+    },
+    {
+      "jogo": "Hawks x 76ers (quartas da Copa NBA)",
+      "data": "2026-12-04",
+      "publicado": "X, Instagram e TikTok 12h"
+    }
+  ],
+  "posjogo": [
+    {
+      "jogo": "76ers x Pacers",
+      "data_jogo": "2026-11-15",
+      "gatilho": "trig_0129YJu5PNQ5xQDJSpzWJmcb",
+      "tentativa": 1,
+      "horario": "17h15"
+    },
+    {
+      "jogo": "Nets x 76ers",
+      "data_jogo": "2026-11-16",
+      "gatilho": "trig_01DXEemwPkj66HzXaGaf5V3W",
+      "tentativa": 1,
+      "horario": "00h00 de 17/11"
+    },
+    {
+      "jogo": "Nets x 76ers",
+      "data_jogo": "2026-11-16",
+      "gatilho": "trig_011VwUqLP6KgDtCBb9hWxXxL",
+      "tentativa": 2,
+      "horario": "00h35 de 17/11"
+    },
+    {
+      "jogo": "Magic x 76ers",
+      "data_jogo": "2026-11-18",
+      "gatilho": "Claude na conversa (ao vivo)",
+      "tentativa": 1,
+      "horario": "23h37"
+    }
+  ],
+  "tiktok": [
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Allen Iverson (1,83 m, 31,1 pontos, 56 vitórias em 2000-01)",
+      "data": "2026-11-13"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "8-0 nos jogos apertados (número, LeBron, Maxey)",
+      "data": "2026-11-14"
+    },
+    {
+      "formato": "Reel",
+      "tema": "O começo do 76ers em 3 números",
+      "data": "2026-11-14"
+    },
+    {
+      "formato": "Explicando o 76ers",
+      "tema": "Quem é quem: Maxey, Brown, Embiid, LeBron, Edgecombe, Simons",
+      "data": "2026-11-14"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Pacers + agenda 15 a 23/11",
+      "data": "2026-11-15"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Contagem 76ers x Pacers",
+      "data": "2026-11-15"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "Miller x Iverson: 1999, 2000 e 2001",
+      "data": "2026-11-15"
+    },
+    {
+      "formato": "Pós-jogo",
+      "tema": "76ers 131 x 124 Pacers, LeBron passa Jason Kidd",
+      "data": "2026-11-15"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Raio-X Pacers: 18 x 8 de três, 20 x 7 contra-ataque, 39 x 30 no terceiro quarto",
+      "data": "2026-11-16"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Nets x 76ers: comparativo, pré-jogo, Na Filadélfia",
+      "data": "2026-11-16"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos",
+      "data": "2026-11-16"
+    },
+    {
+      "formato": "Placar em vídeo",
+      "tema": "Nets 123 x 135 76ers: Embiid 37 na volta, Maxey 24 e 9 assistências, 12-3",
+      "data": "2026-11-17"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Raio-X Nets: +10 no lance livre (32/38 x 22/34), 45 no segundo quarto, 47 x 38 rebotes",
+      "data": "2026-11-17"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "10-0 no clutch, 4-0 sem LeBron, frase de Embiid (força)",
+      "data": "2026-11-17"
+    },
+    {
+      "formato": "Adivinha quem é (vitrine)",
+      "tema": "Julius Erving (Dr. J)",
+      "data": "2026-11-17"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Magic x 76ers: comparativo (azul), pré-jogo, Brown fora",
+      "data": "2026-11-18"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "76ers x Magic nos playoffs: 1999, 2009 e play-in 2026",
+      "data": "2026-11-18"
+    },
+    {
+      "formato": "Placar em vídeo",
+      "tema": "Magic 116 x 121 76ers: virada depois de perder por 17",
+      "data": "2026-11-18"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Raio-X Magic: sem Maxey, Embiid 12 de 14 no lance livre, Simons 18, Tacko Fall +7",
+      "data": "2026-11-19"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "7-1 fora de casa + Maxey com dor no pé direito",
+      "data": "2026-11-19"
+    },
+    {
+      "formato": "Você sabia?",
+      "tema": "Fo, fo, fo: Moses Malone e o 12-1 de 1983",
+      "data": "2026-11-19"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "13-3 melhor começo em 26 anos + 2000-01 + cautela de Nurse",
+      "data": "2026-11-20"
+    },
+    {
+      "formato": "Reel",
+      "tema": "VJ Edgecombe, o que Nick Nurse viu",
+      "data": "2026-11-20"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Bucks: prejogo, comparativo, relatório",
+      "data": "2026-11-21"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "2001: Iverson 44 no jogo 7 contra o Bucks",
+      "data": "2026-11-21"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Raio-X Bucks: Herro 50, 38 no terceiro quarto, pergunta quem decidiu",
+      "data": "2026-11-22"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "LeBron 24 temporadas, 21 pontos aos 41",
+      "data": "2026-11-22"
+    },
+    {
+      "formato": "Você sabia?",
+      "tema": "1966-67: 46-4, 68-13 e o fim dos 8 títulos do Celtics",
+      "data": "2026-11-22"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Blazers: capa, comparativo, prejogo, Brown provável, palpite",
+      "data": "2026-11-23"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "1977: 2 a 0 e o título escapou",
+      "data": "2026-11-23"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Blazers: 59 a 42, LeBron 23, defesa 122,6",
+      "data": "2026-11-24"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "6 das 14 vitórias foram viradas",
+      "data": "2026-11-24"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Charles Barkley (vitrine)",
+      "data": "2026-11-24"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Heat: capa, comparativo, prejogo, pivô reserva, palpite",
+      "data": "2026-11-25"
+    },
+    {
+      "formato": "História do confronto",
+      "tema": "Playoffs: Heat 2 de 3 séries (2011, 2018, 2022)",
+      "data": "2026-11-25"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Heat: 1 de 7, 4 de 6, 29 assistências",
+      "data": "2026-11-26"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "LeBron 126 triplos-duplos",
+      "data": "2026-11-26"
+    },
+    {
+      "formato": "Explicando o 76ers",
+      "tema": "Copa NBA: 2-1 no Grupo B, decide na sexta",
+      "data": "2026-11-26"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Pacers x 76ers: capa, comparativo, prejogo, Na Filadélfia, palpite",
+      "data": "2026-11-27"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Duelo Maxey x Siakam",
+      "data": "2026-11-27"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Pacers: 30 a 14, Barlow 6 de 7, LeBron 11 de 17",
+      "data": "2026-11-28"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Rockets x 76ers: prejogo, desfalques, palpite",
+      "data": "2026-11-28"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Quartas da Copa: Hawks x 76ers",
+      "data": "2026-11-28"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Rockets: 59%, 36 assistências, 9 de 34",
+      "data": "2026-11-29"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Agenda da semana e Na Filadélfia (zona)",
+      "data": "2026-11-29"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Hal Greer",
+      "data": "2026-11-29"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "16-5 com saldo de time mediano (+1,2)",
+      "data": "2026-11-30"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Você sabia? Wilt 702 assistências",
+      "data": "2026-11-30"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Na Filadélfia: 3 dúvidas (Mizell)",
+      "data": "2026-11-30"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Grizzlies: capa Embiid e LeBron voltam, prejogo, Na Filadélfia, palpite",
+      "data": "2026-12-01"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Joel Embiid, 70 pontos (vitrine)",
+      "data": "2026-12-01"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Grizzlies: 15 a 2, banco 40 a 13, Barlow 16",
+      "data": "2026-12-02"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Nuggets: prejogo, comparativo, Hudrick, palpite",
+      "data": "2026-12-02"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Duelo Maxey x Murray",
+      "data": "2026-12-02"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Nuggets: 55 a 38 nos rebotes, 12 roubos, Edgecombe 26",
+      "data": "2026-12-03"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Número do dia: Justin Edwards 14 (média de 1,8)",
+      "data": "2026-12-03"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "VJ Edgecombe (Bahamas, escolha 3 de 2025)",
+      "data": "2026-12-03"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Hawks x 76ers (Copa): capa jogo único, prejogo, prêmio, comparativo, palpite",
+      "data": "2026-12-04"
+    },
+    {
+      "formato": "Reel",
+      "tema": "O carrasco do 76ers? (Hawks)",
+      "data": "2026-12-04"
+    }
+  ],
+  "agendas": [
+    {
+      "periodo": "15/11 a 23/11",
+      "data": "2026-11-15"
+    },
+    {
+      "periodo": "30/11 a 06/12",
+      "data": "2026-11-29"
+    }
+  ],
+  "trilhas": [
+    {
+      "estilo": "drumline",
+      "video": "tiktok-historia-pacers.mp4",
+      "data": "2026-11-15"
+    },
+    {
+      "estilo": "arena",
+      "video": "tiktok-posjogo-pacers.mp4",
+      "data": "2026-11-15"
+    },
+    {
+      "estilo": "trap",
+      "video": "tiktok-raiox-pacers.mp4",
+      "data": "2026-11-16"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-historia-nets.mp4",
+      "data": "2026-11-16"
+    },
+    {
+      "estilo": "arena",
+      "video": "tiktok-posjogo-nets.mp4",
+      "data": "2026-11-17"
+    },
+    {
+      "estilo": "trap",
+      "video": "tiktok-raiox-nets.mp4",
+      "data": "2026-11-17"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-vitrine-adivinha-erving.mp4",
+      "data": "2026-11-17"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-historia-magic.mp4",
+      "data": "2026-11-18"
+    },
+    {
+      "estilo": "house",
+      "video": "tiktok-posjogo-magic.mp4",
+      "data": "2026-11-18"
+    },
+    {
+      "estilo": "trap",
+      "video": "tiktok-raiox-magic.mp4",
+      "data": "2026-11-19"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-vocesabia-1983.mp4",
+      "data": "2026-11-19"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-edgecombe.mp4",
+      "data": "2026-11-20"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-historia-bucks.mp4",
+      "data": "2026-11-21"
+    },
+    {
+      "estilo": "arena",
+      "video": "tiktok-posjogo-bucks.mp4",
+      "data": "2026-11-21"
+    },
+    {
+      "estilo": "trap",
+      "video": "tiktok-raiox-bucks.mp4",
+      "data": "2026-11-22"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-nurse-cobra.mp4",
+      "data": "2026-11-22"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-vocesabia-1967.mp4",
+      "data": "2026-11-22"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-historia-blazers.mp4",
+      "data": "2026-11-23"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-vitrine-barkley.mp4",
+      "data": "2026-11-24"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-2001-allstar.mp4",
+      "data": "2026-11-25"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-historia-heat.mp4",
+      "data": "2026-11-25"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-copa.mp4",
+      "data": "2026-11-26"
+    },
+    {
+      "estilo": "trap",
+      "video": "reel-duelo-pacers.mp4",
+      "data": "2026-11-27"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-quartas.mp4",
+      "data": "2026-11-28"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-greer.mp4",
+      "data": "2026-11-29"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-duvidas.mp4",
+      "data": "2026-11-30"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-vitrine-embiid.mp4",
+      "data": "2026-12-01"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-topo.mp4",
+      "data": "2026-12-01"
+    },
+    {
+      "estilo": "trap",
+      "video": "reel-duelo.mp4",
+      "data": "2026-12-02"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-garrafao.mp4",
+      "data": "2026-12-03"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-adivinha-edgecombe.mp4",
+      "data": "2026-12-03"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-carrasco.mp4",
+      "data": "2026-12-04"
+    }
+  ],
+  "fatos": [
+    {
+      "fato": "76ers x Pacers: 4 séries de playoff (1981, 1999, 2000, 2001), 116 a 89 na temporada regular",
+      "canal": "tiktok, x, instagram story",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Metro Philadelphia (Tim Sullivan): sem Embiid, bola precisa girar; palpite 113 x 108",
+      "canal": "x",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Pré-jogo Pacers: Embiid fora, primeiro duelo 114 x 109",
+      "canal": "todos",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Placar 76ers 131 x 124 Pacers; Brown 31, Maxey 27; LeBron passa Jason Kidd (terceiro em assistências, 12.092)",
+      "canal": "x, instagram",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "LeBron passa Jason Kidd: 12.092 assistências, terceiro da história",
+      "canal": "todos",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Raio-X Pacers: 18 x 8 bolas de três, 20 x 7 contra-ataque (12 de Maxey), 39 x 30 no terceiro quarto, 62 pontos do Pacers no garrafão",
+      "canal": "todos",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "Pré-jogo Nets x 76ers: Embiid dúvida (ESPN), segundo jogo em duas noites, 11-3 x 3-9",
+      "canal": "todos",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "Na Filadélfia: Bryan Toporek (Liberty Ballers) e a falta de pivô reserva",
+      "canal": "x, instagram story, tiktok",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "Comparativo Nets x 76ers: 112,6 x 110,2 pontos, 110,4 x 116,4 sofridos, 76ers 5-1 fora, Nets 1-3 em casa",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos; 76ers 3 x 1 em séries (1979, 2019, 2023)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "LeBron terceiro em assistências na história (12.092, passou Kidd)",
+      "canal": "x",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "LeBron fora contra o Nets (controle das costas, segundo jogo em duas noites); Embiid dúvida",
+      "canal": "x",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "Placar Nets 123 x 135 76ers: Embiid 37 na volta (13 de 22, 9 de 10 nos lances livres), Maxey 24 e 9 assistências, Edgecombe 14 e 9 rebotes, sem LeBron, maior vantagem 24, 12-3",
+      "canal": "todos",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Embiid: 'Tudo o que eu faço tem que ser com força' (ESPN, Kris Rhim)",
+      "canal": "x, instagram story, tiktok",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Raio-X Nets: 32/38 x 22/34 no lance livre, 45 x 33 no segundo quarto (78 x 59 no intervalo), 47 x 38 rebotes (Brown 13, Wade 11); Brown faz exames",
+      "canal": "todos",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "76ers 10-0 no clutch (Nets chegou a 4 com 1min14, Embiid fechou de três)",
+      "canal": "todos",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "76ers 4-0 sem LeBron",
+      "canal": "tiktok (apoio no Raio-X)",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Adivinha quem é: Julius Erving (mais de 30 mil pontos ABA+NBA, MVP 1980-81, Hall da Fama 1993); Iverson já saiu em 13/11",
+      "canal": "todos",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Pré-jogo Magic x 76ers: 12-3 e 6-1 fora x 6-7 e 1-4 em casa, Magic com 4 seguidas; LeBron e Embiid fora do relatório",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "Jaylen Brown fora contra o Magic (posterior da coxa esquerda), 31 pontos nos 2 últimos jogos (Inquirer, Gina Mizell)",
+      "canal": "x, instagram story, tiktok",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "2001: 4 prêmios em 2000-01 (Iverson MVP, Mutombo Defensor, McKie Sexto Homem, Larry Brown Técnico), 56 vitórias",
+      "canal": "x, instagram",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "76ers x Magic nos playoffs: 1-1 em séries (1999 76ers 3-1, 2009 Magic 4-2); play-in 15/04/2026 76ers 109 x 97, Maxey 31",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "Franz Wagner, o desafio: 24,2 pontos, 6,8 rebotes e 8,3 assistências; 4 jogos seguidos de 30+ até os 21 de segunda; Wade e Caldwell-Pope na marcação (Liberty Ballers, Harrison Grimm)",
+      "canal": "x, instagram",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "Dean Wade dúvida contra o Magic, dor no posterior da coxa esquerda (relatório da NBA, CBS Sports, Sixer Sense)",
+      "canal": "x",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "Virada sobre o Magic, 116 x 121: perdia por 17 no 1º tempo, 4º quarto de 29 x 19, Edgecombe 13 no quarto (24 no jogo), Embiid 26, LeBron 22",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-18"
+    },
+    {
+      "fato": "Raio-X Magic: vitória sem Maxey (dor no pé direito) e Brown; Embiid 12 de 14 no lance livre x Magic 9 de 17; Simons 18 como titular pela primeira vez na temporada e a bola de três final; Tacko Fall +7 em 10 minutos com 3 tocos; Edgecombe 24, recorde dele na temporada; Philon Jr. 10 em 17 min",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-19"
+    },
+    {
+      "fato": "76ers 7-1 fora de casa, 6-2 em casa (ESPN e Yardbarker)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-19"
+    },
+    {
+      "fato": "Maxey fora contra o Magic, dor no pé direito, saiu do aquecimento; tinha jogado os 15 jogos (TSN, RotoWire/Inquirer)",
+      "canal": "instagram story, tiktok",
+      "data": "2026-11-19"
+    },
+    {
+      "fato": "Você sabia? Moses Malone, fo fo fo: 1983, 4-0 Knicks, 4-1 Bucks, 4-0 Lakers, 12-1; 65-17; Malone MVP e MVP das finais",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-19"
+    },
+    {
+      "fato": "76ers 13-3, melhor começo em 26 anos; 2000-01 abriu 14-2 e foi à final (AP via CBS Philadelphia; SB Nation, Paul Hudrick)",
+      "canal": "x, instagram, tiktok, instagram story",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "From Brazil: virada em Orlando, down 17, sem Maxey e Brown; Edgecombe 13 no último quarto, Simons a bola de três final",
+      "canal": "x, instagram",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "Nurse sobre Edgecombe: 'ele sente onde a bola vai estar, e é bem atlético' (NBC Sports Philadelphia via ClutchPoints); 24 pontos (recorde na temporada), 13 no último quarto, 8 rebotes, 6 assistências, 2 roubos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "Maxey, Brown e Wade: cautela, segundo Nurse (Kris Rhim, ESPN, via The Sixer Sense); sem status para o Bucks",
+      "canal": "tiktok",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
+      "canal": "x",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
+      "canal": "instagram",
+      "data": "2026-11-20"
+    },
+    {
+      "fato": "Relatório 76ers x Bucks (20/11): Maxey dúvida (pé direito), Brown e Wade fora, Barlow provável (pode estrear), Bona fora (PhillyVoice, Heavy)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-21"
+    },
+    {
+      "fato": "Barlow pode estrear: perdeu os 16 primeiros jogos (costas); Nurse: deve jogar mais de pivô (PhillyVoice)",
+      "canal": "x",
+      "data": "2026-11-21"
+    },
+    {
+      "fato": "Comparativo 76ers x Bucks: 13-3 x 1-15; 114,5/111,6 x 108,1/121,1; Bucks 15 bolas de três por jogo (Fox Sports)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-21"
+    },
+    {
+      "fato": "Último duelo 24/10: 76ers 127 x 116 Bucks, Embiid 28/11/10 (10º triplo-duplo na carreira), Brown 27, Maxey 26 (NBC Philadelphia)",
+      "canal": "instagram",
+      "data": "2026-11-21"
+    },
+    {
+      "fato": "2001, final do Leste, jogo 7 (3/6/2001): 76ers 108 x 91 Bucks, Iverson 44 (17 de 33), Mutombo 23 e 19 (NBA.com, UPI, KYW)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-21"
+    },
+    {
+      "fato": "Agenda 23 a 28/11: Blazers 21h, Heat 19h, Pacers x 76ers 21h30, Rockets x 76ers 22h30 (ESPN)",
+      "canal": "x, instagram",
+      "data": "2026-11-22"
+    },
+    {
+      "fato": "Raio-X Bucks: 38 no terceiro quarto (60-59 para 98-92), 30 de Simons 18 e Barlow 12, 37 do Bucks no último quarto; vencia por 10 a 2 min do fim; 12-0 no clutch (ESPN Kris Rhim, SB Nation, B/R)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-22"
+    },
+    {
+      "fato": "LeBron 24 temporadas, primeiro da história; 41 anos; 21/6/6/3 contra o Bucks (NBA.com, Reuters, B/R)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-22"
+    },
+    {
+      "fato": "Nurse 'temos que fechar um pouco melhor', LeBron 'queríamos fechar muito melhor', Maxey 'temos que jogar 48 minutos' (ESPN, Kris Rhim)",
+      "canal": "x, instagram",
+      "data": "2026-11-22"
+    },
+    {
+      "fato": "1966-67: começo 46-4, 68-13, campeão (4-1 no Celtics octacampeão, 4-2 no Warriors), Chamberlain MVP (NBA.com, Inquirer)",
+      "canal": "tiktok, instagram story",
+      "data": "2026-11-22"
+    },
+    {
+      "fato": "Pré-jogo Blazers: 76ers 14-3, 5 seguidas; Blazers 10-6 (Yahoo/Heavy, Sports Mole, Rip City Radio)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-23"
+    },
+    {
+      "fato": "Relatório: Brown, Wade e Bona prováveis; Morant fora no Blazers (PhillyVoice, Adam Aaronson)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-23"
+    },
+    {
+      "fato": "Comparativo Blazers: 115,5/112,6 x 116,1/110,3; três por jogo 12,1 x 15,4 (Rip City Radio)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-23"
+    },
+    {
+      "fato": "Simons: 7 temporadas no Portland, troca de 2025 com o Boston por Jrue Holiday (Sports Mole, NBA.com, CBS)",
+      "canal": "instagram",
+      "data": "2026-11-23"
+    },
+    {
+      "fato": "Final de 1977: 76ers 2-0, Portland ganhou 4 seguidas, 4-2, Walton MVP (Basketball-Reference, NBA.com, Inquirer)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-23"
+    },
+    {
+      "fato": "Raio-X Blazers: 69 x 69 no intervalo, 59 a 42 no segundo tempo; LeBron 23 (máximo pelo 76ers), 4 de 5 de três (AP, NBC)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-24"
+    },
+    {
+      "fato": "Defesa 29ª nos últimos 6 jogos, 122,6 pontos por 100 posses (Inquirer, Gina Mizell)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-24"
+    },
+    {
+      "fato": "6 das 14 vitórias foram viradas de 10 pontos ou mais (NBC Sports Philadelphia, Cole Weintraub)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-24"
+    },
+    {
+      "fato": "Barkley: 7.079 rebotes pelo 76ers, terceiro do time; 1984-1992; Sir Charles (NBA.com, Land of Basketball)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-24"
+    },
+    {
+      "fato": "Pré-jogo Heat: Copa NBA, 19h; Embiid improvável (doença), Giannis dúvida (PhillyVoice, Adam Aaronson); 14-4 x 10-6, Heat 10 de 12 (Keith Pompey)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "Heat ganhou 6 dos últimos 7 duelos; 77-68 Heat na temporada regular (Keith Pompey, Champs or Chumps)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "Murphy (Inquirer): precisa de pivô reserva; sem Embiid, 2 derrotas em 4, por 30 somados",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "2001: All-Star, Leste 21 atrás a 9 min, Iverson 15 dos 25, 111 x 110, MVP; técnico Larry Brown",
+      "canal": "x, instagram",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "Playoffs 76ers x Heat: 2011 Heat 4-1, 2018 76ers 4-1, 2022 Heat 4-2",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "Raio-X Heat: Heat 1 de 7 de três no 2º quarto, 62 x 53 no intervalo; LeBron 4 de 6 de três; 29 assistências; Maxey 30 (maior desde 38 em 31/10); Brown saiu no intervalo (coxa)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-26"
+    },
+    {
+      "fato": "LeBron 126 triplos-duplos, primeiro pelo 76ers, quinto da história, mais velho da NBA a fazer um (AP, Inquirer, sixers.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-26"
+    },
+    {
+      "fato": "Copa NBA: 76ers 2-1 no Grupo B, igual ao Heat; Cavaliers tem desempate sobre o 76ers, 76ers sobre o Heat; sexta contra o Pacers decide (Inquirer, NBC Sports Philadelphia)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-26"
+    },
+    {
+      "fato": "Jaylen Brown faz exame na coxa esquerda, dúvida para o Pacers",
+      "canal": "x, instagram",
+      "data": "2026-11-26"
+    },
+    {
+      "fato": "Copa NBA: vitória sobre o Pacers dá as quartas pela primeira vez, derrota elimina (Noah Levick, NBC Sports Philadelphia); Brown fora, Embiid dúvida",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-27"
+    },
+    {
+      "fato": "Comparativo Pacers x 76ers: 15-4 x 6-12, 7 x 4 nos últimos 10, 76ers 2-0 na temporada (114 x 109 e 131 x 124) (NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-27"
+    },
+    {
+      "fato": "Duelo Maxey x Siakam: Maxey 27 nos dois jogos contra o Pacers, Siakam 23 por jogo e cestinha há 9 jogos (NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-27"
+    },
+    {
+      "fato": "From Brazil: Maxey 30 e primeiro triplo-duplo de LeBron pelo 76ers (111 x 104 Heat)",
+      "canal": "x, instagram",
+      "data": "2026-11-27"
+    },
+    {
+      "fato": "3-2 sem Embiid nesta temporada (NBA.com)",
+      "canal": "instagram story",
+      "data": "2026-11-27"
+    },
+    {
+      "fato": "LeBron (lombar), Embiid (pé direito) e Brown (coxa) fora contra o Rockets, segunda noite seguida (Kris Rhim, ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "Raio-X Pacers: 30 a 14 no terceiro quarto; Barlow 6 de 7 no primeiro jogo como titular; LeBron 11 de 17 de três em 3 jogos e 5 seguidos com 20+",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "Pré-jogo Rockets: 22h30, NBA League Pass, 16-4 e 7 de 8",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "Na Filadélfia: Levick, a zona cobriu a noite ruim de Maxey (1 de 7 no primeiro tempo)",
+      "canal": "x, instagram",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "Quartas da Copa: Hawks x 76ers, 4/12, 21h, Atlanta; final 11/12 em Indianápolis (AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "7 de 8 vitórias (AP); quem assume em Houston",
+      "canal": "instagram story",
+      "data": "2026-11-28"
+    },
+    {
+      "fato": "Raio-X Rockets: 59% de acerto do Rockets, 36 assistências contra 23, 76ers 9 de 34 de três (4 de 5 no início)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-29"
+    },
+    {
+      "fato": "Agenda 30/11 a 06/12: Grizzlies, Nuggets, Hawks (quartas da Copa)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-29"
+    },
+    {
+      "fato": "Na Filadélfia: Levick, o Rockets estava pronto para a zona",
+      "canal": "x, tiktok",
+      "data": "2026-11-29"
+    },
+    {
+      "fato": "Hal Greer, maior cestinha da franquia, 21.586 pontos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-29"
+    },
+    {
+      "fato": "Stories: a zona continua? e quem volta primeiro?",
+      "canal": "instagram story",
+      "data": "2026-11-29"
+    },
+    {
+      "fato": "Saldo de +1,2 por jogo (113,8 x 112,6), campanha esperada 11-10 contra 16-5 real (Basketball-Reference)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Wilt Chamberlain, 702 assistências em 1967-68, líder da NBA no total, e MVP (NBA.com e Land of Basketball)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Na Filadélfia: Gina Mizell, balanço de 21 jogos: titulares -4,1 em 120 minutos, pivô reserva, saúde",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Stories: Maxey décimo no MVP Ladder da NBA.com e palpite do Grizzlies",
+      "canal": "instagram story",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
+      "canal": "x",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Brown e Wade fora do treino na véspera do Grizzlies",
+      "canal": "instagram",
+      "data": "2026-11-30"
+    },
+    {
+      "fato": "Pré-jogo Grizzlies: 21h, NBA League Pass, Embiid e LeBron voltam, Brown e Wade fora",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Na Filadélfia: Levick, Embiid e LeBron jogam hoje e devem folgar contra o Nuggets (back-to-back)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Vitrine Adivinha quem é: Embiid, 70 pontos, recorde do 76ers (Wilt 68); MVP 2023 com 33,1",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Duelo de topo: 76ers 16-5 x Grizzlies 15-6; Memphis perdeu para o Lakers 103 x 95 e vem sem Edey e Boozer",
+      "canal": "x, instagram",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Stories: duelo de topo e você poupava a dupla?",
+      "canal": "instagram story",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "estreia do uniforme preto Specter Edition",
+      "canal": "x",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "estreia do uniforme preto Specter Edition",
+      "canal": "instagram",
+      "data": "2026-12-01"
+    },
+    {
+      "fato": "Raio-X Grizzlies: 15 a 2 nos 6 minutos finais (Memphis 4min06 sem cesta), banco 40 a 13, Barlow 16 e 3 roubos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "2001: Iverson 48 no jogo 1 da final, 76ers 107 x 101 Lakers na prorrogação",
+      "canal": "x, instagram story",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Pré-jogo Nuggets: 21h, NBA League Pass, back-to-back, Embiid e LeBron devem folgar (AP), Brown e Wade fora",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Na Filadélfia: Hudrick (Liberty Ballers), Embiid não foge do Jokic; quinteto completo em 8 de 21 jogos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Comparativo: Nuggets sofre 115,0 pontos e 14,1 bolas de três por jogo (B-Ref até 30/11)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Duelo Maxey 25,1 x Murray 25,9",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Stories: você viu a final de 2001? e quem é o cestinha hoje?",
+      "canal": "instagram story",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch, primeiro no 76ers",
+      "canal": "x",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Nick Nurse treinador do mês no Leste (out/nov): 16-5, 12-0 no clutch, primeiro no 76ers",
+      "canal": "instagram",
+      "data": "2026-12-02"
+    },
+    {
+      "fato": "Raio-X Nuggets: rebotes 55 a 38 (19 de ataque), 12 roubos x 4, Edgecombe 26 (recorde na temporada)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Justin Edwards 14 pontos, chegou com média de 1,8 (Sixers Wire)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Garrafão sem Embiid: Bona 14 e 15 (8 de ataque), Fall 8 e 3 tocos",
+      "canal": "x, instagram",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Adivinha quem é: VJ Edgecombe (Bahamas, escolha 3 de 2025, 16 pontos como novato)",
+      "canal": "tiktok",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Stories: o 76ers passa pelo Hawks na Copa? e quem é o cara do 76ers?",
+      "canal": "instagram story",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Maxey bravo: briga com Gordon por Edwards, técnicas, virada no 1º quarto (Inquirer)",
+      "canal": "x",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Maxey bravo: briga com Gordon por Edwards, técnicas, virada no 1º quarto (Inquirer)",
+      "canal": "instagram",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Power rankings: 18-5 e caindo (ESPN 4º, NBC 5º, NBA.com 6º), Inquirer",
+      "canal": "x",
+      "data": "2026-12-03"
+    },
+    {
+      "fato": "Pré-jogo Hawks x 76ers, quartas da Copa: jogo único, primeira semifinal em jogo, Embiid e LeBron voltam",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "Prêmio da Copa: US$ 60.499 nas quartas, 120.997 na semifinal, 604.985 no título (Gina Mizell, Inquirer)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "From Brazil: 119 x 103 Nuggets sem LeBron, Embiid e Brown",
+      "canal": "x, instagram",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "Comparativo: 76ers menos bolas perdidas da NBA (11,5) x Hawks 2º em roubos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "Carrasco: Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "Stories: Daniels 3,0 roubos e quem decide hoje?",
+      "canal": "instagram story",
+      "data": "2026-12-04"
+    },
+    {
+      "fato": "Na Filadélfia: 14 no elenco, vaga 15 espera (teto, US$ 12 mil de folga se contratar agora), Aaronson/PhillyVoice",
+      "canal": "x, instagram",
+      "data": "2026-12-04"
+    }
+  ],
+  "rodadas": {
+    "manha": "2026-12-04 08:02 feito (13 posts agendados: X 12h pré-jogo, 15h30 prêmio da Copa, 16h From Brazil, 16h30 comparativo, 18h reel carrasco, 20h aquecimento; Instagram 12h carrossel de 5, 16h From Brazil, 18h reel, stories 13h30 e 20h; TikTok 12h carrossel de 5, 18h reel). Hawks x 76ers 21h, quartas da Copa: o ao vivo é da rodada das 10h47. Sem promoção hoje (houve ontem). Sem notícia nova na varredura.",
+    "radar": "2026-12-04 17:52 em andamento (turno das 17h51)",
+    "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
+    "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
+    "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
+    "vigia": "2026-11-29 não rodou"
+  },
+  "plano": [
+    {
+      "canal": "x",
+      "hora": "12:00",
+      "formato": "prejogo (amarelo)",
+      "gancho": "Hoje tem Hawks x 76ers, quartas da Copa NBA",
+      "fato": "jogo único, Embiid e LeBron voltam, Brown e Wade fora"
+    },
+    {
+      "canal": "instagram, tiktok",
+      "hora": "12:00",
+      "formato": "carrossel de 5 (capa azul, prejogo, manchete, comparativo, palpite)",
+      "gancho": "Hoje tem Hawks x 76ers / Onde assistir 76ers hoje",
+      "fato": "jogo único, semifinal inédita"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "13:30",
+      "formato": "número azul",
+      "gancho": "3,0 roubos de Dyson Daniels",
+      "fato": "76ers é quem menos perde a bola"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete (branco, Notícia)",
+      "gancho": "Semifinal vale US$ 120.997 por jogador",
+      "fato": "prêmios da Copa (Gina Mizell, Inquirer)"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "From Brazil (amarelo, inglês, @sixers)",
+      "gancho": "No LeBron, no Embiid, no problem",
+      "fato": "119 x 103 Nuggets, Edgecombe 26, Maxey 26-11-7"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo (branco)",
+      "gancho": "Quem menos perde a bola x quem mais rouba",
+      "fato": "bolas perdidas 11,5 x 14,7 (Fox), ranking (Yahoo)"
+    },
+    {
+      "canal": "x, instagram, tiktok",
+      "hora": "18:00",
+      "formato": "reel (gancho azul, arena)",
+      "gancho": "O carrasco do 76ers?",
+      "fato": "2021 Hawks 4 a 3; 4 a 0 na temporada passada"
+    },
+    {
+      "canal": "x",
+      "hora": "20:00",
+      "formato": "aquecimento (texto)",
+      "gancho": "Falta 1 hora: Hawks x 76ers",
+      "fato": "18-5 x 13-8, palpite 114 x 109"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "20:00",
+      "formato": "cartaz amarelo",
+      "gancho": "Quem decide hoje?",
+      "fato": "Maxey, LeBron ou Embiid"
+    },
+    {
+      "canal": "x",
+      "hora": "13:10",
+      "formato": "numero (branco, Na Filadélfia)",
+      "gancho": "O 76ers joga com 14 no elenco",
+      "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
+    },
+    {
+      "canal": "instagram",
+      "hora": "14:30",
+      "formato": "carrossel de 2 (numero branco, pergunta amarela)",
+      "gancho": "O 76ers joga com 14 no elenco principal",
+      "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
+    }
+  ],
+  "fios": [
+    {
+      "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
+      "valor": "13-0, melhor da NBA",
+      "ate": "jogo de 1/12 (Grizzlies)",
+      "fonte": "Inquirer (Gina Mizell) e NBC Sports Philadelphia (Noah Levick), 1/12",
+      "ultimo_post": "10-0, em 17/11; o 12-0 entrou como apoio no número do dia de 30/11",
+      "proximo_marco": "15-0 ou recorde; 11-0 não sai"
+    },
+    {
+      "fio": "LeBron James em assistências na carreira",
+      "valor": "12.092, terceiro da história; o próximo é Chris Paul",
+      "ate": "jogo de 15/11 (Pacers)",
+      "fonte": "radar de 16/11",
+      "ultimo_post": "16/11 no X (radar das 12h51)",
+      "proximo_marco": "passar Chris Paul e virar o segundo da história"
+    },
+    {
+      "fio": "Campanha sem LeBron James",
+      "valor": "4-1 (a sequência sem LeBron acabou: Rockets 131 x 93 em 28/11)",
+      "ate": "jogo de 28/11 (Rockets)",
+      "fonte": "AP e NBC Sports Philadelphia (28/11), sobre o 4-0 anterior",
+      "ultimo_post": "17/11 (TikTok, carrossel; apoio no Raio-X)",
+      "proximo_marco": "só volta se for marca notável"
+    },
+    {
+      "fio": "Campanha fora de casa",
+      "valor": "7-1 (6-2 em casa)",
+      "ate": "jogo de 18/11 (Magic); desde então perdeu em Houston (28/11), número atual a conferir",
+      "fonte": "ESPN e Yardbarker",
+      "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
+      "proximo_marco": "só volta se virar a melhor da liga, com fonte"
+    },
+    {
+      "fio": "Melhor começo desde 2000-01",
+      "valor": "14-3 (2000-01 abriu 14-2; marca de 2000-01 não é mais igualável)",
+      "ate": "jogo de 21/11 (Bucks, 132 x 129)",
+      "fonte": "PhillyVoice (Adam Aaronson, 21/11): 14-3; ESPN (Kris Rhim): melhor começo em 17 jogos desde 2000-01, empatado na melhor campanha da NBA",
+      "ultimo_post": "20/11 (número do dia em todos os canais)",
+      "proximo_marco": "a definir; 14-2 de 2000-01 ficou para trás"
+    },
+    {
+      "fio": "Viradas de 10 pontos ou mais",
+      "valor": "6 das 14 vitórias",
+      "ate": "jogo de 21/11 (Bucks)",
+      "fonte": "NBC Sports Philadelphia (Cole Weintraub, 23/11)",
+      "ultimo_post": "24/11 (número do dia em todos os canais)",
+      "proximo_marco": "só volta com número redondo ou recorde"
+    },
+    {
+      "fio": "Triplos-duplos de LeBron James",
+      "valor": "126 na carreira (quinto da história), 1 pelo 76ers",
+      "ate": "jogo de 25/11 (Heat)",
+      "fonte": "AP, Inquirer e sixers.com",
+      "ultimo_post": "26/11 (número do dia em todos os canais)",
+      "proximo_marco": "subir no ranking histórico"
+    },
+    {
+      "fio": "Campanha sem Joel Embiid",
+      "valor": "3-2",
+      "ate": "jogo de 25/11 (Heat)",
+      "fonte": "NBA.com (prévia do Pacers, 26/11)",
+      "ultimo_post": "27/11 (story do Instagram)",
+      "proximo_marco": "só volta com sequência ou número redondo"
+    },
+    {
+      "fio": "Jogos seguidos de LeBron James com 20 pontos ou mais",
+      "valor": "5",
+      "ate": "jogo de 27/11 (Pacers)",
+      "fonte": "Noah Levick, NBC Sports Philadelphia",
+      "ultimo_post": "28/11 (apoio no Raio-X)",
+      "proximo_marco": "10 seguidos ou recorde pessoal na temporada"
+    },
+    {
+      "fio": "Saldo de pontos x campanha",
+      "valor": "+1,2 por jogo (113,8 x 112,6), campanha esperada 11-10, real 16-5",
+      "ate": "jogo de 28/11 (Rockets)",
+      "fonte": "Basketball-Reference (29/11) e Inquirer (saldo +1)",
+      "ultimo_post": "30/11 (número do dia em todos os canais)",
+      "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
+    }
+  ],
+  "fila_pautas": [
+    {
+      "pauta": "30 anos do tênis Question de Allen Iverson: festa com torcedores na Filadélfia (gancho para 2001: 25 anos, quarta 9/12)",
+      "quando": "até 2026-12-09",
+      "fonte": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
+      "sugerida_por": "radar"
+    }
+  ],
+  "promovidos": [
+    {
+      "canal": "tiktok",
+      "video": "tiktok-adivinha-iverson.mp4",
+      "data": "2026-11-13"
+    },
+    {
+      "canal": "tiktok",
+      "video": "reel-raiox-raptors-v3.mp4",
+      "data": "2026-11-13"
+    },
+    {
+      "canal": "tiktok",
+      "video": "tiktok-explicando-76ers (Quem é quem no 76ers)",
+      "data": "2026-11-14"
+    },
+    {
+      "canal": "tiktok",
+      "video": "reel-comeco-3-numeros (O começo do 76ers em 3 números)",
+      "data": "2026-11-14"
+    },
+    {
+      "canal": "tiktok",
+      "video": "tiktok-posjogo-pacers.mp4",
+      "data": "2026-11-15"
+    },
+    {
+      "canal": "instagram",
+      "video": "Raio-X 76ers 123 x 112 Raptors (capa)",
+      "data": "2026-11-13"
+    },
+    {
+      "canal": "tiktok",
+      "video": "mais 1 post no pedido de 14/11, não identificado no print",
+      "data": "2026-11-14"
+    },
+    {
+      "canal": "tiktok",
+      "video": "carrossel 8-0 nos jogos apertados",
+      "data": "2026-11-14"
+    },
+    {
+      "canal": "tiktok",
+      "video": "tiktok-posjogo-nets (placar em vídeo Nets 123 x 135 76ers)",
+      "data": "2026-11-17"
+    },
+    {
+      "canal": "tiktok",
+      "video": "Raio-X de Nets 123 x 135 76ers",
+      "data": "2026-11-17"
+    },
+    {
+      "canal": "tiktok",
+      "video": "carrossel 10-0 nos jogos apertados",
+      "data": "2026-11-17"
+    },
+    {
+      "canal": "tiktok",
+      "video": "Adivinha quem é: só fã raiz acerta (vitrine)",
+      "data": "2026-11-17"
+    },
+    {
+      "canal": "tiktok",
+      "video": "carrossel 7-1 fora de casa",
+      "data": "2026-11-19"
+    },
+    {
+      "canal": "tiktok",
+      "video": "Você sabia? A previsão de Moses Malone (fo, fo, fo)",
+      "data": "2026-11-19"
+    },
+    {
+      "canal": "tiktok",
+      "video": "mais 3 posts no pedido de 19/11, ainda ativo em 20/11, não identificados no print",
+      "data": "2026-11-19"
+    }
+  ],
+  "aovivo_agenda": [
+    {
+      "jogo": "76ers x Bucks",
+      "data": "2026-11-21",
+      "inicio": "15:00",
+      "game_id": "377196f0-d137-45cc-8e14-3848e3d51fb4",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_01Tkgu3tsHqZ86WonMzCpM9w",
+        "rede1": "trig_019xmLCTd5pUMCvgiQWMEeW9",
+        "rede2": "trig_01AVn9tD7xDpXsT6aAKU7qCv",
+        "rede3": "trig_01GSfRwJcsowsxanUmrdLcJs"
+      }
+    },
+    {
+      "jogo": "76ers x Trail Blazers",
+      "data": "2026-11-23",
+      "inicio": "21:00",
+      "game_id": "1b21d790-bdd8-423a-aba2-d2d18930c129",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_01F6ocKtUc28fb3rdP6s1xFn",
+        "rede1": "trig_017fA9XE8oK7G9xu2RD13bNq",
+        "rede2": "trig_01KHEG1SMoGs4EU4C2tdGGwi",
+        "rede3": "trig_01LWL5ai4gPL6XUQKVVqc2Q9"
+      }
+    },
+    {
+      "jogo": "76ers x Heat",
+      "data": "2026-11-25",
+      "inicio": "19:00",
+      "game_id": "e2aee412-86a9-4b7f-be61-e88af45f5b8a",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_01RhnqvAhhNmtUwU6oLFa3YP",
+        "rede1": "trig_01PQkdjoPPpZUBa3w6WW3HG7",
+        "rede2": "trig_011f9K67SLeLU64jKKiF3rgU",
+        "rede3": "trig_013HzAoKosnkgHYcGmVVDJnf"
+      }
+    },
+    {
+      "jogo": "Pacers x 76ers",
+      "data": "2026-11-27",
+      "inicio": "21:30",
+      "game_id": "09cee659-3d67-45f7-b644-cee1ea6e372a",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_01NtYRzB7kQ3fFFqAx3gpHZX",
+        "rede1": "trig_013rtxVR2MxNCCGywDqFwYUU",
+        "rede2": "trig_01UnuZfyTfgGivt5H28p374a",
+        "rede3": "trig_01Vn8dvsKq68W7BbicAhRNTu"
+      }
+    },
+    {
+      "jogo": "Rockets x 76ers",
+      "data": "2026-11-28",
+      "inicio": "22:30",
+      "game_id": "c171ec75-10ea-493d-89d6-1581f12d4a40",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_017cEamEFtHRXorvEnkTivXE",
+        "rede1": "trig_01Pzddu5Y2dWpt8KxEoG4qoy",
+        "rede2": "trig_017UToH32aZp3hvTniFB1GZ2",
+        "rede3": "trig_01SheSB1ESCgKWRQvdsiXqX3"
+      }
+    },
+    {
+      "jogo": "76ers x Grizzlies",
+      "data": "2026-12-01",
+      "inicio": "21:00",
+      "comentarios": true,
+      "ids": {
+        "inicio": "trig_01CVBPfco3wjmEQKfLsvVvJf"
+      },
+      "obs": "tarefa avulsa criada na conversa; daqui em diante a rodada do dia marca"
+    }
+  ],
+  "from_brazil": [
+    {
+      "tema": "virada em Orlando (Magic 116 x 121)",
+      "data": "2026-11-20"
+    },
+    {
+      "tema": "Maxey 30 e o primeiro triplo-duplo de LeBron pelo 76ers (Heat)",
+      "data": "2026-11-27"
+    },
+    {
+      "tema": "no LeBron, no Embiid, no problem (Nuggets 119 x 103)",
+      "data": "2026-12-04"
+    }
+  ],
+  "seguidores": [
+    {
+      "data": "2026-11-20",
+      "tiktok": 511,
+      "x": 134,
+      "instagram": 32,
+      "fonte": "prints dos perfis enviados pelo Rodrigo"
+    }
+  ],
+  "testes": [
+    {
+      "desde": "2026-11-23",
+      "ate": "2026-11-29",
+      "teste": "TikTok: Raio-X e placar do pós-jogo em carrossel, 1 vídeo por dia",
+      "base": "21 e 22/11 sem impulso: carrossel 104 visualizações e 3,1 s; vídeo 70 e 1,5 s",
+      "medir": "visualizações e averageTimeWatched dos carrosséis e vídeos de 23 a 29/11",
+      "resultado": "FICA: carrosséis 164 visualizações e 2,6 s em média (15 posts) contra vídeos 151 e 1,3 s (7 posts). (balanço de 30/11)"
+    },
+    {
+      "desde": "2026-11-23",
+      "ate": "2026-11-29",
+      "teste": "Ao vivo com até 10 comentários por jogo (meio dos quartos e clutch) e cartaz no intervalo",
+      "base": "18 e 21/11: 146 impressões por comentário, média do X 84; X com 134 seguidores em 20/11",
+      "medir": "impressões por comentário e seguidores do X no print de segunda",
+      "resultado": "FICA, sem ganho claro: 114 impressões por comentário (24 posts) contra 146 da base; falta o print de seguidores do X. (balanço de 30/11)"
+    },
+    {
+      "desde": "2026-11-23",
+      "ate": "2026-11-29",
+      "teste": "Aquecimento no X 1 hora antes de cada jogo",
+      "base": "pré-jogo no X: 212 impressões em média até 22/11",
+      "medir": "impressões do aquecimento e dos comentários ao vivo do mesmo jogo",
+      "resultado": "FICA: 208 impressões em média (97, 485, 85, 164) contra 82 do pré-jogo no X na mesma semana. (balanço de 30/11)"
+    },
+    {
+      "desde": "2026-11-23",
+      "ate": "2026-11-29",
+      "teste": "Instagram: pelo menos 2 Reels por dia quando houver 2 vídeos, mantendo 4 posts no feed",
+      "base": "20 a 22/11: Reel alcançou 20 a 43 contas; carrossel e foto, 2 a 6",
+      "medir": "alcance (reach) por formato e seguidores no print de segunda",
+      "resultado": "FICA: Reel 26 visualizações e 21 contas alcançadas em média contra carrossel 4,6 e 1,9. (balanço de 30/11)"
+    }
+  ]
 }
