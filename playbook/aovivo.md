@@ -8,7 +8,11 @@ Nasceu em 18/11: o Rodrigo ia estar num voo na hora de Magic x 76ers e pediu um 
 - **Os posts do Rodrigo durante o jogo são extras.** A corrente não para, não responde e não apaga nada por causa deles. Se um post dele (no `list_posts`, os que não saíram pelo Buffer) deu o placar do mesmo momento há menos de 5 minutos, mude o destaque do seu.
 - **Jogo sem comentários, se ele pedir:** grave `comentarios` false no quadro do jogo; a sessão do jogo então só faz o placar final.
 
-## Como roda (desde 01/12)
+## Como roda (desde 04/12)
+
+A tarefa diária do ao vivo foi desligada em 04/12, a pedido do Rodrigo: nas tarefas automáticas o placar da ESPN trava pedindo permissão (falhou em 01, 02 e 04/12). Os jogos rodam pela conversa do Claude, que tem `fetch_sports_data`: um despertador por jogo (início + 8 min), marcado com antecedência, e a corrente com `send_later`. Regra nova: em cada conferência, marque o próximo despertador ANTES de escrever e postar (em 02/12 a conversa parou entre o texto e o despertador, e a corrente morreu por 1 hora). No primeiro despertador do jogo, marque também a guarda (início + 2h40). O desenho abaixo, da sessão própria por jogo, fica como referência para quando a leitura do placar for resolvida.
+
+## Desenho da sessão própria por jogo (01/12, desligado)
 
 Em 28/11 o limite de uso da conta acabou no meio da noite e o jogo do Rockets ficou sem comentários e sem placar até o dia seguinte. O que mais gastava era a conversa principal, enorme, relendo tudo a cada conferência. Por isso **cada jogo roda numa sessão própria**, que começa vazia e só lê este arquivo (e o pós-jogo, no fim).
 
