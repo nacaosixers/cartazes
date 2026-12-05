@@ -1872,7 +1872,7 @@
   "rodadas": {
     "manha": "2026-12-04 08:02 feito (13 posts agendados: X 12h pré-jogo, 15h30 prêmio da Copa, 16h From Brazil, 16h30 comparativo, 18h reel carrasco, 20h aquecimento; Instagram 12h carrossel de 5, 16h From Brazil, 18h reel, stories 13h30 e 20h; TikTok 12h carrossel de 5, 18h reel). Hawks x 76ers 21h, quartas da Copa: o ao vivo é da rodada das 10h47. Sem promoção hoje (houve ontem). Sem notícia nova na varredura.",
     "radar": "2026-12-04 17:59 feito (turno das 17h51: aspas do Embiid, Adam Aaronson/PhillyVoice, X 18h10; Instagram sem espaço, feed com 4 e 2 stories; relatório de lesões sem mudança, aquecimento mantido; cola com quintetos prováveis e fontes como lista; canais conectados)",
-    "posjogo": "2026-12-02 23:27 feito pelo Claude na conversa (76ers 119 x 103 Nuggets): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
+    "posjogo": "2026-12-04 23:40 em andamento (Claude na conversa, Hawks x 76ers)",
     "aovivo": "2026-12-02: a rodada do dia das 10h47 rodou 11 minutos e não marcou o jogo (WebFetch da ESPN travado). A conversa assumiu às 21h09 com fetch_sports_data, mas parou das 21h56 às 22h53 no meio de uma conferência (sem post e sem despertador) e só voltou com a mensagem do Rodrigo. Saíram 5 comentários e o placar.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou"
