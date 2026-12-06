@@ -523,6 +523,24 @@
    "titulo": "Adam Aaronson: Embiid voltou a curtir o basquete, quer voltar a ser o melhor do mundo; 39,3% nos arremessos",
    "data": "2026-12-04",
    "status": "usado (radar 17h51: X 18h10)"
+  },
+  {
+   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-schedule-nick-nurse-vs-hawks-highlights-stats-injury-update-jaylen-brown-dean-wade-atl/",
+   "titulo": "Adam Aaronson: 5 dias de folga, plano de Nurse, Brown e Wade treinando, Maxey 814 minutos",
+   "data": "2026-12-06",
+   "status": "publicado"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/sixers-nba-cup-loss-hawks-tyrese-maxey-lebron-james-20261205.html",
+   "titulo": "Chris Hine: folga longa, LeBron 'não é o ideal', 10ª derrota seguida para o Hawks",
+   "data": "2026-12-06",
+   "status": "apoio"
+  },
+  {
+   "url": "https://sports.yahoo.com/nba/articles/nick-nurse-harsh-verdict-sixers-184037409.html",
+   "titulo": "Sportsnaut (Janik Eckardt): primeira derrota no clutch, Nurse: paramos de atacar o garrafão",
+   "data": "2026-12-06",
+   "status": "publicado"
   }
  ],
  "curiosidades": [
@@ -735,6 +753,10 @@
   {
    "tema": "O carrasco do 76ers? Hawks 4 a 3 em 2021 e 4 a 0 na temporada passada",
    "data": "2026-12-04"
+  },
+  {
+   "tema": "Maxey está cansado? 814 minutos, 5 de 31 de três",
+   "data": "2026-12-06"
   }
  ],
  "prejogos": [
@@ -1114,6 +1136,21 @@
    "formato": "Reel",
    "tema": "O carrasco do 76ers? (Hawks)",
    "data": "2026-12-04"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Agenda 10/12 a 25/12",
+   "data": "2026-12-06"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Clutch 13-1 e folga de 5 dias",
+   "data": "2026-12-06"
+  },
+  {
+   "formato": "Reel",
+   "tema": "Maxey está cansado? 814 minutos",
+   "data": "2026-12-06"
   }
  ],
  "agendas": [
@@ -1124,6 +1161,10 @@
   {
    "periodo": "30/11 a 06/12",
    "data": "2026-11-29"
+  },
+  {
+   "periodo": "10/12 a 25/12",
+   "data": "2026-12-06"
   }
  ],
  "trilhas": [
@@ -1286,6 +1327,11 @@
    "estilo": "arena",
    "video": "reel-carrasco.mp4",
    "data": "2026-12-04"
+  },
+  {
+   "estilo": "trap",
+   "video": "reel-maxey.mp4",
+   "data": "2026-12-06"
   }
  ],
  "fatos": [
@@ -1873,11 +1919,36 @@
    "fato": "Embiid: ser dominante e voltar a ser o melhor jogador do mundo; 39,3% nos arremessos (PhillyVoice)",
    "canal": "x",
    "data": "2026-12-04"
+  },
+  {
+   "fato": "Agenda 10/12 a 25/12: volta contra o Pistons (Copa), Lakers no Natal",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-06"
+  },
+  {
+   "fato": "5 dias sem jogo: descanso, vídeo na segunda, dois treinos duros; Brown e Wade treinando (Aaronson, PhillyVoice)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-06"
+  },
+  {
+   "fato": "Clutch 13-1: primeira derrota contra o Hawks (NBC, Sportsnaut)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-06"
+  },
+  {
+   "fato": "Maxey 814 minutos, mais da NBA; 5 de 31 de três nos últimos 5 (PhillyVoice)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-06"
+  },
+  {
+   "fato": "Stories: LeBron x Lakers no Natal e palpite do Pistons",
+   "canal": "instagram story",
+   "data": "2026-12-06"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-06 12:53 em andamento (radar)",
-  "radar": "2026-12-04 17:59 feito (turno das 17h51: aspas do Embiid, Adam Aaronson/PhillyVoice, X 18h10; Instagram sem espaço, feed com 4 e 2 stories; relatório de lesões sem mudança, aquecimento mantido; cola com quintetos prováveis e fontes como lista; canais conectados)",
+  "manha": "2026-12-06 13:05 feito (radar): a rodada das 7h51 não rodou (nem a de 05/12); o radar das 12h51 fez o dia. Raio-X do Hawks pulado (mais de 36 horas)",
+  "radar": "2026-12-06 12:51 (fez o dia no lugar da manhã)",
   "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
   "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
   "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -1886,90 +1957,90 @@
  "plano": [
   {
    "canal": "x",
-   "hora": "12:00",
-   "formato": "prejogo (amarelo)",
-   "gancho": "Hoje tem Hawks x 76ers, quartas da Copa NBA",
-   "fato": "jogo único, Embiid e LeBron voltam, Brown e Wade fora"
-  },
-  {
-   "canal": "instagram, tiktok",
-   "hora": "12:00",
-   "formato": "carrossel de 5 (capa azul, prejogo, manchete, comparativo, palpite)",
-   "gancho": "Hoje tem Hawks x 76ers / Onde assistir 76ers hoje",
-   "fato": "jogo único, semifinal inédita"
-  },
-  {
-   "canal": "instagram story",
    "hora": "13:30",
-   "formato": "número azul",
-   "gancho": "3,0 roubos de Dyson Daniels",
-   "fato": "76ers é quem menos perde a bola"
+   "formato": "agenda (azul)",
+   "gancho": "Agenda do 76ers: a volta é quinta, contra o Pistons",
+   "fato": "10/12 Pistons a 25/12 Lakers"
+  },
+  {
+   "canal": "instagram",
+   "hora": "13:45",
+   "formato": "carrossel agenda + pergunta amarela",
+   "gancho": "Agenda do 76ers",
+   "fato": "7 jogos, Lakers no Natal"
+  },
+  {
+   "canal": "tiktok",
+   "hora": "14:00",
+   "formato": "carrossel (pergunta amarela + agenda)",
+   "gancho": "Qual jogo você não perde?",
+   "fato": "agenda"
   },
   {
    "canal": "x",
-   "hora": "15:30",
-   "formato": "manchete (branco, Notícia)",
-   "gancho": "Semifinal vale US$ 120.997 por jogador",
-   "fato": "prêmios da Copa (Gina Mizell, Inquirer)"
+   "hora": "15:00",
+   "formato": "manchete Notícia (branco)",
+   "gancho": "5 dias sem jogo: o plano de Nurse",
+   "fato": "Aaronson/PhillyVoice"
   },
   {
-   "canal": "x, instagram",
-   "hora": "16:00",
-   "formato": "From Brazil (amarelo, inglês, @sixers)",
-   "gancho": "No LeBron, no Embiid, no problem",
-   "fato": "119 x 103 Nuggets, Edgecombe 26, Maxey 26-11-7"
+   "canal": "instagram story",
+   "hora": "15:15",
+   "formato": "cartaz amarelo",
+   "gancho": "LeBron x Lakers no Natal",
+   "fato": "25/12 19h"
+  },
+  {
+   "canal": "instagram",
+   "hora": "16:15",
+   "formato": "carrossel (numero azul, manchete, pergunta)",
+   "gancho": "13-1 nos jogos apertados",
+   "fato": "clutch + folga"
   },
   {
    "canal": "x",
    "hora": "16:30",
-   "formato": "comparativo (branco)",
-   "gancho": "Quem menos perde a bola x quem mais rouba",
-   "fato": "bolas perdidas 11,5 x 14,7 (Fox), ranking (Yahoo)"
+   "formato": "numero azul",
+   "gancho": "O 76ers agora é 13-1 nos jogos apertados",
+   "fato": "primeira derrota no clutch"
   },
   {
-   "canal": "x, instagram, tiktok",
+   "canal": "tiktok",
    "hora": "18:00",
-   "formato": "reel (gancho azul, arena)",
-   "gancho": "O carrasco do 76ers?",
-   "fato": "2021 Hawks 4 a 3; 4 a 0 na temporada passada"
+   "formato": "carrossel (numero azul, manchete, pergunta)",
+   "gancho": "13-1 nos jogos apertados",
+   "fato": "clutch + folga"
   },
   {
-   "canal": "x",
-   "hora": "20:00",
-   "formato": "aquecimento (texto)",
-   "gancho": "Falta 1 hora: Hawks x 76ers",
-   "fato": "18-5 x 13-8, palpite 114 x 109"
+   "canal": "x, instagram",
+   "hora": "19:30",
+   "formato": "reel (gancho amarelo, trap)",
+   "gancho": "Maxey está cansado?",
+   "fato": "814 minutos, 5 de 31 de três"
   },
   {
    "canal": "instagram story",
-   "hora": "20:00",
-   "formato": "cartaz amarelo",
-   "gancho": "Quem decide hoje?",
-   "fato": "Maxey, LeBron ou Embiid"
+   "hora": "20:45",
+   "formato": "cartaz azul",
+   "gancho": "Quinta tem 76ers x Pistons",
+   "fato": "palpite"
   },
   {
-   "canal": "x",
-   "hora": "13:10",
-   "formato": "numero (branco, Na Filadélfia)",
-   "gancho": "O 76ers joga com 14 no elenco",
-   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
-  },
-  {
-   "canal": "instagram",
-   "hora": "14:30",
-   "formato": "carrossel de 2 (numero branco, pergunta amarela)",
-   "gancho": "O 76ers joga com 14 no elenco principal",
-   "fato": "vaga 15 e teto salarial (Aaronson, PhillyVoice)"
+   "canal": "tiktok",
+   "hora": "21:30",
+   "formato": "reel",
+   "gancho": "Maxey está cansado?",
+   "fato": "814 minutos"
   }
  ],
  "fios": [
   {
    "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-   "valor": "13-0, melhor da NBA",
-   "ate": "jogo de 1/12 (Grizzlies)",
-   "fonte": "Inquirer (Gina Mizell) e NBC Sports Philadelphia (Noah Levick), 1/12",
-   "ultimo_post": "10-0, em 17/11; o 12-0 entrou como apoio no número do dia de 30/11",
-   "proximo_marco": "15-0 ou recorde; 11-0 não sai"
+   "valor": "13-1 (primeira derrota no clutch: Hawks 107 x 98, Copa, 4/12)",
+   "ate": "jogo de 4/12 (Hawks)",
+   "fonte": "NBC Sports Philadelphia (Noah Levick) e Sportsnaut/Yahoo (Janik Eckardt), 5/12",
+   "ultimo_post": "13-1 em 06/12 (número do dia em todos os canais)",
+   "proximo_marco": "20 vitórias ou melhor campanha da liga com fonte"
   },
   {
    "fio": "LeBron James em assistências na carreira",
@@ -2042,6 +2113,14 @@
    "fonte": "Basketball-Reference (29/11) e Inquirer (saldo +1)",
    "ultimo_post": "30/11 (número do dia em todos os canais)",
    "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
+  },
+  {
+   "fio": "Minutos de Tyrese Maxey",
+   "valor": "814, o maior total da NBA",
+   "ate": "jogo de 4/12",
+   "fonte": "PhillyVoice (Adam Aaronson, 5/12)",
+   "ultimo_post": "06/12 (reel)",
+   "proximo_marco": "só volta se virar debate de lesão ou recorde"
   }
  ],
  "fila_pautas": [
@@ -2204,6 +2283,13 @@
     "inicio": "trig_01CVBPfco3wjmEQKfLsvVvJf"
    },
    "obs": "tarefa avulsa criada na conversa; daqui em diante a rodada do dia marca"
+  },
+  {
+   "jogo": "76ers x Pistons",
+   "data": "2026-12-10",
+   "inicio": "21:00",
+   "comentarios": true,
+   "obs": "jogo extra de quem caiu na Copa; fontes: PhillyVoice (Aaronson, 5/12), teamcalendar e sportscalendar (19h ET). A conversa marca o ao vivo."
   }
  ],
  "from_brazil": [
