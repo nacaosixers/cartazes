@@ -541,6 +541,12 @@
       "titulo": "Sportsnaut (Janik Eckardt): primeira derrota no clutch, Nurse: paramos de atacar o garrafão",
       "data": "2026-12-06",
       "status": "publicado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-adem-bona-bio-stats-highlights-lebron-james-interview-nba-rumors-atl/",
+      "titulo": "Adam Aaronson: com ajuda de LeBron, Bona evolui; Nurse prefere Walker e Barlow por enquanto",
+      "data": "2026-12-06",
+      "status": "publicado"
     }
   ],
   "curiosidades": [
@@ -1944,11 +1950,16 @@
       "fato": "Stories: LeBron x Lakers no Natal e palpite do Pistons",
       "canal": "instagram story",
       "data": "2026-12-06"
+    },
+    {
+      "fato": "LeBron virou professor de Bona: \"É meu trabalho ajudar ele a estar na posição certa\" (Aaronson, PhillyVoice)",
+      "canal": "x, instagram",
+      "data": "2026-12-06"
     }
   ],
   "rodadas": {
     "manha": "2026-12-06 13:05 feito (radar): a rodada das 7h51 não rodou (nem a de 05/12); o radar das 12h51 fez o dia. Raio-X do Hawks pulado (mais de 36 horas)",
-    "radar": "2026-12-06 17:51 em andamento",
+    "radar": "2026-12-06 17:51 feito: 1 pauta (LeBron e Bona, PhillyVoice) no X 18h10 e no Instagram 21h (carrossel)",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2031,6 +2042,20 @@
       "formato": "reel",
       "gancho": "Maxey está cansado?",
       "fato": "814 minutos"
+    },
+    {
+      "canal": "x",
+      "hora": "18:10",
+      "formato": "direto (branco)",
+      "gancho": "LeBron James virou professor de Adem Bona",
+      "fato": "citação LeBron sobre Bona"
+    },
+    {
+      "canal": "instagram",
+      "hora": "21:00",
+      "formato": "carrossel (capa azul, direto, pergunta amarela)",
+      "gancho": "LeBron James virou professor de Adem Bona",
+      "fato": "Bona e a vaga de reserva de Embiid"
     }
   ],
   "fios": [
