@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 06/12, às 13h10",
+ "atualizado": "domingo, 06/12, às 17h55",
  "motor": {
   "ligado": true,
-  "texto": "A rodada das 7h51 não rodou; o radar fez o dia às 12h51. (A manhã de 05/12 também travou: sábado ficou sem posts.)"
+  "texto": "A rodada das 7h51 não rodou; o radar fez o dia às 12h51. Última rodada: radar, 17h51. (A manhã de 05/12 também travou: sábado ficou sem posts.)"
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
   "data": "Domingo, 06/12",
-  "resumo": "Dia livre, feito pelo radar das 12h51: agenda até o Natal (a volta é quinta, contra o Pistons), o 13-1 no clutch, o plano dos 5 dias de folga (PhillyVoice) e o reel do Maxey, o mais usado da NBA. Raio-X do Hawks ficou de fora: passou das 36 horas.",
+  "resumo": "Dia livre, feito pelo radar das 12h51: agenda até o Natal (a volta é quinta, contra o Pistons), o 13-1 no clutch, o plano dos 5 dias de folga (PhillyVoice) e o reel do Maxey, o mais usado da NBA. Raio-X do Hawks ficou de fora: passou das 36 horas. O radar das 17h51 somou LeBron como professor de Bona (PhillyVoice).",
   "itens": [
    {
     "tipo": "Agenda: 10/12 a 25/12",
@@ -52,6 +52,17 @@ window.CENTRAL = {
     "obs": "PhillyVoice (5/12): 814 minutos, o maior total da NBA; 34,8% nos arremessos e 5 de 31 de três nos últimos 5 jogos. 13,1 s, trilha trap, gancho amarelo, capa_ms 500. Convite do dia no Instagram: manda para o amigo que acha que o Maxey não cansa.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/reel-maxey.mp4",
     "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Na Filadélfia: LeBron virou professor de Bona",
+    "status": "agendado",
+    "quando": "18h10 no X, 21h no Instagram (carrossel de 3)",
+    "img": "img/hoje/capa-bona.png",
+    "arquivo": "capa-bona.png",
+    "x": "LeBron James virou professor de Adem Bona no 76ers. 🎓\n\n\"É meu trabalho ajudar ele a estar na posição certa\", disse LeBron, segundo Adam Aaronson, da PhillyVoice. As dicas: corta-luz, ponte aérea, rebote e posição.\n\nBona vira o reserva de Embiid?",
+    "ig": "Carrossel: capa azul, aspas de LeBron e pergunta (reserva de Embiid: Bona, Walker ou Barlow).",
+    "obs": "Adam Aaronson, PhillyVoice (6/12, 8h38 de Nova York). Nurse, por enquanto, fica com Walker e Barlow.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/capa-bona.png"
    },
    {
     "tipo": "Stories: LeBron x Lakers no Natal e palpite do Pistons",
