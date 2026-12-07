@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "segunda, 07/12, às 08h15",
+ "atualizado": "segunda, 07/12, às 12h55",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 07h52."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
@@ -46,10 +46,10 @@ window.CENTRAL = {
    {
     "tipo": "Stories: comemoração das asas e Maxey com Simons",
     "status": "agendado",
-    "quando": "11h e 20h30 no story do Instagram",
+    "quando": "13h15 e 20h30 no story do Instagram",
     "img": "img/hoje/story-asas.png",
     "arquivo": "story-asas.png",
-    "obs": "Asas: criada por Justin Edwards no training camp. Maxey e Simons: -6,9 de saldo e 119,7 sofridos por 100 posses (Cleaning The Glass, via PhillyVoice). Pergunta na arte e Responde aqui.",
+    "obs": "Asas: criada por Justin Edwards no training camp. Maxey e Simons: -6,9 de saldo e 119,7 sofridos por 100 posses (Cleaning The Glass, via PhillyVoice). Pergunta na arte e Responde aqui. O story das asas das 11h deu erro no Buffer (erro desconhecido do Instagram); o radar reagendou a mesma arte para 13h15.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/story-asas.png"
    },
    {
