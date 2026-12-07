@@ -547,6 +547,18 @@
       "titulo": "Adam Aaronson: com ajuda de LeBron, Bona evolui; Nurse prefere Walker e Barlow por enquanto",
       "data": "2026-12-06",
       "status": "publicado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vj-edgecombe-joel-embiid-lebron-james-tyrese-maxey-jaylen-brown-nick-nurse-nba-atl/",
+      "titulo": "Adam Aaronson: Embiid diz que Edgecombe é o futuro da organização",
+      "data": "2026-12-07",
+      "status": "publicado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nick-nurse-tyrese-maxey-jaylen-brown-joel-embiid-tacko-fall-vj-edgecombe-nba-atl/",
+      "titulo": "Adam Aaronson, 5 pensamentos: Maxey+Simons -6,9, comemoração das asas (Edwards), Tacko Fall 'Dr. Phil', quinteto junto 8 vezes em 24 jogos",
+      "data": "2026-12-07",
+      "status": "publicado (reel e stories); Tacko Fall Dr. Phil sem uso"
     }
   ],
   "curiosidades": [
@@ -641,6 +653,10 @@
     {
       "tema": "História: Hawks eliminou o 76ers em 2021 (4 a 3, jogo 7 103 x 96)",
       "data": "2026-12-04"
+    },
+    {
+      "tema": "Adivinha quem é: Maurice Cheeks (1983, 11 temporadas, 4 All-Star, líder da franquia em assistências 6.212 e roubos 1.942)",
+      "data": "2026-12-07"
     }
   ],
   "reels": [
@@ -763,6 +779,14 @@
     {
       "tema": "Maxey está cansado? 814 minutos, 5 de 31 de três",
       "data": "2026-12-06"
+    },
+    {
+      "tema": "18-6 sem nunca estar completo (quinteto 8 de 24)",
+      "data": "2026-12-07"
+    },
+    {
+      "tema": "Adivinha quem é: Maurice Cheeks",
+      "data": "2026-12-07"
     }
   ],
   "prejogos": [
@@ -1157,6 +1181,21 @@
       "formato": "Reel",
       "tema": "Maxey está cansado? 814 minutos",
       "data": "2026-12-06"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Embiid: Edgecombe é o futuro",
+      "data": "2026-12-07"
+    },
+    {
+      "formato": "Reel",
+      "tema": "18-6 sem nunca estar completo",
+      "data": "2026-12-07"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Maurice Cheeks (campeão 1983, recordista em assistências e roubos)",
+      "data": "2026-12-07"
     }
   ],
   "agendas": [
@@ -1338,6 +1377,16 @@
       "estilo": "trap",
       "video": "reel-maxey.mp4",
       "data": "2026-12-06"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-completo.mp4",
+      "data": "2026-12-07"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-cheeks.mp4",
+      "data": "2026-12-07"
     }
   ],
   "fatos": [
@@ -1955,10 +2004,30 @@
       "fato": "LeBron virou professor de Bona: \"É meu trabalho ajudar ele a estar na posição certa\" (Aaronson, PhillyVoice)",
       "canal": "x, instagram",
       "data": "2026-12-06"
+    },
+    {
+      "fato": "Embiid: Edgecombe é o futuro desta organização (Aaronson, PhillyVoice, 7/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-07"
+    },
+    {
+      "fato": "Adivinha quem é: Maurice Cheeks (campeão 1983, líder da franquia em assistências e roubos)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-07"
+    },
+    {
+      "fato": "18-6 sem jogar completo: quinteto titular junto 8 vezes em 24 jogos (Aaronson, PhillyVoice, 7/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-07"
+    },
+    {
+      "fato": "Stories: comemoração das asas (Justin Edwards) e Maxey+Simons 119,7 sofridos por 100 posses",
+      "canal": "instagram story",
+      "data": "2026-12-07"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-07 07:52 em andamento",
+    "manha": "2026-12-07 08:20 feito: dia livre (Embiid sobre Edgecombe, reel 18-6 sem estar completo, Adivinha Maurice Cheeks, 2 stories) e balanço da semana; promoção fica para terça (vitrine)",
     "radar": "2026-12-06 17:51 feito: 1 pauta (LeBron e Bona, PhillyVoice) no X 18h10 e no Instagram 21h (carrossel)",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -1967,95 +2036,67 @@
   },
   "plano": [
     {
+      "canal": "instagram story",
+      "hora": "11:00",
+      "formato": "cartaz amarelo",
+      "gancho": "Bater asas depois da bola de três: curtiu?",
+      "fato": "comemoração criada por Justin Edwards"
+    },
+    {
       "canal": "x",
-      "hora": "13:30",
-      "formato": "agenda (azul)",
-      "gancho": "Agenda do 76ers: a volta é quinta, contra o Pistons",
-      "fato": "10/12 Pistons a 25/12 Lakers"
+      "hora": "12:00",
+      "formato": "cartaz amarelo + direto (2 imagens)",
+      "gancho": "Embiid: VJ Edgecombe é o futuro desta organização",
+      "fato": "Embiid sobre Edgecombe"
     },
     {
       "canal": "instagram",
-      "hora": "13:45",
-      "formato": "carrossel agenda + pergunta amarela",
-      "gancho": "Agenda do 76ers",
-      "fato": "7 jogos, Lakers no Natal"
+      "hora": "12:00",
+      "formato": "carrossel (capa amarela, direto, pergunta azul)",
+      "gancho": "Embiid: VJ Edgecombe é o futuro desta organização",
+      "fato": "Embiid sobre Edgecombe"
     },
     {
       "canal": "tiktok",
-      "hora": "14:00",
-      "formato": "carrossel (pergunta amarela + agenda)",
-      "gancho": "Qual jogo você não perde?",
-      "fato": "agenda"
+      "hora": "12:00",
+      "formato": "carrossel (capa azul, direto, pergunta)",
+      "gancho": "VJ Edgecombe é o futuro do 76ers",
+      "fato": "Embiid sobre Edgecombe"
     },
     {
-      "canal": "x",
-      "hora": "15:00",
-      "formato": "manchete Notícia (branco)",
-      "gancho": "5 dias sem jogo: o plano de Nurse",
-      "fato": "Aaronson/PhillyVoice"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "15:15",
-      "formato": "cartaz amarelo",
-      "gancho": "LeBron x Lakers no Natal",
-      "fato": "25/12 19h"
-    },
-    {
-      "canal": "instagram",
-      "hora": "16:15",
-      "formato": "carrossel (numero azul, manchete, pergunta)",
-      "gancho": "13-1 nos jogos apertados",
-      "fato": "clutch + folga"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "numero azul",
-      "gancho": "O 76ers agora é 13-1 nos jogos apertados",
-      "fato": "primeira derrota no clutch"
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "reel Adivinha quem é (gancho azul, pop)",
+      "gancho": "Adivinha a lenda do 76ers",
+      "fato": "Maurice Cheeks"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "carrossel (numero azul, manchete, pergunta)",
-      "gancho": "13-1 nos jogos apertados",
-      "fato": "clutch + folga"
+      "formato": "reel (gancho amarelo, house)",
+      "gancho": "18-6 sem nunca estar completo",
+      "fato": "quinteto titular junto 8 vezes em 24 jogos"
     },
     {
       "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "reel (gancho amarelo, trap)",
-      "gancho": "Maxey está cansado?",
-      "fato": "814 minutos, 5 de 31 de três"
+      "formato": "reel (gancho amarelo, house)",
+      "gancho": "18-6 sem nunca estar completo",
+      "fato": "quinteto titular junto 8 vezes em 24 jogos"
     },
     {
       "canal": "instagram story",
-      "hora": "20:45",
-      "formato": "cartaz azul",
-      "gancho": "Quinta tem 76ers x Pistons",
-      "fato": "palpite"
+      "hora": "20:30",
+      "formato": "cartaz branco",
+      "gancho": "Maxey e Simons separados?",
+      "fato": "119,7 pontos sofridos por 100 posses com os dois"
     },
     {
       "canal": "tiktok",
       "hora": "21:30",
-      "formato": "reel",
-      "gancho": "Maxey está cansado?",
-      "fato": "814 minutos"
-    },
-    {
-      "canal": "x",
-      "hora": "18:10",
-      "formato": "direto (branco)",
-      "gancho": "LeBron James virou professor de Adem Bona",
-      "fato": "citação LeBron sobre Bona"
-    },
-    {
-      "canal": "instagram",
-      "hora": "21:00",
-      "formato": "carrossel (capa azul, direto, pergunta amarela)",
-      "gancho": "LeBron James virou professor de Adem Bona",
-      "fato": "Bona e a vaga de reserva de Embiid"
+      "formato": "reel Adivinha quem é",
+      "gancho": "Adivinha a lenda do 76ers",
+      "fato": "Maurice Cheeks"
     }
   ],
   "fios": [
@@ -2146,6 +2187,22 @@
       "fonte": "PhillyVoice (Adam Aaronson, 5/12)",
       "ultimo_post": "06/12 (reel)",
       "proximo_marco": "só volta se virar debate de lesão ou recorde"
+    },
+    {
+      "fio": "Quinteto titular (Maxey, Edgecombe, Brown, LeBron, Embiid) junto",
+      "valor": "8 vezes em 24 jogos; nunca completo",
+      "ate": "jogo de 4/12",
+      "fonte": "PhillyVoice (Adam Aaronson, 7/12)",
+      "ultimo_post": "07/12 (reel)",
+      "proximo_marco": "primeiro jogo com todos (Brown e Wade podem voltar 10/12)"
+    },
+    {
+      "fio": "Maxey e Simons juntos",
+      "valor": "-6,9 de saldo por 100 posses, 119,7 sofridos (586 posses)",
+      "ate": "7/12",
+      "fonte": "PhillyVoice (Cleaning The Glass)",
+      "ultimo_post": "07/12 (story)",
+      "proximo_marco": "só volta se Nurse mudar a rotação"
     }
   ],
   "fila_pautas": [

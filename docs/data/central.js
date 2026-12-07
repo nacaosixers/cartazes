@@ -1,83 +1,62 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 06/12, às 17h55",
+ "atualizado": "segunda, 07/12, às 08h15",
  "motor": {
   "ligado": true,
-  "texto": "A rodada das 7h51 não rodou; o radar fez o dia às 12h51. Última rodada: radar, 17h51. (A manhã de 05/12 também travou: sábado ficou sem posts.)"
+  "texto": "Ligado. Última rodada: manhã, 07h52."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
-  "data": "Domingo, 06/12",
-  "resumo": "Dia livre, feito pelo radar das 12h51: agenda até o Natal (a volta é quinta, contra o Pistons), o 13-1 no clutch, o plano dos 5 dias de folga (PhillyVoice) e o reel do Maxey, o mais usado da NBA. Raio-X do Hawks ficou de fora: passou das 36 horas. O radar das 17h51 somou LeBron como professor de Bona (PhillyVoice).",
+  "data": "Segunda, 07/12",
+  "resumo": "Dia livre: Embiid chama Edgecombe de futuro do 76ers, o reel do 18-6 sem nunca jogar completo e o Adivinha quem é com Maurice Cheeks, mais o balanço da semana.",
   "itens": [
    {
-    "tipo": "Agenda: 10/12 a 25/12",
+    "tipo": "Na Filadélfia: Embiid, VJ Edgecombe é o futuro",
     "status": "agendado",
-    "quando": "13h30 no X, 13h45 no Instagram (carrossel de 2), 14h no TikTok (carrossel)",
-    "img": "img/hoje/agenda.png",
-    "arquivo": "agenda.png",
-    "x": "Agenda do 76ers: depois de 5 dias sem jogo, a volta é quinta, contra o Pistons, 21h de Brasília. 📅\n\nNo sábado tem Magic e, no Natal, LeBron reencontra o Lakers em Los Angeles, às 19h de Brasília.\n\nQual jogo você não perde?",
-    "ig": "Carrossel: agenda e pergunta (A Pistons, B Magic, C Lakers no Natal).",
-    "obs": "Pistons em 10/12 é o jogo extra de quem caiu na Copa: Aaronson (PhillyVoice, 5/12) diz que o 76ers volta quinta contra o perdedor de Celtics x Pistons (Celtics venceu, Yahoo); 19h de Nova York em casa (teamcalendar e sportscalendar). Demais jogos e horários: ESPN (horário de Nova York + 2h).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/agenda.png"
+    "quando": "12h no X (2 imagens), no Instagram (carrossel de 3) e no TikTok (carrossel)",
+    "img": "img/hoje/capa-vj.png",
+    "arquivo": "capa-vj.png",
+    "x": "Joel Embiid não deixa dúvida: VJ Edgecombe \"é o futuro desta organização\". 🔮\n\nSegundo Adam Aaronson, da PhillyVoice, o ala de 21 anos muda de papel a cada jogo, com ou sem LeBron e Embiid. Para Nick Nurse, é \"muito maduro para um segundo ano\".\n\nAté onde ele chega?",
+    "ig": "Carrossel: capa amarela, aspas de Embiid e pergunta (All-Star, estrela do 76ers ou campeão). Convite do dia: manda para o amigo que ainda não conhece o VJ.",
+    "obs": "Adam Aaronson, PhillyVoice (7/12, 5h34 de Nova York). TikTok com capa azul.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/capa-vj.png"
    },
    {
-    "tipo": "Na Filadélfia: 5 dias sem jogo, o plano de Nurse",
+    "tipo": "Adivinha quem é: Maurice Cheeks",
     "status": "agendado",
-    "quando": "15h no X (no Instagram e no TikTok, dentro do carrossel do 13-1)",
-    "img": "img/hoje/manchete-folga.png",
-    "arquivo": "manchete-folga.png",
-    "x": "O 76ers tem 5 dias sem jogo, e Nick Nurse já tem o plano: descanso, vídeo do jogo do Hawks na segunda e \"dois treinos duros\". 📋\n\nNOTÍCIA: segundo Adam Aaronson, da PhillyVoice, Jaylen Brown e Dean Wade já treinam para voltar. Para LeBron, folga tão longa \"não é o ideal\".",
-    "obs": "Adam Aaronson, PhillyVoice (5/12); Chris Hine, Inquirer (5/12): frase de LeBron, 10ª derrota seguida para o Hawks.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/manchete-folga.png"
-   },
-   {
-    "tipo": "Número do dia: 13-1 no clutch",
-    "status": "agendado",
-    "quando": "16h15 no Instagram (carrossel de 3), 16h30 no X, 18h no TikTok (carrossel)",
-    "img": "img/hoje/numero-clutch.png",
-    "arquivo": "numero-clutch.png",
-    "x": "O 76ers agora é 13-1 nos jogos apertados. 🔒\n\nA invencibilidade no clutch (até 5 pontos de diferença nos 5 minutos finais) caiu contra o Hawks, na Copa. Nurse disse que o time parou de atacar o garrafão (Sportsnaut).\n\nVolta a ganhar os apertados?",
-    "ig": "Carrossel: 13-1, plano da folga e pergunta (a folga ajuda ou atrapalha?).",
-    "obs": "Fio do clutch: 13-0 (NBC Sports Philadelphia, 2/12) e primeira derrota no Hawks (Noah Levick, NBC, e Janik Eckardt, Sportsnaut/Yahoo, 5/12).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/numero-clutch.png"
-   },
-   {
-    "tipo": "Reel: Maxey está cansado?",
-    "status": "agendado",
-    "quando": "19h30 no X e no Instagram (Reel), 21h30 no TikTok",
-    "img": "img/hoje/reel-maxey.png",
-    "arquivo": "reel-maxey.png",
-    "x": "Tyrese Maxey é quem mais jogou na NBA nesta temporada: 814 minutos. 🔋\n\nNos últimos 5 jogos, acertou 5 de 31 de três, segundo Adam Aaronson, da PhillyVoice. A folga chega na hora certa?",
-    "obs": "PhillyVoice (5/12): 814 minutos, o maior total da NBA; 34,8% nos arremessos e 5 de 31 de três nos últimos 5 jogos. 13,1 s, trilha trap, gancho amarelo, capa_ms 500. Convite do dia no Instagram: manda para o amigo que acha que o Maxey não cansa.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/reel-maxey.mp4",
+    "quando": "16h no X e no Instagram (Reel), 21h30 no TikTok",
+    "img": "img/hoje/reel-cheeks.png",
+    "arquivo": "reel-cheeks.png",
+    "x": "Adivinha a lenda do 76ers: armador campeão em 1983 e, até hoje, o jogador com mais assistências e mais roubos de bola da história do time. 🏀\n\nAcertou antes do fim do vídeo?",
+    "obs": "Duas fontes: NBA.com (líder da franquia em assistências e roubos, campeão de 1983, 11 temporadas, 4 All-Star) e Land of Basketball (6.212 assistências e 1.942 roubos). 12,4 s, trilha pop, gancho azul, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/reel-cheeks.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Na Filadélfia: LeBron virou professor de Bona",
+    "tipo": "Reel: 18-6 sem nunca estar completo",
     "status": "agendado",
-    "quando": "18h10 no X, 21h no Instagram (carrossel de 3)",
-    "img": "img/hoje/capa-bona.png",
-    "arquivo": "capa-bona.png",
-    "x": "LeBron James virou professor de Adem Bona no 76ers. 🎓\n\n\"É meu trabalho ajudar ele a estar na posição certa\", disse LeBron, segundo Adam Aaronson, da PhillyVoice. As dicas: corta-luz, ponte aérea, rebote e posição.\n\nBona vira o reserva de Embiid?",
-    "ig": "Carrossel: capa azul, aspas de LeBron e pergunta (reserva de Embiid: Bona, Walker ou Barlow).",
-    "obs": "Adam Aaronson, PhillyVoice (6/12, 8h38 de Nova York). Nurse, por enquanto, fica com Walker e Barlow.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/capa-bona.png"
+    "quando": "18h no TikTok, 19h30 no X e no Instagram (Reel)",
+    "img": "img/hoje/reel-completo.png",
+    "arquivo": "reel-completo.png",
+    "x": "O 76ers é 18-6, o melhor do Leste, sem nunca ter jogado completo. 🧩\n\nEm 24 jogos, o quinteto titular (Maxey, Edgecombe, Brown, LeBron e Embiid) esteve junto só 8 vezes, segundo Adam Aaronson, da PhillyVoice. Brown e Wade treinam para voltar quinta.\n\nCompleto, é favorito?",
+    "obs": "PhillyVoice (Aaronson, 7/12, 5 pensamentos). 12,3 s, trilha house, gancho amarelo, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/reel-completo.mp4",
+    "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Stories: LeBron x Lakers no Natal e palpite do Pistons",
+    "tipo": "Stories: comemoração das asas e Maxey com Simons",
     "status": "agendado",
-    "quando": "15h15 e 20h45 no story do Instagram",
-    "img": "img/hoje/story-natal.png",
-    "arquivo": "story-natal.png",
-    "obs": "Pergunta na arte e Responde aqui.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-06/story-natal.png"
+    "quando": "11h e 20h30 no story do Instagram",
+    "img": "img/hoje/story-asas.png",
+    "arquivo": "story-asas.png",
+    "obs": "Asas: criada por Justin Edwards no training camp. Maxey e Simons: -6,9 de saldo e 119,7 sofridos por 100 posses (Cleaning The Glass, via PhillyVoice). Pergunta na arte e Responde aqui.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/story-asas.png"
    },
    {
     "tipo": "Promoção paga no TikTok",
     "status": "agendado",
     "quando": "hoje não",
-    "obs": "Sem indicação hoje: nas últimas 48 horas o TikTok só teve o placar do Hawks, jogo com mais de 24 horas."
+    "obs": "Sem indicação hoje: os posts de domingo (agenda, 13-1 e Maxey) ainda estão sem métricas no Buffer, e amanhã sai o vídeo vitrine, que abre a lista de terça."
    },
    {
     "tipo": "Seguidores",
@@ -139,34 +118,38 @@ window.CENTRAL = {
   }
  ],
  "semana": {
-  "titulo": "Semana de 23/11 a 29/11",
+  "titulo": "Semana de 30/11 a 06/12",
   "itens": [
    {
-    "rotulo": "TikTok · 22 posts",
-    "valor": "3.516 visualizações · 2.301 pessoas alcançadas"
+    "rotulo": "TikTok · 16 posts",
+    "valor": "1.958 visualizações · 1.536 pessoas alcançadas (3.516 e 2.301 na semana anterior)"
    },
    {
-    "rotulo": "Instagram · 43 posts e stories",
-    "valor": "444 visualizações · 308 pessoas alcançadas"
+    "rotulo": "Instagram · 39 posts e stories",
+    "valor": "370 visualizações · 272 pessoas alcançadas (444 e 308)"
    },
    {
-    "rotulo": "X · 68 posts, com os ao vivo",
-    "valor": "8.988 impressões (5.479 na semana anterior)"
+    "rotulo": "X · 51 posts",
+    "valor": "5.507 impressões (8.988 na semana anterior)"
    },
    {
     "rotulo": "Curtidas e comentários",
-    "valor": "TikTok 133 e 0 · Instagram 5 e 1 · X 46 e 0"
+    "valor": "TikTok 19 e 0 · Instagram 10 e 0 · X 50 e 5"
    },
    {
     "rotulo": "Tempo médio assistido no TikTok",
-    "valor": "carrossel 2,6 s · vídeo 1,3 s"
+    "valor": "carrossel 3,4 s · vídeo 1,6 s"
+   },
+   {
+    "rotulo": "Alcance médio no Instagram",
+    "valor": "Reel 21,7 contas · foto e story 6,1 · carrossel 1,2"
    }
   ],
   "destaques": [
-   "X, o anúncio das quartas da Copa NBA (27/11, uma vitória e o 76ers vai às quartas): 2.284 impressões e 19 curtidas, o melhor post da Nação até agora.",
-   "TikTok, carrossel dos 126 triplos-duplos de LeBron (26/11): 394 visualizações e 27 curtidas; o reel da Copa (27/11) teve 331 e 20.",
-   "Instagram, Reel das quartas da Copa (28/11): 54 contas alcançadas, contra menos de 3 nos carrosséis."
+   "X, a notícia de que o 76ers ia poupar Embiid e LeBron contra o Nuggets (1/12): 501 impressões, o melhor post da semana.",
+   "TikTok, carrossel do pré-jogo do Hawks na Copa (4/12): 221 visualizações; o Raio-X do Nuggets (3/12) segurou 10,2 s em média.",
+   "Instagram, Reel do carrasco do 76ers, o Hawks (4/12): 62 contas alcançadas, o triplo da média dos Reels."
   ],
-  "ajuste": "Os quatro testes de 23 a 29/11 ficam: no TikTok o carrossel segurou o dobro do tempo do vídeo (2,6 s contra 1,3 s), no Instagram o Reel alcançou 21 contas em média contra 1,9 do carrossel, e o aquecimento no X fez 208 impressões contra 82 do pré-jogo. Os comentários ao vivo caíram para 114 impressões cada (eram 146): seguem, mas falta o print de seguidores para decidir. Nesta semana: mais notícia grande com número (a Copa puxou o melhor post do X) e vitrine na terça."
+  "ajuste": "Semana mais fraca em todas as redes (o sábado ficou sem posts e o 05/12 sem a manhã): no TikTok o carrossel segurou o dobro do vídeo de novo (3,4 s contra 1,6 s) e no Instagram só o Reel alcança gente nova. Nesta semana: notícia de escalação e lesão com número no X (foi o melhor post), carrossel no TikTok e Reel no Instagram sempre que houver vídeo. Teste das cores: sem dado novo, nenhum teste aberto. Seguidores: falta o print (último de 20/11)."
  }
 };
