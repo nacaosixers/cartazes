@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "segunda, 07/12, às 12h55",
+ "atualizado": "segunda, 07/12, às 18h10",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
@@ -42,6 +42,17 @@ window.CENTRAL = {
     "obs": "PhillyVoice (Aaronson, 7/12, 5 pensamentos). 12,3 s, trilha house, gancho amarelo, capa_ms 500.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/reel-completo.mp4",
     "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Notícia: Jaylen Brown poupado no treino",
+    "status": "agendado",
+    "quando": "18h25 no X, 21h no Instagram (carrossel de 2)",
+    "img": "img/hoje/manchete-brown.png",
+    "arquivo": "manchete-brown.png",
+    "x": "Jaylen Brown começou o treino do 76ers nesta segunda, mas foi poupado de parte dele, disse Nick Nurse (Sixers Wire). Fora desde 25/11 com lesão na parte de trás da coxa, ele tem terça e quarta para ficar pronto para o Pistons, quinta, 21h de Brasília.\n\nVolta já?",
+    "ig": "Carrossel: manchete branca e pergunta azul (volta contra o Pistons ou fica mais uma semana).",
+    "obs": "Ky Carlin, Sixers Wire (7/12, com falas de Nurse), e Kyle Neubeck, AllPHLY (via RotoWire). Dean Wade também não treinou. O reel das 19h30 diz que Brown e Wade treinam para voltar quinta: continua certo, eles treinaram no fim de semana.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/manchete-brown.png"
    },
    {
     "tipo": "Stories: comemoração das asas e Maxey com Simons",

@@ -559,6 +559,18 @@
       "titulo": "Adam Aaronson, 5 pensamentos: Maxey+Simons -6,9, comemoração das asas (Edwards), Tacko Fall 'Dr. Phil', quinteto junto 8 vezes em 24 jogos",
       "data": "2026-12-07",
       "status": "publicado (reel e stories); Tacko Fall Dr. Phil sem uso"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/sixers-injury-updates-latest-jaylen-183556568.html",
+      "titulo": "Ky Carlin (Sixers Wire): Nurse diz que Brown começou o treino e foi poupado; Wade não treinou; Hukporti na esteira aquática",
+      "data": "2026-12-07",
+      "status": "usado (radar 17h51: X 18h25, Instagram 21h carrossel de 2)"
+    },
+    {
+      "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-jaylen-brown-doesnt-practice-monday-542668/",
+      "titulo": "RotoWire, via Kyle Neubeck (AllPHLY): Brown fora do treino de segunda",
+      "data": "2026-12-07",
+      "status": "apoio"
     }
   ],
   "curiosidades": [
@@ -2024,11 +2036,16 @@
       "fato": "Stories: comemoração das asas (Justin Edwards) e Maxey+Simons 119,7 sofridos por 100 posses",
       "canal": "instagram story",
       "data": "2026-12-07"
+    },
+    {
+      "fato": "Jaylen Brown poupado de parte do treino de segunda; Wade não treinou; volta quinta contra o Pistons depende de terça e quarta (Nurse, Sixers Wire; Neubeck, AllPHLY)",
+      "canal": "x, instagram",
+      "data": "2026-12-07"
     }
   ],
   "rodadas": {
     "manha": "2026-12-07 08:20 feito: dia livre (Embiid sobre Edgecombe, reel 18-6 sem estar completo, Adivinha Maurice Cheeks, 2 stories) e balanço da semana; promoção fica para terça (vitrine)",
-    "radar": "2026-12-07 17:52 em andamento",
+    "radar": "2026-12-07 18:10 feito: Jaylen Brown poupado de parte do treino (Nurse, Sixers Wire; Neubeck, AllPHLY): X 18h25, Instagram 21h carrossel de 2",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2097,6 +2114,20 @@
       "formato": "reel Adivinha quem é",
       "gancho": "Adivinha a lenda do 76ers",
       "fato": "Maurice Cheeks"
+    },
+    {
+      "canal": "x",
+      "hora": "18:25",
+      "formato": "manchete branca",
+      "gancho": "Jaylen Brown poupado no treino",
+      "fato": "Brown no treino de segunda"
+    },
+    {
+      "canal": "instagram",
+      "hora": "21:00",
+      "formato": "carrossel (manchete branca, pergunta azul)",
+      "gancho": "Jaylen Brown poupado no treino",
+      "fato": "Brown no treino de segunda"
     }
   ],
   "fios": [
