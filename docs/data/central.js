@@ -1,73 +1,65 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "segunda, 07/12, às 18h10",
+ "atualizado": "terça, 08/12, às 08h20",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h51."
+  "texto": "Ligado. Última rodada: manhã, 7h51."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
-  "data": "Segunda, 07/12",
-  "resumo": "Dia livre: Embiid chama Edgecombe de futuro do 76ers, o reel do 18-6 sem nunca jogar completo e o Adivinha quem é com Maurice Cheeks, mais o balanço da semana.",
+  "data": "Terça, 08/12",
+  "resumo": "Dia livre: o que Nurse viu no vídeo da derrota para o Hawks, de onde vem o nome 76ers e o vídeo vitrine da semana, Por que torcer pelo 76ers.",
   "itens": [
    {
-    "tipo": "Na Filadélfia: Embiid, VJ Edgecombe é o futuro",
+    "tipo": "Na Filadélfia: o que Nurse viu no vídeo do Hawks",
     "status": "agendado",
-    "quando": "12h no X (2 imagens), no Instagram (carrossel de 3) e no TikTok (carrossel)",
-    "img": "img/hoje/capa-vj.png",
-    "arquivo": "capa-vj.png",
-    "x": "Joel Embiid não deixa dúvida: VJ Edgecombe \"é o futuro desta organização\". 🔮\n\nSegundo Adam Aaronson, da PhillyVoice, o ala de 21 anos muda de papel a cada jogo, com ou sem LeBron e Embiid. Para Nick Nurse, é \"muito maduro para um segundo ano\".\n\nAté onde ele chega?",
-    "ig": "Carrossel: capa amarela, aspas de Embiid e pergunta (All-Star, estrela do 76ers ou campeão). Convite do dia: manda para o amigo que ainda não conhece o VJ.",
-    "obs": "Adam Aaronson, PhillyVoice (7/12, 5h34 de Nova York). TikTok com capa azul.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/capa-vj.png"
+    "quando": "12h no X (3 imagens), no Instagram (carrossel de 4) e no TikTok (carrossel de 4)",
+    "img": "img/hoje/capa-nurse.png",
+    "arquivo": "capa-nurse.png",
+    "x": "Nick Nurse revisou em vídeo a derrota do 76ers para o Hawks e achou onde o jogo escapou: 4 contra-ataques claros jogados fora. 🎬\n\nSobre Maxey (5 de 21), disse que ele perdeu até uma enterrada fácil, segundo o Sixers Wire.\n\nO que muda quinta, contra o Pistons?",
+    "ig": "Carrossel: capa amarela, número 4 (azul), aspas de Nurse sobre Maxey e pergunta (Maxey volta a acertar, mais defesa ou Brown de volta).",
+    "obs": "Ky Carlin, Sixers Wire (7/12), com as falas de Nurse depois do treino de segunda. Maxey 5 de 21 confere com o placar de 4/12 no registro. TikTok com capa amarela.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/capa-nurse.png"
    },
    {
-    "tipo": "Adivinha quem é: Maurice Cheeks",
+    "tipo": "Você sabia? De onde vem o nome 76ers",
     "status": "agendado",
-    "quando": "16h no X e no Instagram (Reel), 21h30 no TikTok",
-    "img": "img/hoje/reel-cheeks.png",
-    "arquivo": "reel-cheeks.png",
-    "x": "Adivinha a lenda do 76ers: armador campeão em 1983 e, até hoje, o jogador com mais assistências e mais roubos de bola da história do time. 🏀\n\nAcertou antes do fim do vídeo?",
-    "obs": "Duas fontes: NBA.com (líder da franquia em assistências e roubos, campeão de 1983, 11 temporadas, 4 All-Star) e Land of Basketball (6.212 assistências e 1.942 roubos). 12,4 s, trilha pop, gancho azul, capa_ms 500.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/reel-cheeks.mp4",
-    "linkTexto": "Ver o vídeo"
+    "quando": "16h no X (2 imagens) e no Instagram (carrossel de 3), 21h30 no TikTok (carrossel de 3)",
+    "img": "img/hoje/capa-nome.png",
+    "arquivo": "capa-nome.png",
+    "x": "Você sabia? O nome 76ers veio de um concurso entre torcedores, em 1963, quando o time chegou à Filadélfia. 🇺🇸\n\nO vencedor, Walter Stahlberg, homenageou 1776, o ano da Independência dos EUA, assinada na cidade (NBA.com e Sports Illustrated).\n\nSixers ou 76ers?",
+    "obs": "Três fontes: NBA.com (história do time: mudança em 22/5/1963, nome em 6/8/1963, concurso vencido por Walter Stahlberg), Sports Illustrated (1776, Declaração de Independência assinada na Filadélfia) e NBC Sports Philadelphia (concurso Name The Team).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/numero-1776.png"
    },
    {
-    "tipo": "Reel: 18-6 sem nunca estar completo",
+    "tipo": "Vídeo vitrine: Por que torcer pelo 76ers?",
     "status": "agendado",
     "quando": "18h no TikTok, 19h30 no X e no Instagram (Reel)",
-    "img": "img/hoje/reel-completo.png",
-    "arquivo": "reel-completo.png",
-    "x": "O 76ers é 18-6, o melhor do Leste, sem nunca ter jogado completo. 🧩\n\nEm 24 jogos, o quinteto titular (Maxey, Edgecombe, Brown, LeBron e Embiid) esteve junto só 8 vezes, segundo Adam Aaronson, da PhillyVoice. Brown e Wade treinam para voltar quinta.\n\nCompleto, é favorito?",
-    "obs": "PhillyVoice (Aaronson, 7/12, 5 pensamentos). 12,3 s, trilha house, gancho amarelo, capa_ms 500.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/reel-completo.mp4",
+    "img": "img/hoje/reel-vitrine.png",
+    "arquivo": "reel-vitrine.png",
+    "x": "Por que torcer pelo 76ers? 🔔\n\n3 títulos da NBA (1955, ainda em Syracuse, 1967 e 1983), lendas como Wilt Chamberlain, Julius Erving e Allen Iverson e, hoje, Maxey, Edgecombe, Embiid e LeBron no mesmo time.\n\nQual é o seu favorito?",
+    "ig": "Reel com o convite do dia: manda para o amigo que está começando a ver NBA.",
+    "obs": "Títulos de 1955, 1967 e 1983: NBA.com, história do time (1955 como Syracuse Nationals, 1967 e 1983) e NBC Sports Philadelphia (mudança de Syracuse em 1963). 12,6 s, trilha lofi, gancho azul, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/reel-vitrine.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Notícia: Jaylen Brown poupado no treino",
+    "tipo": "Stories: cestinha de quinta e maior rival",
     "status": "agendado",
-    "quando": "18h25 no X, 21h no Instagram (carrossel de 2)",
-    "img": "img/hoje/manchete-brown.png",
-    "arquivo": "manchete-brown.png",
-    "x": "Jaylen Brown começou o treino do 76ers nesta segunda, mas foi poupado de parte dele, disse Nick Nurse (Sixers Wire). Fora desde 25/11 com lesão na parte de trás da coxa, ele tem terça e quarta para ficar pronto para o Pistons, quinta, 21h de Brasília.\n\nVolta já?",
-    "ig": "Carrossel: manchete branca e pergunta azul (volta contra o Pistons ou fica mais uma semana).",
-    "obs": "Ky Carlin, Sixers Wire (7/12, com falas de Nurse), e Kyle Neubeck, AllPHLY (via RotoWire). Dean Wade também não treinou. O reel das 19h30 diz que Brown e Wade treinam para voltar quinta: continua certo, eles treinaram no fim de semana.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/manchete-brown.png"
+    "quando": "11h e 20h30 no story do Instagram",
+    "img": "img/hoje/story-cestinha.png",
+    "arquivo": "story-cestinha.png",
+    "obs": "Pergunta na arte e Responde aqui: quem é o cestinha contra o Pistons (Maxey, Embiid ou Edgecombe) e o maior rival do 76ers (Celtics, Knicks ou Lakers).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/story-cestinha.png"
    },
    {
-    "tipo": "Stories: comemoração das asas e Maxey com Simons",
-    "status": "agendado",
-    "quando": "13h15 e 20h30 no story do Instagram",
-    "img": "img/hoje/story-asas.png",
-    "arquivo": "story-asas.png",
-    "obs": "Asas: criada por Justin Edwards no training camp. Maxey e Simons: -6,9 de saldo e 119,7 sofridos por 100 posses (Cleaning The Glass, via PhillyVoice). Pergunta na arte e Responde aqui. O story das asas das 11h deu erro no Buffer (erro desconhecido do Instagram); o radar reagendou a mesma arte para 13h15.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-07/story-asas.png"
-   },
-   {
-    "tipo": "Promoção paga no TikTok",
-    "status": "agendado",
-    "quando": "hoje não",
-    "obs": "Sem indicação hoje: os posts de domingo (agenda, 13-1 e Maxey) ainda estão sem métricas no Buffer, e amanhã sai o vídeo vitrine, que abre a lista de terça."
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, entre 18h e 20h",
+    "img": "img/hoje/reel-vitrine.png",
+    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: 1) Por que torcer pelo 76ers? (vitrine, sai às 18h); 2) carrossel 13-1 no clutch e folga de 5 dias (6/12); 3) Adivinha quem é: Maurice Cheeks (7/12); 4) carrossel Embiid: Edgecombe é o futuro (7/12). Por quê: o carrossel do 13-1 segurou 5,8 s em média, o dobro da média dos carrosséis da semana (3,4 s); Cheeks e Edgecombe ainda sem métricas no Buffer, mas não envelhecem. Sem vídeo de jogo nas últimas 24 horas.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/reel-vitrine.mp4",
+    "linkTexto": "Ver o vídeo"
    },
    {
     "tipo": "Seguidores",

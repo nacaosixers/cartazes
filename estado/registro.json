@@ -571,6 +571,12 @@
       "titulo": "RotoWire, via Kyle Neubeck (AllPHLY): Brown fora do treino de segunda",
       "data": "2026-12-07",
       "status": "apoio"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/nick-nurse-discusses-tyrese-maxey-211028997.html",
+      "titulo": "Ky Carlin (Sixers Wire): Nurse revisa o Hawks, 4 contra-ataques desperdiçados, Maxey perdeu enterrada e bandeja",
+      "data": "2026-12-08",
+      "status": "publicado (manhã 12h)"
     }
   ],
   "curiosidades": [
@@ -669,6 +675,10 @@
     {
       "tema": "Adivinha quem é: Maurice Cheeks (1983, 11 temporadas, 4 All-Star, líder da franquia em assistências 6.212 e roubos 1.942)",
       "data": "2026-12-07"
+    },
+    {
+      "tema": "Você sabia? O nome 76ers (concurso de 1963, Walter Stahlberg, 1776)",
+      "data": "2026-12-08"
     }
   ],
   "reels": [
@@ -799,6 +809,10 @@
     {
       "tema": "Adivinha quem é: Maurice Cheeks",
       "data": "2026-12-07"
+    },
+    {
+      "tema": "Vitrine: Por que torcer pelo 76ers? (3 títulos, lendas, time de hoje)",
+      "data": "2026-12-08"
     }
   ],
   "prejogos": [
@@ -1208,6 +1222,21 @@
       "formato": "Adivinha quem é",
       "tema": "Maurice Cheeks (campeão 1983, recordista em assistências e roubos)",
       "data": "2026-12-07"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Nurse: 4 contra-ataques jogados fora contra o Hawks",
+      "data": "2026-12-08"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Vitrine: Por que torcer pelo 76ers?",
+      "data": "2026-12-08"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Você sabia? De onde vem o nome 76ers",
+      "data": "2026-12-08"
     }
   ],
   "agendas": [
@@ -1399,6 +1428,11 @@
       "estilo": "pop",
       "video": "reel-cheeks.mp4",
       "data": "2026-12-07"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-vitrine.mp4",
+      "data": "2026-12-08"
     }
   ],
   "fatos": [
@@ -2041,10 +2075,30 @@
       "fato": "Jaylen Brown poupado de parte do treino de segunda; Wade não treinou; volta quinta contra o Pistons depende de terça e quarta (Nurse, Sixers Wire; Neubeck, AllPHLY)",
       "canal": "x, instagram",
       "data": "2026-12-07"
+    },
+    {
+      "fato": "Nurse na revisão do Hawks: 4 contra-ataques claros jogados fora, o dobro dos ataques desperdiçados; Maxey 5 de 21 perdeu enterrada e bandeja (Ky Carlin, Sixers Wire, 7/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-08"
+    },
+    {
+      "fato": "Você sabia? Nome 76ers: concurso de 1963 vencido por Walter Stahlberg, homenagem a 1776 (NBA.com, SI, NBC Sports Philadelphia)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-08"
+    },
+    {
+      "fato": "Vitrine: Por que torcer pelo 76ers (3 títulos, Wilt, Dr. J, Iverson, time de hoje)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-08"
+    },
+    {
+      "fato": "Stories: cestinha contra o Pistons e maior rival",
+      "canal": "instagram story",
+      "data": "2026-12-08"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-08 07:53 em andamento",
+    "manha": "2026-12-08 08:06 feito: dia livre (Nurse e os 4 contra-ataques, nome 76ers, vitrine Por que torcer, 2 stories); promoção indicada na central",
     "radar": "2026-12-07 18:10 feito: Jaylen Brown poupado de parte do treino (Nurse, Sixers Wire; Neubeck, AllPHLY): X 18h25, Instagram 21h carrossel de 2",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2056,78 +2110,71 @@
       "canal": "instagram story",
       "hora": "11:00",
       "formato": "cartaz amarelo",
-      "gancho": "Bater asas depois da bola de três: curtiu?",
-      "fato": "comemoração criada por Justin Edwards"
+      "gancho": "Quinta tem Pistons: quem é o cestinha?",
+      "fato": "palpite do cestinha contra o Pistons"
     },
     {
       "canal": "x",
       "hora": "12:00",
-      "formato": "cartaz amarelo + direto (2 imagens)",
-      "gancho": "Embiid: VJ Edgecombe é o futuro desta organização",
-      "fato": "Embiid sobre Edgecombe"
+      "formato": "capa amarela + número azul + direto (3 imagens)",
+      "gancho": "O que Nurse viu no vídeo",
+      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
     },
     {
       "canal": "instagram",
       "hora": "12:00",
-      "formato": "carrossel (capa amarela, direto, pergunta azul)",
-      "gancho": "Embiid: VJ Edgecombe é o futuro desta organização",
-      "fato": "Embiid sobre Edgecombe"
+      "formato": "carrossel de 4 (capa amarela, número azul, direto, pergunta amarela)",
+      "gancho": "O que Nurse viu no vídeo",
+      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
     },
     {
       "canal": "tiktok",
       "hora": "12:00",
-      "formato": "carrossel (capa azul, direto, pergunta)",
-      "gancho": "VJ Edgecombe é o futuro do 76ers",
-      "fato": "Embiid sobre Edgecombe"
+      "formato": "carrossel de 4 (capa amarela)",
+      "gancho": "O que Nurse viu no vídeo",
+      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
     },
     {
-      "canal": "x, instagram",
+      "canal": "x",
       "hora": "16:00",
-      "formato": "reel Adivinha quem é (gancho azul, pop)",
-      "gancho": "Adivinha a lenda do 76ers",
-      "fato": "Maurice Cheeks"
+      "formato": "capa azul + número branco (2 imagens)",
+      "gancho": "De onde vem o nome 76ers?",
+      "fato": "concurso de 1963, homenagem a 1776"
+    },
+    {
+      "canal": "instagram",
+      "hora": "16:00",
+      "formato": "carrossel de 3 (capa azul, número branco, pergunta amarela)",
+      "gancho": "De onde vem o nome 76ers?",
+      "fato": "concurso de 1963, homenagem a 1776"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel (gancho amarelo, house)",
-      "gancho": "18-6 sem nunca estar completo",
-      "fato": "quinteto titular junto 8 vezes em 24 jogos"
+      "formato": "reel vitrine (gancho azul, lofi)",
+      "gancho": "Por que torcer pelo 76ers?",
+      "fato": "3 títulos, lendas e o time de hoje"
     },
     {
       "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "reel (gancho amarelo, house)",
-      "gancho": "18-6 sem nunca estar completo",
-      "fato": "quinteto titular junto 8 vezes em 24 jogos"
+      "formato": "reel vitrine (gancho azul, lofi)",
+      "gancho": "Por que torcer pelo 76ers?",
+      "fato": "3 títulos, lendas e o time de hoje"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
-      "formato": "cartaz branco",
-      "gancho": "Maxey e Simons separados?",
-      "fato": "119,7 pontos sofridos por 100 posses com os dois"
+      "formato": "cartaz azul",
+      "gancho": "Maior rival do 76ers?",
+      "fato": "Celtics, Knicks ou Lakers"
     },
     {
       "canal": "tiktok",
       "hora": "21:30",
-      "formato": "reel Adivinha quem é",
-      "gancho": "Adivinha a lenda do 76ers",
-      "fato": "Maurice Cheeks"
-    },
-    {
-      "canal": "x",
-      "hora": "18:25",
-      "formato": "manchete branca",
-      "gancho": "Jaylen Brown poupado no treino",
-      "fato": "Brown no treino de segunda"
-    },
-    {
-      "canal": "instagram",
-      "hora": "21:00",
-      "formato": "carrossel (manchete branca, pergunta azul)",
-      "gancho": "Jaylen Brown poupado no treino",
-      "fato": "Brown no treino de segunda"
+      "formato": "carrossel de 3 (capa azul)",
+      "gancho": "De onde vem o nome 76ers?",
+      "fato": "concurso de 1963, homenagem a 1776"
     }
   ],
   "fios": [
