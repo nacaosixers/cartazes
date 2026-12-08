@@ -577,6 +577,18 @@
       "titulo": "Ky Carlin (Sixers Wire): Nurse revisa o Hawks, 4 contra-ataques desperdiçados, Maxey perdeu enterrada e bandeja",
       "data": "2026-12-08",
       "status": "publicado (manhã 12h)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/sixers-injury-updates-nick-nurse-182618921.html",
+      "titulo": "Ky Carlin (Sixers Wire): Brown treinou em meia quadra, sem quadra inteira; volta contra o Pistons é decisão médica; Nurse: ele quer jogar",
+      "data": "2026-12-08",
+      "status": "publicado (radar 17h51: X 18h15, Instagram 21h)"
+    },
+    {
+      "url": "https://www.si.com/nba/76ers/onsi/tuesday-s-jaylen-brown-update-shows-why-76ers-must-be-careful-with-his-return-01m9bg2dzdrs",
+      "titulo": "Isaiah De Los Santos (On SI): Brown parcial na terça, Nurse 'looked good' via Kris Rhim; Wade fora do treino",
+      "data": "2026-12-08",
+      "status": "apoio"
     }
   ],
   "curiosidades": [
@@ -2095,11 +2107,16 @@
       "fato": "Stories: cestinha contra o Pistons e maior rival",
       "canal": "instagram story",
       "data": "2026-12-08"
+    },
+    {
+      "fato": "Jaylen Brown voltou ao treino em meia quadra, sem quadra inteira; volta contra o Pistons é decisão médica; Nurse: acho que ele quer jogar (Sixers Wire, 8/12)",
+      "canal": "x, instagram",
+      "data": "2026-12-08"
     }
   ],
   "rodadas": {
     "manha": "2026-12-08 08:06 feito: dia livre (Nurse e os 4 contra-ataques, nome 76ers, vitrine Por que torcer, 2 stories); promoção indicada na central",
-    "radar": "2026-12-08 17:53 em andamento",
+    "radar": "2026-12-08 18:00 feito: Brown de volta ao treino em meia quadra (X 18h15, Instagram 21h carrossel de 3)",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2175,6 +2192,20 @@
       "formato": "carrossel de 3 (capa azul)",
       "gancho": "De onde vem o nome 76ers?",
       "fato": "concurso de 1963, homenagem a 1776"
+    },
+    {
+      "canal": "x",
+      "hora": "18:15",
+      "formato": "capa amarela + manchete branca (2 imagens)",
+      "gancho": "Jaylen Brown voltou ao treino",
+      "fato": "Brown em meia quadra, volta decidida pelos médicos"
+    },
+    {
+      "canal": "instagram",
+      "hora": "21:00",
+      "formato": "carrossel de 3 (capa amarela, manchete branca, pergunta azul)",
+      "gancho": "Jaylen Brown voltou ao treino",
+      "fato": "Brown em meia quadra, volta decidida pelos médicos"
     }
   ],
   "fios": [

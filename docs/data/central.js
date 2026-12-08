@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 08/12, às 08h20",
+ "atualizado": "terça, 08/12, às 18h00",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
   "data": "Terça, 08/12",
-  "resumo": "Dia livre: o que Nurse viu no vídeo da derrota para o Hawks, de onde vem o nome 76ers e o vídeo vitrine da semana, Por que torcer pelo 76ers.",
+  "resumo": "Dia livre: o que Nurse viu no vídeo da derrota para o Hawks, de onde vem o nome 76ers e o vídeo vitrine da semana, Por que torcer pelo 76ers. No radar: Jaylen Brown voltou ao treino em meia quadra.",
   "itens": [
    {
     "tipo": "Na Filadélfia: o que Nurse viu no vídeo do Hawks",
@@ -51,6 +51,17 @@ window.CENTRAL = {
     "arquivo": "story-cestinha.png",
     "obs": "Pergunta na arte e Responde aqui: quem é o cestinha contra o Pistons (Maxey, Embiid ou Edgecombe) e o maior rival do 76ers (Celtics, Knicks ou Lakers).",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/story-cestinha.png"
+   },
+   {
+    "tipo": "Notícia: Jaylen Brown voltou ao treino",
+    "status": "agendado",
+    "quando": "18h15 no X (2 imagens), 21h no Instagram (carrossel de 3)",
+    "img": "img/hoje/capa-brown.png",
+    "arquivo": "capa-brown.png",
+    "x": "Jaylen Brown voltou a treinar com o 76ers, mas só em meia quadra, ainda sem o coletivo de quadra inteira. 🩺\n\nNick Nurse gostou: \"Acho que ele quer jogar\". A volta quinta, contra o Pistons, depende dos médicos (Sixers Wire).\n\nBrown joga quinta?",
+    "ig": "Carrossel: capa amarela, manchete branca (a volta está nas mãos dos médicos) e pergunta azul (Brown joga quinta?).",
+    "obs": "Ky Carlin, Sixers Wire (8/12): treino de meia quadra, sem quadra inteira, Nurse: 'That's all going to be medical' e 'I think that he wants to play'. Confirmado por On SI (Isaiah De Los Santos, 8/12, via Kris Rhim) e RotoWire. Dean Wade também não treinou (sem motivo no post).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/capa-brown.png"
    },
    {
     "tipo": "Promoção paga no TikTok (opcional)",
