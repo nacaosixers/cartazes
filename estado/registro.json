@@ -589,6 +589,24 @@
       "titulo": "Isaiah De Los Santos (On SI): Brown parcial na terça, Nurse 'looked good' via Kris Rhim; Wade fora do treino",
       "data": "2026-12-08",
       "status": "apoio"
+    },
+    {
+      "url": "https://metrophiladelphia.com/stories/sixers-practice-news-analysis-vj-edgecombe-jaylen-brown,165537",
+      "titulo": "Zach Ciavolella (Metro Philadelphia): Edgecombe e Nurse sobre o impacto de Brown; Nurse quer mais cortes",
+      "data": "2026-12-09",
+      "status": "publicado (manhã 12h)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/allen-iverson-reebok-question-foot-locker-30th-anniversary-celebration-20261202.html",
+      "titulo": "Ariel Simpson (Inquirer): festa de 30 anos do Question",
+      "data": "2026-12-09",
+      "status": "publicado (manhã 16h, 2001: 25 anos)"
+    },
+    {
+      "url": "https://bolavip.com/en/nba/philadelphia-76ers-news-and-rumors-today-december-8-2026",
+      "titulo": "Bolavip via Jake Fischer (The Stein Line): Kevin Love em consideração no 76ers",
+      "data": "2026-12-09",
+      "status": "sem uso (só de segunda mão; conferir na Stein Line antes)"
     }
   ],
   "curiosidades": [
@@ -691,6 +709,14 @@
     {
       "tema": "Você sabia? O nome 76ers (concurso de 1963, Walter Stahlberg, 1776)",
       "data": "2026-12-08"
+    },
+    {
+      "tema": "2001: 25 anos: 30 anos do Question de Iverson",
+      "data": "2026-12-09"
+    },
+    {
+      "tema": "Você sabia? Iverson calouro, 5 jogos seguidos com 40+ (1997)",
+      "data": "2026-12-09"
     }
   ],
   "reels": [
@@ -825,6 +851,10 @@
     {
       "tema": "Vitrine: Por que torcer pelo 76ers? (3 títulos, lendas, time de hoje)",
       "data": "2026-12-08"
+    },
+    {
+      "tema": "Você sabia? O calouro que superou Wilt (Iverson, 5 jogos seguidos com 40+)",
+      "data": "2026-12-09"
     }
   ],
   "prejogos": [
@@ -1249,6 +1279,21 @@
       "formato": "Carrossel",
       "tema": "Você sabia? De onde vem o nome 76ers",
       "data": "2026-12-08"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "O que muda com Brown de volta (Edgecombe e Nurse)",
+      "data": "2026-12-09"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Você sabia? Iverson calouro, 5 jogos seguidos com 40",
+      "data": "2026-12-09"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "2001: 30 anos do Question",
+      "data": "2026-12-09"
     }
   ],
   "agendas": [
@@ -1445,6 +1490,11 @@
       "estilo": "lofi",
       "video": "reel-vitrine.mp4",
       "data": "2026-12-08"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-calouro.mp4",
+      "data": "2026-12-09"
     }
   ],
   "fatos": [
@@ -2112,10 +2162,30 @@
       "fato": "Jaylen Brown voltou ao treino em meia quadra, sem quadra inteira; volta contra o Pistons é decisão médica; Nurse: acho que ele quer jogar (Sixers Wire, 8/12)",
       "canal": "x, instagram",
       "data": "2026-12-08"
+    },
+    {
+      "fato": "O que muda com Brown de volta: Edgecombe 'cestinha, defensor, líder; você sempre sente quando falta um superstar'; Nurse quer mais cortes, Caldwell-Pope mais minutos na ala (Zach Ciavolella, Metro Philadelphia, 8/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-09"
+    },
+    {
+      "fato": "2001: 25 anos: 30 anos do Question de Iverson (estreia em 1996, ESPN; festa e relançamento em vermelho e verde, Ariel Simpson, Inquirer, 2/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-09"
+    },
+    {
+      "fato": "Você sabia? Iverson calouro, 5 jogos seguidos com 40+ em abril de 1997, recorde de calouro acima de Wilt; 23,5 pontos, Calouro do Ano (NBA.com, ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-09"
+    },
+    {
+      "fato": "Stories: melhor defensor do 76ers e você já teve um Question",
+      "canal": "instagram story",
+      "data": "2026-12-09"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-09 07:53 em andamento",
+    "manha": "2026-12-09 08:10 feito: dia livre, quarta (O que muda com Brown de volta, 2001: 30 anos do Question, reel Iverson calouro, 2 stories); sem promoção (pedido de ontem)",
     "radar": "2026-12-08 18:00 feito: Brown de volta ao treino em meia quadra (X 18h15, Instagram 21h carrossel de 3)",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2127,85 +2197,57 @@
       "canal": "instagram story",
       "hora": "11:00",
       "formato": "cartaz amarelo",
-      "gancho": "Quinta tem Pistons: quem é o cestinha?",
-      "fato": "palpite do cestinha contra o Pistons"
+      "gancho": "Melhor defensor do 76ers?",
+      "fato": "Edgecombe, LeBron ou Embiid"
     },
     {
-      "canal": "x",
+      "canal": "x, instagram",
       "hora": "12:00",
-      "formato": "capa amarela + número azul + direto (3 imagens)",
-      "gancho": "O que Nurse viu no vídeo",
-      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
-    },
-    {
-      "canal": "instagram",
-      "hora": "12:00",
-      "formato": "carrossel de 4 (capa amarela, número azul, direto, pergunta amarela)",
-      "gancho": "O que Nurse viu no vídeo",
-      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
+      "formato": "carrossel de 4 (capa azul, direto, lista, pergunta amarela)",
+      "gancho": "O que muda no 76ers com Jaylen Brown de volta?",
+      "fato": "Edgecombe e Nurse sobre o impacto de Brown (Metro Philadelphia)"
     },
     {
       "canal": "tiktok",
       "hora": "12:00",
       "formato": "carrossel de 4 (capa amarela)",
-      "gancho": "O que Nurse viu no vídeo",
-      "fato": "4 contra-ataques claros jogados fora contra o Hawks"
+      "gancho": "Jaylen Brown de volta: o que muda no 76ers?",
+      "fato": "Edgecombe e Nurse sobre o impacto de Brown"
     },
     {
-      "canal": "x",
+      "canal": "x, instagram",
       "hora": "16:00",
-      "formato": "capa azul + número branco (2 imagens)",
-      "gancho": "De onde vem o nome 76ers?",
-      "fato": "concurso de 1963, homenagem a 1776"
-    },
-    {
-      "canal": "instagram",
-      "hora": "16:00",
-      "formato": "carrossel de 3 (capa azul, número branco, pergunta amarela)",
-      "gancho": "De onde vem o nome 76ers?",
-      "fato": "concurso de 1963, homenagem a 1776"
+      "formato": "carrossel de 4 (capa amarela, número azul, manchete, pergunta azul)",
+      "gancho": "2001: 25 anos, 30 anos do Question",
+      "fato": "Question de Iverson, 1996, festa e relançamento"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel vitrine (gancho azul, lofi)",
-      "gancho": "Por que torcer pelo 76ers?",
-      "fato": "3 títulos, lendas e o time de hoje"
+      "formato": "reel Você sabia? (gancho azul, drumline)",
+      "gancho": "O calouro que superou Wilt",
+      "fato": "Iverson 5 jogos seguidos com 40+ em abril de 1997"
     },
     {
       "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "reel vitrine (gancho azul, lofi)",
-      "gancho": "Por que torcer pelo 76ers?",
-      "fato": "3 títulos, lendas e o time de hoje"
+      "formato": "reel Você sabia? (gancho azul, drumline)",
+      "gancho": "O calouro que superou Wilt",
+      "fato": "Iverson 5 jogos seguidos com 40+ em abril de 1997"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
       "formato": "cartaz azul",
-      "gancho": "Maior rival do 76ers?",
-      "fato": "Celtics, Knicks ou Lakers"
+      "gancho": "Você já teve um Question?",
+      "fato": "pergunta sobre o tênis"
     },
     {
       "canal": "tiktok",
       "hora": "21:30",
-      "formato": "carrossel de 3 (capa azul)",
-      "gancho": "De onde vem o nome 76ers?",
-      "fato": "concurso de 1963, homenagem a 1776"
-    },
-    {
-      "canal": "x",
-      "hora": "18:15",
-      "formato": "capa amarela + manchete branca (2 imagens)",
-      "gancho": "Jaylen Brown voltou ao treino",
-      "fato": "Brown em meia quadra, volta decidida pelos médicos"
-    },
-    {
-      "canal": "instagram",
-      "hora": "21:00",
-      "formato": "carrossel de 3 (capa amarela, manchete branca, pergunta azul)",
-      "gancho": "Jaylen Brown voltou ao treino",
-      "fato": "Brown em meia quadra, volta decidida pelos médicos"
+      "formato": "carrossel de 4 (capa amarela)",
+      "gancho": "30 anos do Question",
+      "fato": "Question de Iverson, 1996"
     }
   ],
   "fios": [
@@ -2314,14 +2356,7 @@
       "proximo_marco": "só volta se Nurse mudar a rotação"
     }
   ],
-  "fila_pautas": [
-    {
-      "pauta": "30 anos do tênis Question de Allen Iverson: festa com torcedores na Filadélfia (gancho para 2001: 25 anos, quarta 9/12)",
-      "quando": "até 2026-12-09",
-      "fonte": "https://www.inquirer.com/sixers/philly-fans-pay-respect-allen-iverson-30th-anniversary-celebration-his-question-shoes-20261203.html",
-      "sugerida_por": "radar"
-    }
-  ],
+  "fila_pautas": [],
   "promovidos": [
     {
       "canal": "tiktok",
