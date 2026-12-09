@@ -1,76 +1,61 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 08/12, às 18h00",
+ "atualizado": "quarta, 09/12, às 08h10",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h51."
+  "texto": "Ligado. Última rodada: manhã, 7h51."
  },
  "campanha": "18 vitórias e 6 derrotas",
  "hoje": {
-  "data": "Terça, 08/12",
-  "resumo": "Dia livre: o que Nurse viu no vídeo da derrota para o Hawks, de onde vem o nome 76ers e o vídeo vitrine da semana, Por que torcer pelo 76ers. No radar: Jaylen Brown voltou ao treino em meia quadra.",
+  "data": "Quarta, 09/12",
+  "resumo": "Dia livre na véspera do Pistons: o que muda com Jaylen Brown de volta, a série 2001: 25 anos com os 30 anos do Question de Iverson e o Você sabia? do calouro Iverson, que superou Wilt.",
   "itens": [
    {
-    "tipo": "Na Filadélfia: o que Nurse viu no vídeo do Hawks",
+    "tipo": "Na Filadélfia: o que muda com Brown de volta",
     "status": "agendado",
-    "quando": "12h no X (3 imagens), no Instagram (carrossel de 4) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/capa-nurse.png",
-    "arquivo": "capa-nurse.png",
-    "x": "Nick Nurse revisou em vídeo a derrota do 76ers para o Hawks e achou onde o jogo escapou: 4 contra-ataques claros jogados fora. 🎬\n\nSobre Maxey (5 de 21), disse que ele perdeu até uma enterrada fácil, segundo o Sixers Wire.\n\nO que muda quinta, contra o Pistons?",
-    "ig": "Carrossel: capa amarela, número 4 (azul), aspas de Nurse sobre Maxey e pergunta (Maxey volta a acertar, mais defesa ou Brown de volta).",
-    "obs": "Ky Carlin, Sixers Wire (7/12), com as falas de Nurse depois do treino de segunda. Maxey 5 de 21 confere com o placar de 4/12 no registro. TikTok com capa amarela.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/capa-nurse.png"
+    "quando": "12h no X (4 imagens), no Instagram (carrossel de 4) e no TikTok (carrossel de 4)",
+    "img": "img/hoje/capa-brown-azul.png",
+    "arquivo": "capa-brown-azul.png",
+    "x": "O que muda no 76ers com Jaylen Brown de volta? 🔁\n\nVJ Edgecombe: Brown \"é cestinha, defensor e líder\" e \"você sempre sente quando falta um superstar\". Nick Nurse quer mais cortes para a cesta (Metro Philadelphia).\n\nQuem perde minutos? A) Caldwell-Pope B) Simons C) Justin Edwards",
+    "ig": "Carrossel: capa azul, aspas de Edgecombe, Prancheta com o que Nurse quer de volta (pontos, elenco na ala, cortes para a cesta) e pergunta amarela. Convite do dia: manda para o amigo que conta os dias para ver Brown e Edgecombe juntos.",
+    "obs": "Zach Ciavolella, Metro Philadelphia (8/12, treino de terça em Camden): falas de Edgecombe e Nurse, Caldwell-Pope com mais minutos na ala. TikTok com capa amarela.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-09/capa-brown-azul.png"
    },
    {
-    "tipo": "Você sabia? De onde vem o nome 76ers",
+    "tipo": "2001: 25 anos: 30 anos do Question",
     "status": "agendado",
-    "quando": "16h no X (2 imagens) e no Instagram (carrossel de 3), 21h30 no TikTok (carrossel de 3)",
-    "img": "img/hoje/capa-nome.png",
-    "arquivo": "capa-nome.png",
-    "x": "Você sabia? O nome 76ers veio de um concurso entre torcedores, em 1963, quando o time chegou à Filadélfia. 🇺🇸\n\nO vencedor, Walter Stahlberg, homenageou 1776, o ano da Independência dos EUA, assinada na cidade (NBA.com e Sports Illustrated).\n\nSixers ou 76ers?",
-    "obs": "Três fontes: NBA.com (história do time: mudança em 22/5/1963, nome em 6/8/1963, concurso vencido por Walter Stahlberg), Sports Illustrated (1776, Declaração de Independência assinada na Filadélfia) e NBC Sports Philadelphia (concurso Name The Team).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/numero-1776.png"
+    "quando": "16h no X (4 imagens) e no Instagram (carrossel de 4), 21h30 no TikTok (carrossel de 4)",
+    "img": "img/hoje/capa-question.png",
+    "arquivo": "capa-question.png",
+    "x": "2001: 25 anos 👟 O Question, primeiro tênis com o nome de Allen Iverson, fez 30 anos e ganhou festa na Filadélfia.\n\nIverson estreou com ele na NBA em 1996 (ESPN). Reebok e Foot Locker relançaram o modelo em bico vermelho e em verde (Inquirer).\n\nQual Iverson você guarda?",
+    "obs": "Pauta da fila (radar). Duas fontes: ESPN (Dave McMenamin: Iverson chegou à NBA em 1996 com o Question, bico vermelho) e Inquirer (Ariel Simpson, 2/12: festa no Bok, no sul da Filadélfia, relançamento Question Mid Recoded em Red Toe e verde de 30 anos).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-09/numero-1996.png"
    },
    {
-    "tipo": "Vídeo vitrine: Por que torcer pelo 76ers?",
+    "tipo": "Você sabia? O calouro que superou Wilt",
     "status": "agendado",
     "quando": "18h no TikTok, 19h30 no X e no Instagram (Reel)",
-    "img": "img/hoje/reel-vitrine.png",
-    "arquivo": "reel-vitrine.png",
-    "x": "Por que torcer pelo 76ers? 🔔\n\n3 títulos da NBA (1955, ainda em Syracuse, 1967 e 1983), lendas como Wilt Chamberlain, Julius Erving e Allen Iverson e, hoje, Maxey, Edgecombe, Embiid e LeBron no mesmo time.\n\nQual é o seu favorito?",
-    "ig": "Reel com o convite do dia: manda para o amigo que está começando a ver NBA.",
-    "obs": "Títulos de 1955, 1967 e 1983: NBA.com, história do time (1955 como Syracuse Nationals, 1967 e 1983) e NBC Sports Philadelphia (mudança de Syracuse em 1963). 12,6 s, trilha lofi, gancho azul, capa_ms 500.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/reel-vitrine.mp4",
+    "img": "img/hoje/reel-calouro.png",
+    "arquivo": "reel-calouro.png",
+    "x": "Você sabia? Allen Iverson, ainda calouro do 76ers, fez 40 pontos ou mais em 5 jogos seguidos em abril de 1997: recorde de calouro na NBA, acima da marca de Wilt Chamberlain (NBA.com).\n\nMaior do 76ers: A) Iverson B) Dr. J C) Embiid?",
+    "obs": "NBA.com (Archive 75 e página de ex-jogadores do 76ers) e ESPN: 5 jogos seguidos com 40+, recorde de calouro; 23,5 pontos e Calouro do Ano 1996-97. As fontes divergem no tamanho da marca de Wilt (3 ou 4 seguidos), por isso o número dele ficou de fora. 13,9 s, trilha drumline, gancho azul, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-09/reel-calouro.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Stories: cestinha de quinta e maior rival",
+    "tipo": "Stories: melhor defensor e o seu Question",
     "status": "agendado",
     "quando": "11h e 20h30 no story do Instagram",
-    "img": "img/hoje/story-cestinha.png",
-    "arquivo": "story-cestinha.png",
-    "obs": "Pergunta na arte e Responde aqui: quem é o cestinha contra o Pistons (Maxey, Embiid ou Edgecombe) e o maior rival do 76ers (Celtics, Knicks ou Lakers).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/story-cestinha.png"
+    "img": "img/hoje/story-defensor.png",
+    "arquivo": "story-defensor.png",
+    "obs": "Pergunta na arte e Responde aqui: melhor defensor do 76ers (Edgecombe, LeBron ou Embiid) e você já teve um Question (qual cor).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-09/story-defensor.png"
    },
    {
-    "tipo": "Notícia: Jaylen Brown voltou ao treino",
+    "tipo": "Buffer: upload de mídia bloqueado",
     "status": "agendado",
-    "quando": "18h15 no X (2 imagens), 21h no Instagram (carrossel de 3)",
-    "img": "img/hoje/capa-brown.png",
-    "arquivo": "capa-brown.png",
-    "x": "Jaylen Brown voltou a treinar com o 76ers, mas só em meia quadra, ainda sem o coletivo de quadra inteira. 🩺\n\nNick Nurse gostou: \"Acho que ele quer jogar\". A volta quinta, contra o Pistons, depende dos médicos (Sixers Wire).\n\nBrown joga quinta?",
-    "ig": "Carrossel: capa amarela, manchete branca (a volta está nas mãos dos médicos) e pergunta azul (Brown joga quinta?).",
-    "obs": "Ky Carlin, Sixers Wire (8/12): treino de meia quadra, sem quadra inteira, Nurse: 'That's all going to be medical' e 'I think that he wants to play'. Confirmado por On SI (Isaiah De Los Santos, 8/12, via Kris Rhim) e RotoWire. Dean Wade também não treinou (sem motivo no post).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/capa-brown.png"
-   },
-   {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, entre 18h e 20h",
-    "img": "img/hoje/reel-vitrine.png",
-    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: 1) Por que torcer pelo 76ers? (vitrine, sai às 18h); 2) carrossel 13-1 no clutch e folga de 5 dias (6/12); 3) Adivinha quem é: Maurice Cheeks (7/12); 4) carrossel Embiid: Edgecombe é o futuro (7/12). Por quê: o carrossel do 13-1 segurou 5,8 s em média, o dobro da média dos carrosséis da semana (3,4 s); Cheeks e Edgecombe ainda sem métricas no Buffer, mas não envelhecem. Sem vídeo de jogo nas últimas 24 horas.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-08/reel-vitrine.mp4",
-    "linkTexto": "Ver o vídeo"
+    "quando": "quando der",
+    "obs": "A ferramenta de upload do Buffer pede permissão nova no conector (reconectar o Buffer nas configurações de conectores do Claude). Hoje não atrapalhou: os posts foram agendados com o link direto das imagens, como antes."
    },
    {
     "tipo": "Seguidores",
