@@ -607,6 +607,24 @@
       "titulo": "Bolavip via Jake Fischer (The Stein Line): Kevin Love em consideração no 76ers",
       "data": "2026-12-09",
       "status": "sem uso (só de segunda mão; conferir na Stein Line antes)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-jaylen-brown-injury-update-nick-nurse-dean-wade-20261209.html",
+      "titulo": "Gina Mizell (Inquirer): Brown treinou completo mas fica fora; Barlow titular; quinteto novo -4,1 em 120 min",
+      "data": "2026-12-10",
+      "status": "publicado (manhã: pré-jogo e Na Filadélfia)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-pistons-injury-report-news-analysis-lebron-james-joel-embiid-jaylen-brown-cade-cunningham-jalen-duren/",
+      "titulo": "Adam Aaronson (PhillyVoice): relatório de lesões 76ers x Pistons",
+      "data": "2026-12-10",
+      "status": "publicado (pré-jogo)"
+    },
+    {
+      "url": "https://www.foxsports.com/articles/nba/philadelphia-takes-home-win-streak-into-matchup-with-detroit",
+      "titulo": "Fox Sports (AP): prévia 76ers x Pistons, últimos 10 jogos",
+      "data": "2026-12-10",
+      "status": "publicado (comparativo e número)"
     }
   ],
   "curiosidades": [
@@ -855,6 +873,10 @@
     {
       "tema": "Você sabia? O calouro que superou Wilt (Iverson, 5 jogos seguidos com 40+)",
       "data": "2026-12-09"
+    },
+    {
+      "tema": "1 a 1: quem desempata? (série 76ers x Pistons)",
+      "data": "2026-12-10"
     }
   ],
   "prejogos": [
@@ -906,6 +928,11 @@
     {
       "jogo": "Hawks x 76ers (quartas da Copa NBA)",
       "data": "2026-12-04",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "76ers x Pistons",
+      "data": "2026-12-10",
       "publicado": "X, Instagram e TikTok 12h"
     }
   ],
@@ -1294,6 +1321,16 @@
       "formato": "Carrossel",
       "tema": "2001: 30 anos do Question",
       "data": "2026-12-09"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Pistons (comparativo, prejogo, Barlow, palpite)",
+      "data": "2026-12-10"
+    },
+    {
+      "formato": "Reel",
+      "tema": "1 a 1 contra o Pistons",
+      "data": "2026-12-10"
     }
   ],
   "agendas": [
@@ -1495,6 +1532,11 @@
       "estilo": "drumline",
       "video": "reel-calouro.mp4",
       "data": "2026-12-09"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-serie.mp4",
+      "data": "2026-12-10"
     }
   ],
   "fatos": [
@@ -2182,10 +2224,40 @@
       "fato": "Stories: melhor defensor do 76ers e você já teve um Question",
       "canal": "instagram story",
       "data": "2026-12-09"
+    },
+    {
+      "fato": "Pré-jogo Pistons: 18-6 x 14-8, Brown fora após treino completo, Wade fora, Pistons sem Cade e Duren",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-10"
+    },
+    {
+      "fato": "Na Filadélfia: Barlow titular no lugar de Brown, defensor de energia e cortes para a cesta (Gina Mizell, Inquirer, 9/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-10"
+    },
+    {
+      "fato": "Últimos 10 jogos: 76ers 113,4 x 112,5; Pistons 105,6 x 101,1, 10,4 roubos (Fox Sports, AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-10"
+    },
+    {
+      "fato": "Número do dia: 16-4 contra o Leste (Fox Sports, AP)",
+      "canal": "instagram",
+      "data": "2026-12-10"
+    },
+    {
+      "fato": "Série 1 a 1: 76ers 93 x 106 Pistons (25/10), Pistons 106 x 112 76ers (4/11, 30 de Brown e toco em Cade)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-10"
+    },
+    {
+      "fato": "Stories: Pistons sem Cade e quanto faz o Maxey",
+      "canal": "instagram story",
+      "data": "2026-12-10"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-10 07:52 em andamento",
+    "manha": "2026-12-10 08:20 feito: dia de jogo (76ers x Pistons, 21h): pré-jogo 12h nas 3 redes, story Cade 13h30, número 16-4 no Leste 15h (Instagram), Na Filadélfia Barlow 15h30 (X), comparativo 16h30 (X), reel 1 a 1 18h nas 3 redes, aquecimento e story Maxey 20h; promoção indicada",
     "radar": "2026-12-09 17:58 feito: sem novidade desde as 12h51 (treino de quarta sem notícia nova sobre Brown; só repetição de terça)",
     "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2194,60 +2266,74 @@
   },
   "plano": [
     {
+      "canal": "x",
+      "hora": "12:00",
+      "formato": "prejogo amarelo",
+      "gancho": "Hoje tem 76ers x Pistons",
+      "fato": "18-6 x 14-8, Brown fora, Pistons sem Cade"
+    },
+    {
+      "canal": "instagram",
+      "hora": "12:00",
+      "formato": "carrossel de 4 (prejogo, manchete, comparativo azul, palpite)",
+      "gancho": "Hoje tem 76ers x Pistons",
+      "fato": "desfalques e Barlow (Inquirer)"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "12:00",
+      "formato": "carrossel de 4 (comparativo azul primeiro)",
+      "gancho": "Onde assistir 76ers hoje",
+      "fato": "pré-jogo"
+    },
+    {
       "canal": "instagram story",
-      "hora": "11:00",
+      "hora": "13:30",
       "formato": "cartaz amarelo",
-      "gancho": "Melhor defensor do 76ers?",
-      "fato": "Edgecombe, LeBron ou Embiid"
+      "gancho": "Sem Cade: sétimo jogo fora",
+      "fato": "Pistons desfalcado"
     },
     {
-      "canal": "x, instagram",
-      "hora": "12:00",
-      "formato": "carrossel de 4 (capa azul, direto, lista, pergunta amarela)",
-      "gancho": "O que muda no 76ers com Jaylen Brown de volta?",
-      "fato": "Edgecombe e Nurse sobre o impacto de Brown (Metro Philadelphia)"
+      "canal": "instagram",
+      "hora": "15:00",
+      "formato": "carrossel de 2 (número azul, pergunta branca)",
+      "gancho": "16-4 contra times do Leste",
+      "fato": "Fox Sports (AP)"
     },
     {
-      "canal": "tiktok",
-      "hora": "12:00",
-      "formato": "carrossel de 4 (capa amarela)",
-      "gancho": "Jaylen Brown de volta: o que muda no 76ers?",
-      "fato": "Edgecombe e Nurse sobre o impacto de Brown"
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca",
+      "gancho": "Barlow, o titular sem Brown",
+      "fato": "Gina Mizell, Inquirer, 9/12"
     },
     {
-      "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "carrossel de 4 (capa amarela, número azul, manchete, pergunta azul)",
-      "gancho": "2001: 25 anos, 30 anos do Question",
-      "fato": "Question de Iverson, 1996, festa e relançamento"
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo azul",
+      "gancho": "O Pistons chega defendendo melhor",
+      "fato": "últimos 10 jogos, Fox Sports (AP)"
     },
     {
-      "canal": "tiktok",
+      "canal": "x, instagram, tiktok",
       "hora": "18:00",
-      "formato": "reel Você sabia? (gancho azul, drumline)",
-      "gancho": "O calouro que superou Wilt",
-      "fato": "Iverson 5 jogos seguidos com 40+ em abril de 1997"
+      "formato": "reel (gancho amarelo, arena)",
+      "gancho": "1 a 1, quem desempata?",
+      "fato": "série da temporada: 93 x 106 e 112 x 106 (30 de Brown)"
     },
     {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel Você sabia? (gancho azul, drumline)",
-      "gancho": "O calouro que superou Wilt",
-      "fato": "Iverson 5 jogos seguidos com 40+ em abril de 1997"
+      "canal": "x",
+      "hora": "20:00",
+      "formato": "texto (aquecimento)",
+      "gancho": "Falta 1 hora",
+      "fato": "palpite 76ers 112 x 104"
     },
     {
       "canal": "instagram story",
-      "hora": "20:30",
+      "hora": "20:00",
       "formato": "cartaz azul",
-      "gancho": "Você já teve um Question?",
-      "fato": "pergunta sobre o tênis"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "carrossel de 4 (capa amarela)",
-      "gancho": "30 anos do Question",
-      "fato": "Question de Iverson, 1996"
+      "gancho": "Quanto faz o Maxey hoje?",
+      "fato": "pergunta"
     }
   ],
   "fios": [
