@@ -12,6 +12,9 @@ Nasceu em 18/11: o Rodrigo ia estar num voo na hora de Magic x 76ers e pediu um 
 
 A tarefa diária do ao vivo foi desligada em 04/12, a pedido do Rodrigo: nas tarefas automáticas o placar da ESPN trava pedindo permissão (falhou em 01, 02 e 04/12). Os jogos rodam pela conversa do Claude, que tem `fetch_sports_data`: um despertador por jogo (início + 8 min), marcado com antecedência, e a corrente com `send_later`. Regra nova: em cada conferência, marque o próximo despertador ANTES de escrever e postar (em 02/12 a conversa parou entre o texto e o despertador, e a corrente morreu por 1 hora). No primeiro despertador do jogo, marque também a guarda (início + 2h40). O desenho abaixo, da sessão própria por jogo, fica como referência para quando a leitura do placar for resolvida.
 
+- **Tabela (10/12):** a liga acrescenta jogos depois da Copa NBA. Todo pós-jogo confere a tabela dos 10 dias seguintes e marca qualquer jogo novo; se o próximo jogo estiver a mais de 2 dias, marque uma conferência da tabela no meio do intervalo.
+- **Imagens (10/12):** o Buffer agora só aceita imagem enviada antes pelo `upload_asset` (URL raw do GitHub), e essa ferramenta pode pedir aprovação do Rodrigo. No fim do jogo, poste o placar no X primeiro (com texto, se a imagem não subir), e só depois tente as imagens do Instagram e do TikTok.
+
 ## Desenho da sessão própria por jogo (01/12, desligado)
 
 Em 28/11 o limite de uso da conta acabou no meio da noite e o jogo do Rockets ficou sem comentários e sem placar até o dia seguinte. O que mais gastava era a conversa principal, enorme, relendo tudo a cada conferência. Por isso **cada jogo roda numa sessão própria**, que começa vazia e só lê este arquivo (e o pós-jogo, no fim).

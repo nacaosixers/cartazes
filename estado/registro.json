@@ -75,6 +75,12 @@
       "data_jogo": "2026-12-04",
       "publicado": "2026-12-04: X 23h40 (cartaz), Instagram feed em carrossel de 4 (placar, 30 pontos do Hawks no 4º quarto, campanha 18-6, pergunta) e story 23h40, TikTok em carrossel de 3 23h40, feitos pelo Claude na conversa",
       "obs": "Quartas da Copa NBA, em Atlanta: o 76ers vencia por 82 a 77 depois de 3 quartos e levou 30 a 16 no 4º; fora da Copa. LeBron 28 (5 de 7 de três), Embiid 24 e 9 ast, Maxey 15 (5 de 21), Edgecombe 15. Hawks: Jalen Johnson 23, Alexander-Walker 21, Wiggins 18, Daniels 17 e 10 reb. Garrafão 58 x 40, banco 32 x 8. Nenhum comentário ao vivo (nada marcado); pedido de desculpas no X às 23h31, a pedido do Rodrigo."
+    },
+    {
+      "jogo": "76ers 93 x 110 Pistons",
+      "data_jogo": "2026-12-10",
+      "publicado": "2026-12-10: X 23h25 (texto, sem cartaz: o envio de imagem do Buffer passou a pedir aprovação), Instagram e TikTok em seguida, feitos pelo Claude na conversa",
+      "obs": "Jogo acrescentado à tabela depois da eliminação na Copa NBA, fora da agenda marcada. Pistons abriu 29 no 3º quarto. Maxey 19, Embiid 14 (8 de 8 no lance livre), LeBron 12, Barlow 12, Philon 10. 76ers 3 de 20 de três e 17 bolas perdidas (22 pontos do Pistons). Pistons: Jenkins 20, Collins 18, Robinson 15; rebotes de ataque 26 pontos em segunda chance. Campanha 18-7. Comentários ao vivo no X: 21h30 (com o jogo já rolando, depois do aviso do Rodrigo), q1, meio2, meio3 e placar; intervalo perdido (upload de imagem travado na aprovação)."
     }
   ],
   "raiox": [
@@ -2259,7 +2265,7 @@
   "rodadas": {
     "manha": "2026-12-10 08:20 feito: dia de jogo (76ers x Pistons, 21h): pré-jogo 12h nas 3 redes, story Cade 13h30, número 16-4 no Leste 15h (Instagram), Na Filadélfia Barlow 15h30 (X), comparativo 16h30 (X), reel 1 a 1 18h nas 3 redes, aquecimento e story Maxey 20h; promoção indicada",
     "radar": "2026-12-10 17:58 feito: sem novidade desde o radar das 12h51 (relatório de lesões igual: Brown e Wade fora, Bona provável; escalação ainda não publicada)",
-    "posjogo": "2026-12-04 23:40 feito pelo Claude na conversa (Hawks 107 x 98 76ers): X com cartaz, Instagram feed (carrossel de 4) e story, TikTok (carrossel de 3).",
+    "posjogo": "2026-12-10 23:25 feito pelo Claude na conversa (76ers 93 x 110 Pistons): X; Instagram e TikTok dependem da aprovação do upload_asset",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou"
