@@ -24,8 +24,8 @@ window.CENTRAL = {
     "tipo": "Story: Maxey 0 de 4 de três",
     "status": "agendado",
     "quando": "11h no Instagram",
-    "img": "img/hoje/story-maxey.png",
-    "arquivo": "story-maxey.png",
+    "img": "img/hoje/story-maxey3.png",
+    "arquivo": "story-maxey3.png",
     "obs": "Pergunta na arte: ele volta forte no sábado?",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/story-maxey.png"
    },
