@@ -1,54 +1,93 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sexta, 11/12, às 08h00",
+ "atualizado": "sexta, 11/12, às 08h10",
  "motor": {
   "ligado": true,
-  "texto": "Ligado, mas sem imagem: o envio de mídia do Buffer pede para reconectar o conector. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: manhã, 7h51."
  },
  "campanha": "18 vitórias e 7 derrotas",
  "hoje": {
   "data": "Sexta, 11/12",
-  "resumo": "Dia seguinte à derrota para o Pistons (93 x 110). O Buffer não aceita imagem nem vídeo até o conector ser reconectado, então hoje só saem 3 textos no X; Instagram e TikTok ficam parados.",
+  "resumo": "Dia seguinte à derrota para o Pistons (93 x 110), a primeira vez com duas derrotas seguidas: placar e Raio-X, From Brazil para a Filadélfia, Brown fora de 8 dos últimos 10 e o Dr. J de 1982 contra o mesmo Pistons.",
   "itens": [
    {
-    "tipo": "Buffer travado: reconectar o conector",
-    "status": "manual",
-    "quando": "assim que der",
-    "img": "",
-    "arquivo": "",
-    "obs": "O upload de imagem e vídeo do Buffer responde que o conector precisa de mais permissões. Nas configurações de conectores do Claude, reconecte o Buffer aceitando todas as permissões. Sem isso, nada sai no Instagram e no TikTok (o placar do Pistons também ficou faltando lá).",
-    "link": "",
-    "linkTexto": ""
+    "tipo": "Placar no Instagram",
+    "status": "agendado",
+    "quando": "8h30 no Instagram",
+    "img": "img/hoje/placar-pistons.png",
+    "arquivo": "placar-pistons.png",
+    "ig": "76ers 93 x 110 Pistons. Quem chegou mais perto no palpite?",
+    "obs": "O placar só tinha saído no X ontem à noite.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-10/placar-76ers-x-pistons.png"
    },
    {
-    "tipo": "Raio-X do Pistons (texto)",
+    "tipo": "Story: Maxey 0 de 4 de três",
     "status": "agendado",
-    "quando": "12h no X",
-    "img": "",
-    "arquivo": "",
-    "x": "76ers perde dois seguidos pela primeira vez na temporada. Pistons: 26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22. Maxey 0 de 4 de três.",
+    "quando": "11h no Instagram",
+    "img": "img/hoje/story-maxey.png",
+    "arquivo": "story-maxey.png",
+    "obs": "Pergunta na arte: ele volta forte no sábado?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/story-maxey.png"
+   },
+   {
+    "tipo": "Raio-X do Pistons",
+    "status": "agendado",
+    "quando": "12h no X (4 imagens), no Instagram (carrossel de 6) e no TikTok (carrossel de 5)",
+    "img": "img/hoje/capa-raiox.png",
+    "arquivo": "capa-raiox.png",
+    "x": "76ers perde dois seguidos pela primeira vez na temporada. Pistons: 26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22.",
     "obs": "Chris Hine (Inquirer) e Noah Levick (NBC Sports Philadelphia).",
-    "link": ""
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/capa-raiox.png"
    },
    {
     "tipo": "From Brazil (inglês, @sixers)",
     "status": "agendado",
-    "quando": "16h no X",
-    "img": "",
-    "arquivo": "",
-    "x": "Two losses in a row for the first time this season, and the @sixers are still 18-7, first in the East. Magic at home on Saturday.",
-    "obs": "Instagram fica sem o From Brazil hoje (sem imagem).",
-    "link": ""
+    "quando": "16h no X e no Instagram",
+    "img": "img/hoje/frombrazil.png",
+    "arquivo": "frombrazil.png",
+    "x": "Two losses in a row for the first time this season, and the @sixers are still 18-7, first in the East.",
+    "obs": "Primeiro do Leste: classificação da Fox Sports antes do jogo (18-6, Celtics 16-8).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/frombrazil.png"
    },
    {
-    "tipo": "Neste dia: Dr. J 44 contra o Pistons (1982)",
+    "tipo": "Brown fora de 8 dos últimos 10",
     "status": "agendado",
-    "quando": "19h30 no X",
-    "img": "",
-    "arquivo": "",
-    "x": "Em 11/12/1982, Julius Erving fez 44 pontos e 11 rebotes no 128 x 111 sobre o Pistons; o time foi campeão em 1983.",
-    "obs": "Basketball-Reference e Proballers.",
-    "link": ""
+    "quando": "18h no TikTok (carrossel de 2)",
+    "img": "img/hoje/numero-brown.png",
+    "arquivo": "numero-brown.png",
+    "obs": "Chris Hine, Inquirer. Pergunta: Brown volta no sábado?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/numero-brown.png"
+   },
+   {
+    "tipo": "Reel: Dr. J contra o Pistons (neste dia, 1982)",
+    "status": "agendado",
+    "quando": "19h30 no X e no Instagram (Reel), 21h30 no TikTok",
+    "img": "img/hoje/reel-drj.png",
+    "arquivo": "reel-drj.mp4",
+    "obs": "11/12/1982: Erving 44 pontos e 11 rebotes no 128 x 111 (Basketball-Reference e Proballers). Trilha pop, gancho amarelo.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/reel-drj.mp4",
+    "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Story: sábado tem Magic",
+    "status": "agendado",
+    "quando": "20h30 no Instagram",
+    "img": "img/hoje/story-magic.png",
+    "arquivo": "story-magic.png",
+    "obs": "Pergunta na arte: quem decide?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/story-magic.png"
+   },
+   {
+    "tipo": "Buffer: reconectar o conector",
+    "status": "manual",
+    "quando": "quando der",
+    "obs": "O upload_asset do Buffer pede permissão nova (reconectar o Buffer nas configurações de conectores do Claude). Hoje não atrapalhou: tudo foi agendado com o link direto das imagens e do vídeo. Na madrugada de 11/12 o pós-jogo falhou por isso."
+   },
+   {
+    "tipo": "Seguidores",
+    "status": "manual",
+    "quando": "quando der",
+    "obs": "Manda os prints dos 3 perfis para eu medir a semana (o último registro é de 20/11)."
    }
   ]
  },

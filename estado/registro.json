@@ -79,7 +79,7 @@
     {
       "jogo": "76ers 93 x 110 Pistons",
       "data_jogo": "2026-12-10",
-      "publicado": "2026-12-10: X 23h25 (texto, sem cartaz: o envio de imagem do Buffer passou a pedir aprovação), Instagram e TikTok em seguida, feitos pelo Claude na conversa",
+      "publicado": "2026-12-10: X 23h25 (texto, sem cartaz: o envio de imagem do Buffer passou a pedir aprovação), Instagram e TikTok em seguida, feitos pelo Claude na conversa | Instagram feed 08h30 de 11/12 (placar da manhã); TikTok sem placar à parte, coberto pelo carrossel do Raio-X das 12h",
       "obs": "Jogo acrescentado à tabela depois da eliminação na Copa NBA, fora da agenda marcada. Pistons abriu 29 no 3º quarto. Maxey 19, Embiid 14 (8 de 8 no lance livre), LeBron 12, Barlow 12, Philon 10. 76ers 3 de 20 de três e 17 bolas perdidas (22 pontos do Pistons). Pistons: Jenkins 20, Collins 18, Robinson 15; rebotes de ataque 26 pontos em segunda chance. Campanha 18-7. Comentários ao vivo no X: 21h30 (com o jogo já rolando, depois do aviso do Rodrigo), q1, meio2, meio3 e placar; intervalo perdido (upload de imagem travado na aprovação)."
     }
   ],
@@ -159,8 +159,8 @@
     {
       "jogo": "76ers 93 x 110 Pistons",
       "data_jogo": "2026-12-10",
-      "carrossel": "2026-12-11 12h só no X, em texto (upload de imagem do Buffer travado)",
-      "tiktok": "não saiu (upload travado)"
+      "carrossel": "2026-12-11 12h (X 4 imagens, Instagram 6)",
+      "tiktok": "2026-12-11 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -899,6 +899,10 @@
     {
       "tema": "1 a 1: quem desempata? (série 76ers x Pistons)",
       "data": "2026-12-10"
+    },
+    {
+      "tema": "Neste dia: Dr. J 44 contra o Pistons (1982)",
+      "data": "2026-12-11"
     }
   ],
   "prejogos": [
@@ -1361,6 +1365,21 @@
       "formato": "Reel",
       "tema": "1 a 1 contra o Pistons",
       "data": "2026-12-10"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Pistons (3 números)",
+      "data": "2026-12-11"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Brown perdeu 8 dos últimos 10",
+      "data": "2026-12-11"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Você sabia? Dr. J 44 contra o Pistons (1982)",
+      "data": "2026-12-11"
     }
   ],
   "agendas": [
@@ -1567,6 +1586,11 @@
       "estilo": "arena",
       "video": "reel-serie.mp4",
       "data": "2026-12-10"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-drj.mp4",
+      "data": "2026-12-11"
     }
   ],
   "fatos": [
@@ -2286,23 +2310,38 @@
       "data": "2026-12-10"
     },
     {
-      "fato": "Primeira vez na temporada com duas derrotas seguidas; Pistons 26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22",
-      "canal": "x",
+      "fato": "Raio-X Pistons: primeira vez com duas derrotas seguidas; 26 segunda chance, 23 contra-ataque, 17 bolas perdidas",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-11"
+    },
+    {
+      "fato": "Placar 76ers 93 x 110 Pistons",
+      "canal": "instagram",
       "data": "2026-12-11"
     },
     {
       "fato": "From Brazil: two losses in a row, still 18-7 and first in the East",
-      "canal": "x",
+      "canal": "x, instagram",
       "data": "2026-12-11"
     },
     {
       "fato": "Neste dia 1982: Erving 44 pts 11 reb, 76ers 128 x 111 Pistons",
-      "canal": "x",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-11"
+    },
+    {
+      "fato": "Brown perdeu 8 dos últimos 10 jogos (Inquirer)",
+      "canal": "tiktok",
+      "data": "2026-12-11"
+    },
+    {
+      "fato": "Stories: Maxey 0 de 4 de três; sábado tem Magic",
+      "canal": "instagram story",
       "data": "2026-12-11"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-11 07:58 feito com falha: o upload_asset do Buffer pede reconexão do conector, então só saíram 3 posts de texto no X (Raio-X 12h, From Brazil 16h, Neste dia 1982 19h30). Instagram (feed e stories) e TikTok sem nada; placar do Pistons segue faltando no Instagram e no TikTok. Rodrigo avisado. Próximo jogo: 76ers x Magic, sábado 12/12, 21h30 de Brasília (Northeast Times, Inquirer).",
+    "manha": "2026-12-11 08:10 feito: dia seguinte ao Pistons, sem jogo: placar no Instagram 8h30, story Maxey 11h, Raio-X 12h nas 3 redes, From Brazil 16h (X e Instagram, @sixers), Brown 8 de 10 18h (TikTok), reel Dr. J 1982 19h30 (X e Instagram) e 21h30 (TikTok), story Magic 20h30. O upload_asset do Buffer pede reconexão, mas a mídia pelo link direto funciona. Próximo jogo: 76ers x Magic, sábado 12/12, 21h30 de Brasília.",
     "radar": "2026-12-10 17:58 feito: sem novidade desde o radar das 12h51 (relatório de lesões igual: Brown e Wade fora, Bona provável; escalação ainda não publicada)",
     "posjogo": "2026-12-11 01:15 tentativa 4: nada publicado. Placar 76ers 93 x 110 Pistons já estava no X (23h25); Instagram (feed e story) e TikTok continuam faltando: o upload_asset do Buffer falhou pedindo para reconectar o conector com mais permissões. A manhã cobre.",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2311,25 +2350,60 @@
   },
   "plano": [
     {
-      "canal": "x",
+      "canal": "instagram",
+      "hora": "08:30",
+      "formato": "cartaz placar branco",
+      "gancho": "76ers 93 x 110 Pistons",
+      "fato": "placar"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "11:00",
+      "formato": "story branco",
+      "gancho": "Maxey: 0 de 4 de três",
+      "fato": "pergunta"
+    },
+    {
+      "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "texto (Raio-X)",
-      "gancho": "76ers perde dois seguidos pela primeira vez na temporada",
-      "fato": "26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22 (Chris Hine, Inquirer; Noah Levick, NBC Sports Philadelphia)"
+      "formato": "Raio-X (capa azul, 3 números, lista, pergunta)",
+      "gancho": "Duas derrotas seguidas pela primeira vez",
+      "fato": "26 segunda chance, 23 contra-ataque, 17 bolas perdidas (Inquirer, NBC Sports Philadelphia)"
     },
     {
-      "canal": "x",
+      "canal": "x, instagram",
       "hora": "16:00",
-      "formato": "texto (From Brazil, inglês, @sixers)",
-      "gancho": "From Brazil: two losses in a row",
-      "fato": "18-7, primeiro no Leste; Magic sábado"
+      "formato": "cartaz amarelo From Brazil (@sixers)",
+      "gancho": "From Brazil: still 18-7",
+      "fato": "primeiro no Leste"
     },
     {
-      "canal": "x",
+      "canal": "tiktok",
+      "hora": "18:00",
+      "formato": "carrossel de 2 (número azul, pergunta branca)",
+      "gancho": "Brown perdeu 8 dos últimos 10",
+      "fato": "Chris Hine, Inquirer"
+    },
+    {
+      "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "texto (Neste dia)",
-      "gancho": "Neste dia, em 1982, Julius Erving fez 44",
-      "fato": "76ers 128 x 111 Pistons, 11/12/1982 (Basketball-Reference e Proballers)"
+      "formato": "reel (gancho amarelo, pop)",
+      "gancho": "Dr. J contra o Pistons",
+      "fato": "Neste dia 1982: 44 pontos, 128 x 111"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "20:30",
+      "formato": "story azul",
+      "gancho": "Sábado tem Magic",
+      "fato": "pergunta"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "reel (Você sabia?)",
+      "gancho": "Dr. J contra o Pistons",
+      "fato": "Neste dia 1982"
     }
   ],
   "fios": [
