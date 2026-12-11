@@ -643,6 +643,12 @@
       "titulo": "Chris Hine (Inquirer): 76ers 93 x 110 Pistons, primeira sequência de 2 derrotas",
       "data": "2026-12-11",
       "status": "publicado (Raio-X no X)"
+    },
+    {
+      "url": "https://inquirer.com/sixers/76ers-lebron-james-detroit-pistons-tyrese-maxey-joel-embiid-20261211.html",
+      "titulo": "Chris Hine (Inquirer): LeBron culpa a pausa de cinco dias; Nurse: 'nada de bom'",
+      "data": "2026-12-11",
+      "status": "publicado (radar 13h10, X)"
     }
   ],
   "curiosidades": [
@@ -2338,11 +2344,16 @@
       "fato": "Stories: Maxey 0 de 4 de três; sábado tem Magic",
       "canal": "instagram story",
       "data": "2026-12-11"
+    },
+    {
+      "fato": "LeBron: pausa de cinco dias longa demais (Hine, Inquirer)",
+      "canal": "x",
+      "data": "2026-12-11"
     }
   ],
   "rodadas": {
     "manha": "2026-12-11 08:10 feito: dia seguinte ao Pistons, sem jogo: placar no Instagram 8h30, story Maxey 11h, Raio-X 12h nas 3 redes, From Brazil 16h (X e Instagram, @sixers), Brown 8 de 10 18h (TikTok), reel Dr. J 1982 19h30 (X e Instagram) e 21h30 (TikTok), story Magic 20h30. O upload_asset do Buffer pede reconexão, mas a mídia pelo link direto funciona. Próximo jogo: 76ers x Magic, sábado 12/12, 21h30 de Brasília.",
-    "radar": "2026-12-11 12:52 em andamento",
+    "radar": "2026-12-11 12:56 feito: 1 pauta, citação do LeBron sobre a pausa (Hine, Inquirer) no X às 13h10. Instagram fora: feed com 4 posts e 2 stories já agendados.",
     "posjogo": "2026-12-11 01:15 tentativa 4: nada publicado. Placar 76ers 93 x 110 Pistons já estava no X (23h25); Instagram (feed e story) e TikTok continuam faltando: o upload_asset do Buffer falhou pedindo para reconectar o conector com mais permissões. A manhã cobre.",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2404,6 +2415,13 @@
       "formato": "reel (Você sabia?)",
       "gancho": "Dr. J contra o Pistons",
       "fato": "Neste dia 1982"
+    },
+    {
+      "canal": "x",
+      "hora": "13:10",
+      "formato": "cartaz direto branco",
+      "gancho": "LeBron culpou a pausa",
+      "fato": "citação LeBron, Hine/Inquirer"
     }
   ],
   "fios": [
