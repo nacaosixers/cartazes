@@ -155,6 +155,12 @@
       "data_jogo": "2026-12-02",
       "tiktok": "2026-12-03 12h (carrossel)",
       "carrossel": "2026-12-03 12h"
+    },
+    {
+      "jogo": "76ers 93 x 110 Pistons",
+      "data_jogo": "2026-12-10",
+      "carrossel": "2026-12-11 12h só no X, em texto (upload de imagem do Buffer travado)",
+      "tiktok": "não saiu (upload travado)"
     }
   ],
   "noticias": [
@@ -631,6 +637,12 @@
       "titulo": "Fox Sports (AP): prévia 76ers x Pistons, últimos 10 jogos",
       "data": "2026-12-10",
       "status": "publicado (comparativo e número)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-pistons-score-highlights-joel-embiid-tyrese-maxey-lebron-james-20261210.html",
+      "titulo": "Chris Hine (Inquirer): 76ers 93 x 110 Pistons, primeira sequência de 2 derrotas",
+      "data": "2026-12-11",
+      "status": "publicado (Raio-X no X)"
     }
   ],
   "curiosidades": [
@@ -741,6 +753,10 @@
     {
       "tema": "Você sabia? Iverson calouro, 5 jogos seguidos com 40+ (1997)",
       "data": "2026-12-09"
+    },
+    {
+      "tema": "Neste dia: Erving 44 pontos contra o Pistons (11/12/1982)",
+      "data": "2026-12-11"
     }
   ],
   "reels": [
@@ -2268,10 +2284,25 @@
       "fato": "Stories: Pistons sem Cade e quanto faz o Maxey",
       "canal": "instagram story",
       "data": "2026-12-10"
+    },
+    {
+      "fato": "Primeira vez na temporada com duas derrotas seguidas; Pistons 26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22",
+      "canal": "x",
+      "data": "2026-12-11"
+    },
+    {
+      "fato": "From Brazil: two losses in a row, still 18-7 and first in the East",
+      "canal": "x",
+      "data": "2026-12-11"
+    },
+    {
+      "fato": "Neste dia 1982: Erving 44 pts 11 reb, 76ers 128 x 111 Pistons",
+      "canal": "x",
+      "data": "2026-12-11"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-11 07:53 em andamento",
+    "manha": "2026-12-11 07:58 feito com falha: o upload_asset do Buffer pede reconexão do conector, então só saíram 3 posts de texto no X (Raio-X 12h, From Brazil 16h, Neste dia 1982 19h30). Instagram (feed e stories) e TikTok sem nada; placar do Pistons segue faltando no Instagram e no TikTok. Rodrigo avisado. Próximo jogo: 76ers x Magic, sábado 12/12, 21h30 de Brasília (Northeast Times, Inquirer).",
     "radar": "2026-12-10 17:58 feito: sem novidade desde o radar das 12h51 (relatório de lesões igual: Brown e Wade fora, Bona provável; escalação ainda não publicada)",
     "posjogo": "2026-12-11 01:15 tentativa 4: nada publicado. Placar 76ers 93 x 110 Pistons já estava no X (23h25); Instagram (feed e story) e TikTok continuam faltando: o upload_asset do Buffer falhou pedindo para reconectar o conector com mais permissões. A manhã cobre.",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2282,72 +2313,23 @@
     {
       "canal": "x",
       "hora": "12:00",
-      "formato": "prejogo amarelo",
-      "gancho": "Hoje tem 76ers x Pistons",
-      "fato": "18-6 x 14-8, Brown fora, Pistons sem Cade"
-    },
-    {
-      "canal": "instagram",
-      "hora": "12:00",
-      "formato": "carrossel de 4 (prejogo, manchete, comparativo azul, palpite)",
-      "gancho": "Hoje tem 76ers x Pistons",
-      "fato": "desfalques e Barlow (Inquirer)"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "12:00",
-      "formato": "carrossel de 4 (comparativo azul primeiro)",
-      "gancho": "Onde assistir 76ers hoje",
-      "fato": "pré-jogo"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "cartaz amarelo",
-      "gancho": "Sem Cade: sétimo jogo fora",
-      "fato": "Pistons desfalcado"
-    },
-    {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel de 2 (número azul, pergunta branca)",
-      "gancho": "16-4 contra times do Leste",
-      "fato": "Fox Sports (AP)"
+      "formato": "texto (Raio-X)",
+      "gancho": "76ers perde dois seguidos pela primeira vez na temporada",
+      "fato": "26 pontos em segunda chance, 23 de contra-ataque, garrafão 34 x 22 (Chris Hine, Inquirer; Noah Levick, NBC Sports Philadelphia)"
     },
     {
       "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca",
-      "gancho": "Barlow, o titular sem Brown",
-      "fato": "Gina Mizell, Inquirer, 9/12"
+      "hora": "16:00",
+      "formato": "texto (From Brazil, inglês, @sixers)",
+      "gancho": "From Brazil: two losses in a row",
+      "fato": "18-7, primeiro no Leste; Magic sábado"
     },
     {
       "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo azul",
-      "gancho": "O Pistons chega defendendo melhor",
-      "fato": "últimos 10 jogos, Fox Sports (AP)"
-    },
-    {
-      "canal": "x, instagram, tiktok",
-      "hora": "18:00",
-      "formato": "reel (gancho amarelo, arena)",
-      "gancho": "1 a 1, quem desempata?",
-      "fato": "série da temporada: 93 x 106 e 112 x 106 (30 de Brown)"
-    },
-    {
-      "canal": "x",
-      "hora": "20:00",
-      "formato": "texto (aquecimento)",
-      "gancho": "Falta 1 hora",
-      "fato": "palpite 76ers 112 x 104"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "20:00",
-      "formato": "cartaz azul",
-      "gancho": "Quanto faz o Maxey hoje?",
-      "fato": "pergunta"
+      "hora": "19:30",
+      "formato": "texto (Neste dia)",
+      "gancho": "Neste dia, em 1982, Julius Erving fez 44",
+      "fato": "76ers 128 x 111 Pistons, 11/12/1982 (Basketball-Reference e Proballers)"
     }
   ],
   "fios": [
@@ -2454,6 +2436,14 @@
       "fonte": "PhillyVoice (Cleaning The Glass)",
       "ultimo_post": "07/12 (story)",
       "proximo_marco": "só volta se Nurse mudar a rotação"
+    },
+    {
+      "fio": "Sequência de derrotas",
+      "valor": "2 seguidas (Hawks 4/12 e Pistons 10/12), a primeira da temporada",
+      "ate": "jogo de 10/12 (Pistons)",
+      "fonte": "Inquirer (Chris Hine) e NBC Sports Philadelphia (Noah Levick)",
+      "ultimo_post": "11/12 (Raio-X no X)",
+      "proximo_marco": "3 seguidas, ou a volta às vitórias contra o Magic"
     }
   ],
   "fila_pautas": [],
@@ -2630,6 +2620,10 @@
     {
       "tema": "no LeBron, no Embiid, no problem (Nuggets 119 x 103)",
       "data": "2026-12-04"
+    },
+    {
+      "tema": "duas derrotas seguidas, ainda 18-7 e primeiro no Leste; Magic sábado",
+      "data": "2026-12-11"
     }
   ],
   "seguidores": [
