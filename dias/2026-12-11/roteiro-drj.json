@@ -1,0 +1,5 @@
+{"cenas": [
+ {"papel": "amarelo", "kicker": "Neste dia, 1982", "linhas": [["Dr. J contra", "an", "azul", 220], ["o Pistons", "as", "vermelho", 240]]},
+ {"papel": "branco", "kicker": "11/12/1982", "numero": "44", "rotulo": "pontos de Julius Erving", "texto": "128 x 111 no Pistons."},
+ {"papel": "azul", "kicker": "Em 1983", "linhas": [["Campeão", "as", "amarelo", 260]], "texto": "Hoje você queria: A) Dr. J B) Iverson?"}
+], "cta": true, "trilha": true, "estilo": "pop", "semente": 1211}
