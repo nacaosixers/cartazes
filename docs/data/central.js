@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sexta, 11/12, às 08h10",
+ "atualizado": "sexta, 11/12, às 12h57",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "18 vitórias e 7 derrotas",
  "hoje": {
@@ -76,6 +76,16 @@ window.CENTRAL = {
     "arquivo": "story-magic.png",
     "obs": "Pergunta na arte: quem decide?",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/story-magic.png"
+   },
+   {
+    "tipo": "Direto da Filadélfia: LeBron e a pausa",
+    "status": "agendado",
+    "quando": "13h10 no X",
+    "img": "img/hoje/direto-lebron.png",
+    "arquivo": "direto-lebron.png",
+    "x": "LeBron James culpou a pausa pelo 93 x 110: \"Foi uma pausa longa demais, ainda mais quando você está no ritmo.\"",
+    "obs": "Chris Hine, Inquirer, 11/12. Fora do Instagram: o feed já tem 4 posts hoje e os 2 stories estão ocupados.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-11/direto-lebron.png"
    },
    {
     "tipo": "Buffer: reconectar o conector",
