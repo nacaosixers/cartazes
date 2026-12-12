@@ -1,0 +1,5 @@
+{"cenas": [
+ {"papel": "azul", "kicker": "76ers x Magic", "linhas": [["Perdia por 17", "as", "amarelo", 260], ["e virou", "an", "creme", 240]]},
+ {"papel": "branco", "kicker": "18 de novembro, em Orlando", "linhas": [["Magic 116 x 121 76ers", "as", "azul", 170], ["sem Maxey e sem Brown", "an", "vermelho", 150]]},
+ {"papel": "amarelo", "kicker": "VJ Edgecombe", "numero": "24", "rotulo": "pontos, 13 no último quarto", "texto": "Hoje: A) 76ers B) Magic"}
+], "cta": true, "trilha": true, "estilo": "drumline", "semente": 1212}
