@@ -649,6 +649,24 @@
       "titulo": "Chris Hine (Inquirer): LeBron culpa a pausa de cinco dias; Nurse: 'nada de bom'",
       "data": "2026-12-11",
       "status": "publicado (radar 13h10, X)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/tyrese-maxey-sixers-shooting-slump-pistons-20261211.html",
+      "titulo": "Gina Mizell (Inquirer): Maxey em má fase, 11 de 36 e 0 de 10 de três; quer voltar a ser agressivo",
+      "data": "2026-12-12",
+      "status": "publicado (manhã: Na Filadélfia)"
+    },
+    {
+      "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-jaylen-brown-ruled-out-for-saturday-543174/",
+      "titulo": "RotoWire via Kyle Neubeck (AllPHLY): Brown fora no sábado, próxima chance segunda em Orlando",
+      "data": "2026-12-12",
+      "status": "publicado (pré-jogo)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/philadelphia-76ers-injury-nick-nurse-215756964.html",
+      "titulo": "J'Mar Smith (Roundtable/Yahoo): Nurse espera liberação de Brown logo",
+      "data": "2026-12-12",
+      "status": "apoio"
     }
   ],
   "curiosidades": [
@@ -763,6 +781,10 @@
     {
       "tema": "Neste dia: Erving 44 pontos contra o Pistons (11/12/1982)",
       "data": "2026-12-11"
+    },
+    {
+      "tema": "História: Iverson 10 roubos contra o Magic, playoff de 1999",
+      "data": "2026-12-12"
     }
   ],
   "reels": [
@@ -909,6 +931,10 @@
     {
       "tema": "Neste dia: Dr. J 44 contra o Pistons (1982)",
       "data": "2026-12-11"
+    },
+    {
+      "tema": "Perdia por 17 e virou (Magic 116 x 121 76ers, 18/11)",
+      "data": "2026-12-12"
     }
   ],
   "prejogos": [
@@ -965,6 +991,11 @@
     {
       "jogo": "76ers x Pistons",
       "data": "2026-12-10",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "76ers x Magic",
+      "data": "2026-12-12",
       "publicado": "X, Instagram e TikTok 12h"
     }
   ],
@@ -1386,6 +1417,16 @@
       "formato": "Reel",
       "tema": "Você sabia? Dr. J 44 contra o Pistons (1982)",
       "data": "2026-12-11"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Magic (comparativo em casa e fora, prejogo, Maxey, palpite)",
+      "data": "2026-12-12"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Perdia por 17 e virou (Magic)",
+      "data": "2026-12-12"
     }
   ],
   "agendas": [
@@ -1597,6 +1638,11 @@
       "estilo": "pop",
       "video": "reel-drj.mp4",
       "data": "2026-12-11"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-virada.mp4",
+      "data": "2026-12-12"
     }
   ],
   "fatos": [
@@ -2349,10 +2395,40 @@
       "fato": "LeBron: pausa de cinco dias longa demais (Hine, Inquirer)",
       "canal": "x",
       "data": "2026-12-11"
+    },
+    {
+      "fato": "Pré-jogo Magic: 18-7 x 11-11, Brown fora (sétimo seguido, RotoWire/Neubeck), Magic sem Banchero",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-12"
+    },
+    {
+      "fato": "Magic 10-4 fora (mais vitórias fora no Leste) e 1-7 em casa; 76ers 10-4 em casa (NBA.com, Northeast Times, Roundtable/Yahoo)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-12"
+    },
+    {
+      "fato": "Na Filadélfia: Maxey 11 de 36 e 0 de 10 de três nos dois últimos jogos, promete voltar a atacar (Gina Mizell, Inquirer, 11/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-12"
+    },
+    {
+      "fato": "História: Iverson 33 pontos e 10 roubos (recorde de playoff) no jogo 3 de 1999, 76ers 97 x 85; série 3 a 1 (SI Vault, NBC Sports Philadelphia, statmuse)",
+      "canal": "x, instagram",
+      "data": "2026-12-12"
+    },
+    {
+      "fato": "Último duelo: virada de 17, Magic 116 x 121 76ers (18/11), Edgecombe 24 (13 no último quarto), sem Maxey e Brown (NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-12"
+    },
+    {
+      "fato": "Stories: Brown fora de novo; quem decide hoje",
+      "canal": "instagram story",
+      "data": "2026-12-12"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-12 07:52 em andamento",
+    "manha": "2026-12-12 07:59 feito: dia de jogo (76ers x Magic, 21h30 de Brasília), sem jogo ontem. 13 posts agendados: pré-jogo 12h (X; carrossel no Instagram e TikTok com em casa e fora, Maxey e palpite), story Brown 13h30, Iverson 1999 14h (X) e 15h (Instagram), Maxey 15h30 e comparativo 16h30 (X), reel da virada de 17 às 18h nas 3 redes, aquecimento e story 20h30. Mídia pelo link direto. O story de 11/12 20h30 (sábado tem Magic) deu erro no Buffer e não saiu.",
     "radar": "2026-12-11 17:58 feito: nada novo desde as 12h51 (sem jogo hoje; Magic amanhã). Nenhum post.",
     "posjogo": "2026-12-11 01:15 tentativa 4: nada publicado. Placar 76ers 93 x 110 Pistons já estava no X (23h25); Instagram (feed e story) e TikTok continuam faltando: o upload_asset do Buffer falhou pedindo para reconectar o conector com mais permissões. A manhã cobre.",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2361,67 +2437,74 @@
   },
   "plano": [
     {
-      "canal": "instagram",
-      "hora": "08:30",
-      "formato": "cartaz placar branco",
-      "gancho": "76ers 93 x 110 Pistons",
-      "fato": "placar"
+      "canal": "x",
+      "hora": "12:00",
+      "formato": "cartaz prejogo amarelo",
+      "gancho": "Hoje tem 76ers x Magic",
+      "fato": "18-7 x 11-11, Brown fora, Magic sem Banchero"
+    },
+    {
+      "canal": "instagram, tiktok",
+      "hora": "12:00",
+      "formato": "carrossel (comparativo azul, prejogo, manchete Maxey, palpite)",
+      "gancho": "O Magic ganha mais fora do que em casa",
+      "fato": "Magic 10-4 fora e 1-7 em casa"
     },
     {
       "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "story branco",
-      "gancho": "Maxey: 0 de 4 de três",
-      "fato": "pergunta"
+      "hora": "13:30",
+      "formato": "story azul",
+      "gancho": "Brown fora de novo",
+      "fato": "sétimo jogo seguido, pergunta"
+    },
+    {
+      "canal": "x",
+      "hora": "14:00",
+      "formato": "2 imagens (capa amarela, número azul)",
+      "gancho": "76ers x Magic também tem história",
+      "fato": "Iverson 10 roubos e 33 pontos, jogo 3 de 1999"
+    },
+    {
+      "canal": "instagram",
+      "hora": "15:00",
+      "formato": "carrossel (capa amarela, número azul, pergunta)",
+      "gancho": "Iverson roubou 10 bolas do Magic",
+      "fato": "playoff de 1999, 3 a 1"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca",
+      "gancho": "Maxey 11 de 36 nos dois últimos jogos",
+      "fato": "Gina Mizell, Inquirer"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo azul",
+      "gancho": "O Magic é o visitante que assusta",
+      "fato": "10-4 fora, 1-7 em casa"
     },
     {
       "canal": "x, instagram, tiktok",
-      "hora": "12:00",
-      "formato": "Raio-X (capa azul, 3 números, lista, pergunta)",
-      "gancho": "Duas derrotas seguidas pela primeira vez",
-      "fato": "26 segunda chance, 23 contra-ataque, 17 bolas perdidas (Inquirer, NBC Sports Philadelphia)"
-    },
-    {
-      "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "cartaz amarelo From Brazil (@sixers)",
-      "gancho": "From Brazil: still 18-7",
-      "fato": "primeiro no Leste"
-    },
-    {
-      "canal": "tiktok",
       "hora": "18:00",
-      "formato": "carrossel de 2 (número azul, pergunta branca)",
-      "gancho": "Brown perdeu 8 dos últimos 10",
-      "fato": "Chris Hine, Inquirer"
+      "formato": "reel (gancho azul, drumline)",
+      "gancho": "Perdia por 17 e virou",
+      "fato": "Magic 116 x 121 76ers em 18/11, Edgecombe 24"
     },
     {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel (gancho amarelo, pop)",
-      "gancho": "Dr. J contra o Pistons",
-      "fato": "Neste dia 1982: 44 pontos, 128 x 111"
+      "canal": "x",
+      "hora": "20:30",
+      "formato": "texto (aquecimento)",
+      "gancho": "Falta 1 hora",
+      "fato": "palpite 115 x 107"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
-      "formato": "story azul",
-      "gancho": "Sábado tem Magic",
+      "formato": "story amarelo",
+      "gancho": "Quem decide hoje?",
       "fato": "pergunta"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "reel (Você sabia?)",
-      "gancho": "Dr. J contra o Pistons",
-      "fato": "Neste dia 1982"
-    },
-    {
-      "canal": "x",
-      "hora": "13:10",
-      "formato": "cartaz direto branco",
-      "gancho": "LeBron culpou a pausa",
-      "fato": "citação LeBron, Hine/Inquirer"
     }
   ],
   "fios": [
@@ -2698,6 +2781,13 @@
       "inicio": "21:00",
       "comentarios": true,
       "obs": "jogo extra de quem caiu na Copa; fontes: PhillyVoice (Aaronson, 5/12), teamcalendar e sportscalendar (19h ET). A conversa marca o ao vivo."
+    },
+    {
+      "jogo": "76ers x Magic",
+      "data": "2026-12-12",
+      "inicio": "21:30",
+      "comentarios": true,
+      "obs": "7:30 p.m. ET (NBA.com Magic, hoopsnightly). A conversa ou a rodada do ao vivo marca."
     }
   ],
   "from_brazil": [
