@@ -1,0 +1,64 @@
+{
+ "cenas": [
+  {
+   "papel": "amarelo",
+   "kicker": "Você sabia?",
+   "linhas": [
+    [
+     "Quem foi o primeiro",
+     "an",
+     "azul",
+     180
+    ],
+    [
+     "melhor reserva",
+     "as",
+     "vermelho",
+     230
+    ],
+    [
+     "da NBA?",
+     "an",
+     "azul",
+     200
+    ]
+   ]
+  },
+  {
+   "papel": "branco",
+   "kicker": "1983",
+   "linhas": [
+    [
+     "Bobby Jones",
+     "as",
+     "vermelho",
+     250
+    ],
+    [
+     "76ers",
+     "an",
+     "azul",
+     200
+    ]
+   ],
+   "texto": "Primeiro Sexto Homem da NBA. Campeão."
+  },
+  {
+   "papel": "azul",
+   "kicker": "Melhor reserva do 76ers",
+   "linhas": [
+    [
+     "E hoje?",
+     "an",
+     "creme",
+     220
+    ]
+   ],
+   "texto": "A) Caldwell-Pope B) Simons C) Bona"
+  }
+ ],
+ "cta": true,
+ "trilha": true,
+ "estilo": "lofi",
+ "semente": 1213
+}
