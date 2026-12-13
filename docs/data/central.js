@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 13/12, às 12h55",
+ "atualizado": "domingo, 13/12, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 8 derrotas",
  "hoje": {
@@ -70,6 +70,17 @@ window.CENTRAL = {
     "x": "Embiid depois da terceira derrota seguida do 76ers: \"Não dá para esperar os machucados voltarem para salvar a gente.\" Para Nurse, só o próprio time sai dessa fase.",
     "obs": "Radar das 12h51. Fonte: Adam Aaronson (PhillyVoice, 13/12). Só no X: o feed do Instagram (4 posts) e os 2 stories do dia já estão cheios. Barlow: avaliação de hoje ainda sem notícia.",
     "link": "https://www.phillyvoice.com/sixers-vs-magic-76ers-news-analysis-nick-nurse-lebron-james-tyrese-maxey-joel-embiid-nba-scores-rumors/",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Na Filadélfia: LeBron tinha previsto as três derrotas",
+    "status": "agendado",
+    "quando": "18h15 no X",
+    "img": "img/hoje/1312-radar-lebron.png",
+    "arquivo": "radar-lebron.png",
+    "x": "LeBron previu esta fase em setembro, no podcast Mind the Game: \"Espero que a gente perca três jogos seguidos\", para o 76ers descobrir quem arremessa e quem decide.",
+    "obs": "Radar das 17h51. Fontes: Lexie Linderman (Inquirer, 25/09) e Prit Chauhan (EssentiallySports, 13/12), que mostra a fala voltando a circular. Só no X: Instagram cheio. Barlow: resultado da avaliação de hoje ainda não publicado.",
+    "link": "https://www.inquirer.com/sixers/sixers-lebron-james-tyrese-maxey-mind-the-game-podcast-20260925.html",
     "linkTexto": "Ler a matéria"
    },
    {
