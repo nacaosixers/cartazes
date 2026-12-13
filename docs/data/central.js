@@ -1,79 +1,139 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 12/12, às 08h05",
- "motor": {"ligado": true, "texto": "Ligado. Última rodada: manhã, 7h51."},
- "campanha": "18 vitórias e 7 derrotas",
+ "atualizado": "domingo, 13/12, às 08h10",
+ "motor": {
+  "ligado": true,
+  "texto": "Ligado. Última rodada: manhã, 7h51."
+ },
+ "campanha": "18 vitórias e 8 derrotas",
  "hoje": {
-  "data": "Sábado, 12/12",
-  "resumo": "Dia de jogo: 76ers x Magic, 21h30 de Brasília. O 76ers tenta parar a primeira sequência de duas derrotas contra o melhor visitante do Leste (10-4 fora, 1-7 em casa). Brown fora de novo.",
+  "data": "Domingo, 13/12",
+  "resumo": "Dia seguinte ao 100 x 118 para o Magic, a terceira derrota seguida. Sem jogo hoje; segunda tem revanche em Orlando, 21h de Brasília. Barlow saiu com dor no joelho e passa por avaliação hoje.",
   "itens": [
-   {"tipo": "Pré-jogo do Magic", "status": "agendado", "quando": "12h no X (cartaz), no Instagram (carrossel de 4) e no TikTok (carrossel de 4)", "img": "img/hoje/comparativo-magic.png", "arquivo": "comparativo-magic.png",
-    "x": "Hoje tem 76ers x Magic, 21h30 de Brasília, na Filadélfia, no NBA League Pass. Brown fora de novo; o Magic (11-11) sem Paolo Banchero.",
-    "ig": "O Magic ganha mais longe de casa do que em Orlando: 10-4 fora e 1-7 em casa. Seu palpite: quanto termina?",
-    "obs": "O carrossel abre com o gráfico em casa e fora (azul), porque o último post do feed teve capa amarela. Fontes: NBA.com (Magic), Northeast Times, Roundtable/Yahoo e RotoWire (via Kyle Neubeck).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/prejogo-magic.png"},
-   {"tipo": "Story: Brown fora de novo", "status": "agendado", "quando": "13h30 no Instagram", "img": "img/hoje/story-brown-base.png", "arquivo": "story-brown.png", "obs": "Pergunta na arte: volta segunda, em Orlando?", "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/story-brown.png"},
-   {"tipo": "História: Iverson e os 10 roubos contra o Magic (1999)", "status": "agendado", "quando": "14h no X (2 imagens), 15h no Instagram (carrossel de 3)", "img": "img/hoje/numero-iverson.png", "arquivo": "numero-iverson.png",
-    "x": "76ers x Magic também tem história: no playoff de 1999, Allen Iverson roubou 10 bolas no jogo 3, recorde dos playoffs da NBA, e fez 33 pontos no 97 x 85.",
-    "obs": "Duas fontes: SI Vault (1999) e NBC Sports Philadelphia; placar no statmuse. Pergunta: você viu o Iverson jogar?",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/numero-iverson.png"},
-   {"tipo": "Na Filadélfia: Maxey 0 de 10 de três", "status": "agendado", "quando": "15h30 no X (e dentro do carrossel das 12h)", "img": "img/hoje/manchete-maxey.png", "arquivo": "manchete-maxey.png",
-    "x": "Tyrese Maxey acertou 11 de 36 arremessos nos dois últimos jogos, e nenhuma das 10 bolas de três.",
-    "obs": "Gina Mizell, Inquirer, 11/12: Maxey admitiu que andou longe da bola e promete voltar a atacar a cesta.",
-    "link": "https://www.inquirer.com/sixers/tyrese-maxey-sixers-shooting-slump-pistons-20261211.html", "linkTexto": "Ler a matéria"},
-   {"tipo": "Em casa e fora (comparativo)", "status": "agendado", "quando": "16h30 no X", "img": "img/hoje/comparativo-magic.png", "arquivo": "comparativo-magic.png",
-    "x": "O Magic é o visitante que assusta: 10 vitórias fora de casa, o máximo no Leste, e só 4 derrotas. Em Orlando, venceu 1 de 8.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/comparativo-magic.png"},
-   {"tipo": "Reel: perdia por 17 e virou", "status": "agendado", "quando": "18h no X, no Instagram (Reel) e no TikTok", "img": "img/hoje/reel-virada.png", "arquivo": "reel-virada.mp4",
-    "obs": "O último duelo: Magic 116 x 121 76ers, 18/11, sem Maxey e Brown; Edgecombe 24, 13 no último quarto (NBA.com). Trilha drumline, gancho azul, 13,5 s.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/reel-virada.mp4", "linkTexto": "Ver o vídeo"},
-   {"tipo": "Aquecimento no X e story: quem decide hoje?", "status": "agendado", "quando": "20h30 no X (texto) e no Instagram (story)", "img": "img/hoje/story-decide-base.png", "arquivo": "story-decide.png",
-    "x": "Falta 1 hora: 76ers x Magic, 21h30 de Brasília. Palpite da Nação (opinião): 76ers 115 x 107. Comentários ao vivo aqui.",
-    "obs": "O ao vivo e o placar logo depois do jogo ficam com a sessão do jogo (aovivo.md).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/story-decide.png"},
-   {"tipo": "Promoção paga no TikTok (opcional)", "status": "promover", "quando": "hoje, entre 18h e 20h", "img": "img/hoje/numero-brown.png", "arquivo": "numero-brown.png",
-    "obs": "Os posts já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: carrossel Brown perdeu 8 dos últimos 10 (11/12) e o reel da virada de 17, depois que sair às 18h. Por quê: o carrossel do Brown segurou 2,4 s em média, o maior das últimas 48 horas fora de jogo; o vídeo do Dr. J ficou em 1,05 s e não entra. Sem vitrine novo desde terça.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-12/reel-virada.mp4", "linkTexto": "Ver o vídeo"},
-   {"tipo": "Story de ontem não saiu", "status": "manual", "quando": "quando der",
-    "obs": "O story de 11/12 às 20h30 (sábado tem Magic) ficou com erro desconhecido no Buffer e não foi publicado. Não precisa fazer nada: a pergunta voltou no story de hoje às 20h30. Se quiser, apague o post com erro no app do Buffer."},
-   {"tipo": "Buffer: reconectar o conector", "status": "manual", "quando": "quando der",
-    "obs": "O upload_asset do Buffer pede permissão nova (reconectar o Buffer nas configurações de conectores do Claude). Hoje não atrapalhou: tudo foi agendado com o link direto das imagens e do vídeo."},
-   {"tipo": "Seguidores", "status": "manual", "quando": "quando der", "obs": "Manda os prints dos 3 perfis para eu medir a semana (o último registro é de 20/11)."}
+   {
+    "tipo": "Notícia: Barlow saiu com dor no joelho",
+    "status": "agendado",
+    "quando": "9h30 no X e 9h45 no Instagram (story com pergunta)",
+    "img": "img/hoje/1312-manchete-barlow.png",
+    "arquivo": "manchete-barlow.png",
+    "x": "Dominick Barlow saiu do 76ers x Magic com dor no joelho direito, no começo do 3º quarto, e não voltou. Foi lesão sem contato, segundo Derek Bodner. Nick Nurse disse que ele passa por nova avaliação neste domingo (Gina Mizell, Inquirer).",
+    "obs": "Fontes: Gina Mizell (Inquirer) e Derek Bodner via NBC Sports/Rotoworld. O radar confere a avaliação de hoje.",
+    "link": "https://www.inquirer.com/sixers/sixers-dominick-barlow-injury-magic-knee-back-20261212.html",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Agenda até 30/12",
+    "status": "agendado",
+    "quando": "11h no X e no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/1312-agenda.png",
+    "arquivo": "agenda.png",
+    "obs": "7 jogos: Magic (segunda), Mavericks, Hornets, Rockets, Lakers no Natal, Clippers e Kings (0h de quarta, 30/12). Fonte: agenda do 76ers na NBA.com.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-13/agenda.png"
+   },
+   {
+    "tipo": "Raio-X do 100 x 118 Magic",
+    "status": "agendado",
+    "quando": "12h no X (4 imagens) e no TikTok (carrossel), 12h30 no Instagram (6 fotos)",
+    "img": "img/hoje/1312-capa-raiox.png",
+    "arquivo": "capa-raiox.png",
+    "x": "Raio-X do 76ers 100 x 118 Magic: 49 x 38 nos rebotes, 46 x 26 no banco e Maxey 0 de 15 de três nos últimos três jogos.",
+    "obs": "Box score (Vavel, NerdSports, Wise Voter) e Inquirer (Gabriela Carroll): Maxey sem bola de três desde 2/12; 15 a 2 no começo. Capa amarela.",
+    "link": "https://www.inquirer.com/sixers/sixers-magic-tyrese-maxey-joel-embiid-lebron-james-20261212.html",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Número do dia: +4 de saldo",
+    "status": "agendado",
+    "quando": "16h no X e no Instagram (carrossel com pergunta), 18h no TikTok",
+    "img": "img/hoje/1312-numero-saldo.png",
+    "arquivo": "numero-saldo.png",
+    "x": "O 76ers lidera o Leste com 18-8, mas fez só 4 pontos a mais do que sofreu na temporada: 2.903 a 2.899.",
+    "obs": "ESPN (classificação: 111,7 x 111,5 por jogo) e Stats Crew (totais até o 25º jogo) mais o 100 x 118. Celtics +8,6 por jogo.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-13/numero-saldo.png"
+   },
+   {
+    "tipo": "Reel: Você sabia? Bobby Jones",
+    "status": "agendado",
+    "quando": "19h30 no X e no Instagram (Reel), 21h30 no TikTok",
+    "img": "img/hoje/1312-reel-reserva.png",
+    "arquivo": "reel-reserva.mp4",
+    "obs": "O primeiro Sexto Homem da NBA (1983) era do 76ers e foi campeão no mesmo ano. Fontes: NBA.com (perfil do ex-jogador) e Wikipedia. Trilha lofi, gancho amarelo, 12,7 s. Pergunta: quem é o melhor reserva do 76ers hoje?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-13/reel-reserva.mp4",
+    "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Story: revanche em Orlando",
+    "status": "agendado",
+    "quando": "20h15 no Instagram",
+    "img": "img/hoje/1312-story-revanche-base.png",
+    "arquivo": "story-revanche.png",
+    "obs": "Pergunta na arte: quanto termina? Saiu às 20h15, não às 20h30: os stories das 20h30 de 11/12 e 12/12 deram erro desconhecido no Buffer.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-13/story-revanche.png"
+   },
+   {
+    "tipo": "Stories com erro no Buffer",
+    "status": "manual",
+    "quando": "quando der",
+    "obs": "Os stories de 11/12 e 12/12 às 20h30 ficaram com erro desconhecido no Buffer e não saíram. Não precisa refazer; se quiser, apague os dois posts com erro no app do Buffer."
+   },
+   {
+    "tipo": "Seguidores",
+    "status": "manual",
+    "quando": "quando der",
+    "obs": "Manda os prints dos 3 perfis para eu medir a semana (o último registro é de 20/11)."
+   }
   ]
  },
- "cola": {
-  "jogo": "76ers x Magic",
-  "quando": "Sábado, 12/12, 21h30 de Brasília, na Filadélfia",
-  "onde": "NBA League Pass",
-  "pontos": [
-   "76ers 18-7, primeiro do Leste, 10-4 em casa; vem de duas derrotas seguidas pela primeira vez na temporada (Hawks na Copa e 93 x 110 Pistons).",
-   "Magic 11-11: 10-4 fora de casa, o máximo do Leste, e 1-7 em Orlando. Perdeu a última, 101 x 106 para o Bulls, com 18 bolas perdidas.",
-   "Desfalques: Jaylen Brown fora (sétimo jogo seguido); Dean Wade era dúvida (coxa). Magic sem Paolo Banchero, Jonathan Isaac e Noah Penda.",
-   "Maxey: 11 de 36 e 0 de 10 de três nos dois últimos jogos. Nurse quer ele no ataque o tempo todo, menos longe da bola (Inquirer).",
-   "Último duelo, 18/11 em Orlando: 76ers 121 x 116 de virada (perdia por 17), sem Maxey e Brown; Embiid 26, Edgecombe 24, LeBron 22. Do lado do Magic, Franz Wagner é a referência (21 contra o Bulls). Segunda tem revanche em Orlando."
-  ],
-  "roteiro": [
-   "Primeiro quarto: o Maxey começou atacando a cesta? Conte os arremessos dele e as bolas de três.",
-   "Intervalo: bolas perdidas e rebote de ataque, os dois problemas do jogo do Pistons (17 perdidas, 26 pontos de segunda chance contra).",
-   "Terceiro quarto: Franz Wagner e Kevin Porter Jr. (24 contra o Bulls) estão decidindo para o Magic?",
-   "Fim: se o jogo estiver apertado nos 5 minutos finais, lembre o 13-1 no clutch."
-  ],
-  "fontes": [
-   {"t": "Inquirer (Gina Mizell)", "u": "https://www.inquirer.com/sixers/tyrese-maxey-sixers-shooting-slump-pistons-20261211.html"},
-   {"t": "NBA.com Magic x Bulls", "u": "https://nba.com/magic/news/orlando-magic-come-up-short-against-chicago-bulls-20261210"},
-   {"t": "Northeast Times", "u": "https://northeasttimes.com/2026/12/11/sixers-fall-to-pistons-110-93-injury-report-magic-brown-december-11-2026/"},
-   {"t": "RotoWire (Brown fora)", "u": "https://www.cbssports.com/fantasy/basketball/news/76ers-jaylen-brown-ruled-out-for-saturday-543174/"},
-   {"t": "NBA.com (virada em Orlando)", "u": "https://www.nba.com/sixers/news/shorthanded-sixers-earn-17-point-comeback-win-in-orlando"}
-  ]
- },
+ "cola": null,
  "jogos": [
-  {"d": "SÁB 12/12", "j": "76ers x Magic", "h": "21h30", "o": "NBA League Pass"},
-  {"d": "SEG 14/12", "j": "Magic x 76ers", "h": "21h", "o": "NBA League Pass"},
-  {"d": "QUI 17/12", "j": "76ers x Mavericks", "h": "21h", "o": "NBA League Pass"},
-  {"d": "SEG 21/12", "j": "Hornets x 76ers", "h": "21h", "o": "NBA League Pass"},
-  {"d": "QUA 23/12", "j": "76ers x Rockets", "h": "21h30", "o": "NBA League Pass"},
-  {"d": "SEX 25/12", "j": "Lakers x 76ers", "h": "19h", "o": "Natal, NBA League Pass"},
-  {"d": "DOM 27/12", "j": "Clippers x 76ers", "h": "23h", "o": "NBA League Pass"}
+  {
+   "d": "SEG 14/12",
+   "j": "Magic x 76ers",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "QUI 17/12",
+   "j": "76ers x Mavericks",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEG 21/12",
+   "j": "Hornets x 76ers",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "QUA 23/12",
+   "j": "76ers x Rockets",
+   "h": "21h30",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEX 25/12",
+   "j": "Lakers x 76ers",
+   "h": "19h",
+   "o": "Natal, NBA League Pass"
+  },
+  {
+   "d": "DOM 27/12",
+   "j": "Clippers x 76ers",
+   "h": "23h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "QUA 30/12",
+   "j": "Kings x 76ers",
+   "h": "0h",
+   "o": "virada de terça para quarta, NBA League Pass"
+  },
+  {
+   "d": "QUA 30/12",
+   "j": "Suns x 76ers",
+   "h": "23h",
+   "o": "NBA League Pass"
+  }
  ],
  "semana": {
   "titulo": "Semana de 30/11 a 06/12",

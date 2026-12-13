@@ -167,39 +167,15 @@
       "data_jogo": "2026-12-10",
       "carrossel": "2026-12-11 12h (X 4 imagens, Instagram 6)",
       "tiktok": "2026-12-11 12h (carrossel)"
+    },
+    {
+      "jogo": "76ers 100 x 118 Magic",
+      "data_jogo": "2026-12-12",
+      "carrossel": "2026-12-13 12h (X 4 imagens), 12h30 (Instagram 6)",
+      "tiktok": "2026-12-13 12h (carrossel)"
     }
   ],
   "noticias": [
-    {
-      "url": "https://nesn.com/boston-celtics/news/celtics-familiar-tune-not-so-subtle-message-76ers/ff711c4f6b0de7b91fd5d5a4",
-      "titulo": "Why Can't We Be Friends? no treino do Celtics",
-      "data": "2026-11-10",
-      "status": "publicado"
-    },
-    {
-      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-paul-george-middle-finger-36-points-celtics/766206/",
-      "titulo": "Paul George: gesto para torcedor e frase de Maxey",
-      "data": "2026-11-11",
-      "status": "publicado"
-    },
-    {
-      "url": "https://sports.yahoo.com/articles/joel-embiid-addresses-injury-shooting-174030268.html",
-      "titulo": "Embiid: torção no tornozelo, estou bem; arremesso é trabalho em andamento",
-      "data": "2026-11-11",
-      "status": "publicado"
-    },
-    {
-      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-report-lebron-james-joel-embiid-sixers-vs-raptors/766323/",
-      "titulo": "Embiid e LeBron dúvida contra o Raptors (relatório de lesões)",
-      "data": "2026-11-12",
-      "status": "agendado"
-    },
-    {
-      "url": "https://ca.sports.yahoo.com/news/joel-embiid-questionable-for-76ers-matchup-vs-raptors-with-foot-condition-lebron-james-sitting-out-due-to-back-management-193648795.html",
-      "titulo": "LeBron fora contra o Raptors; Embiid segue dúvida (\"Não faço ideia\")",
-      "data": "2026-11-12",
-      "status": "agendado"
-    },
     {
       "url": "https://www.phillyvoice.com/sixers-raptors-76ers-news-analysis-box-score-joel-embiid-tyrese-maxey-jaylen-brown-lebron-james-vj-edgecombe/",
       "titulo": "Embiid: não tenho sido agressivo; susto no joelho",
@@ -673,13 +649,33 @@
       "titulo": "J'Mar Smith (Roundtable/Yahoo): Nurse espera liberação de Brown logo",
       "data": "2026-12-12",
       "status": "apoio"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-dominick-barlow-injury-magic-knee-back-20261212.html",
+      "titulo": "Gina Mizell (Inquirer): Barlow sai com aparente lesão no joelho direito",
+      "data": "2026-12-13",
+      "status": "publicado (X 9h30 e story)"
+    },
+    {
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/dominick-barlow-knee-to-be-evaluated-sunday",
+      "titulo": "Rotoworld via Derek Bodner: lesão sem contato; Nurse diz que Barlow será avaliado no domingo",
+      "data": "2026-12-13",
+      "status": "publicado (X 9h30)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-magic-tyrese-maxey-joel-embiid-lebron-james-20261212.html",
+      "titulo": "Gabriela Carroll (Inquirer): 100 x 118, 15 a 2 no começo, Maxey sem bola de três desde 2/12, primeira sequência de 3 derrotas",
+      "data": "2026-12-13",
+      "status": "publicado (Raio-X)"
+    },
+    {
+      "url": "https://www.talkbasket.net/233795-nick-nurse-calls-out-76ers-biggest-issue-hard-to-watch",
+      "titulo": "TalkBasket: Nurse 'foi difícil de assistir' (sem repórter nomeado)",
+      "data": "2026-12-13",
+      "status": "sem uso (conferir em veículo com repórter)"
     }
   ],
   "curiosidades": [
-    {
-      "tema": "Número do dia: Maxey 26,7 pontos por jogo",
-      "data": "2026-11-12"
-    },
     {
       "tema": "Número do dia: Edgecombe 38,8% de três",
       "data": "2026-11-13"
@@ -791,17 +787,13 @@
     {
       "tema": "História: Iverson 10 roubos contra o Magic, playoff de 1999",
       "data": "2026-12-12"
+    },
+    {
+      "tema": "Você sabia? Bobby Jones, primeiro Sexto Homem da NBA (1983), campeão, camisa 24 aposentada",
+      "data": "2026-12-13"
     }
   ],
   "reels": [
-    {
-      "tema": "Raio-X 76ers x Celtics",
-      "data": "2026-11-11"
-    },
-    {
-      "tema": "Contagem 76ers x Raptors",
-      "data": "2026-11-12"
-    },
     {
       "tema": "Raio-X 76ers x Raptors",
       "data": "2026-11-13"
@@ -941,13 +933,13 @@
     {
       "tema": "Perdia por 17 e virou (Magic 116 x 121 76ers, 18/11)",
       "data": "2026-12-12"
+    },
+    {
+      "tema": "Você sabia? O primeiro melhor reserva da NBA (Bobby Jones, 1983)",
+      "data": "2026-12-13"
     }
   ],
   "prejogos": [
-    {
-      "jogo": "76ers x Raptors",
-      "data": "2026-11-12"
-    },
     {
       "jogo": "76ers x Pacers",
       "data": "2026-11-15"
@@ -1433,6 +1425,21 @@
       "formato": "Reel",
       "tema": "Perdia por 17 e virou (Magic)",
       "data": "2026-12-12"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Magic (3 números)",
+      "data": "2026-12-13"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Saldo +4 do líder do Leste",
+      "data": "2026-12-13"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Você sabia? Bobby Jones, primeiro Sexto Homem",
+      "data": "2026-12-13"
     }
   ],
   "agendas": [
@@ -1447,6 +1454,10 @@
     {
       "periodo": "10/12 a 25/12",
       "data": "2026-12-06"
+    },
+    {
+      "periodo": "14/12 a 30/12",
+      "data": "2026-12-13"
     }
   ],
   "trilhas": [
@@ -1649,6 +1660,11 @@
       "estilo": "drumline",
       "video": "reel-virada.mp4",
       "data": "2026-12-12"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-reserva.mp4",
+      "data": "2026-12-13"
     }
   ],
   "fatos": [
@@ -2431,10 +2447,40 @@
       "fato": "Stories: Brown fora de novo; quem decide hoje",
       "canal": "instagram story",
       "data": "2026-12-12"
+    },
+    {
+      "fato": "Barlow saiu com dor no joelho direito, avaliação no domingo (Mizell, Bodner)",
+      "canal": "x, instagram story",
+      "data": "2026-12-13"
+    },
+    {
+      "fato": "Agenda 14/12 a 30/12",
+      "canal": "x, instagram",
+      "data": "2026-12-13"
+    },
+    {
+      "fato": "Raio-X Magic: rebotes 49 x 38, banco 46 x 26, Maxey 0 de 15 de três em 3 jogos",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-13"
+    },
+    {
+      "fato": "Saldo +4 em 26 jogos (2.903 x 2.899), líder do Leste 18-8; Celtics +8,6 por jogo (ESPN, Stats Crew)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-13"
+    },
+    {
+      "fato": "Você sabia? Bobby Jones, primeiro Sexto Homem (1983)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-13"
+    },
+    {
+      "fato": "Story: revanche segunda em Orlando, palpite",
+      "canal": "instagram story",
+      "data": "2026-12-13"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-13 07:53 em andamento",
+    "manha": "2026-12-13 08:10 feito: dia seguinte a jogo, sem jogo hoje (domingo). 14 posts agendados: Barlow (lesão no joelho, X 9h30 e story 9h45), agenda 11h (X e Instagram), Raio-X do Magic 12h (X e TikTok) e 12h30 (Instagram), número do dia saldo +4 16h (X e Instagram) e 18h (TikTok), reel Você sabia? Bobby Jones 19h30 (X e Instagram) e 21h30 (TikTok), story revanche 20h15. Sem promoção (houve item ontem). Os stories de 11/12 e 12/12 às 20h30 deram erro no Buffer.",
     "radar": "2026-12-12 18:00 feito: nada novo desde as 13h (relatório de lesões igual: Brown, Wade e Hukporti fora, Justin Edwards liberado; Magic sem Banchero, Isaac, Nelson e Penda, Morales em dúvida). Nenhum post; cola sem mudança.",
     "posjogo": "2026-12-13 00:12 feito pelo Claude na conversa (76ers 100 x 118 Magic)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2444,73 +2490,73 @@
   "plano": [
     {
       "canal": "x",
-      "hora": "12:00",
-      "formato": "cartaz prejogo amarelo",
-      "gancho": "Hoje tem 76ers x Magic",
-      "fato": "18-7 x 11-11, Brown fora, Magic sem Banchero"
-    },
-    {
-      "canal": "instagram, tiktok",
-      "hora": "12:00",
-      "formato": "carrossel (comparativo azul, prejogo, manchete Maxey, palpite)",
-      "gancho": "O Magic ganha mais fora do que em casa",
-      "fato": "Magic 10-4 fora e 1-7 em casa"
+      "hora": "09:30",
+      "formato": "manchete branca",
+      "gancho": "Barlow saiu com dor no joelho direito",
+      "fato": "lesão sem contato, avaliação no domingo"
     },
     {
       "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story azul",
-      "gancho": "Brown fora de novo",
-      "fato": "sétimo jogo seguido, pergunta"
+      "hora": "09:45",
+      "formato": "story amarelo",
+      "gancho": "Barlow fora? Quem entra?",
+      "fato": "pergunta"
     },
     {
-      "canal": "x",
-      "hora": "14:00",
-      "formato": "2 imagens (capa amarela, número azul)",
-      "gancho": "76ers x Magic também tem história",
-      "fato": "Iverson 10 roubos e 33 pontos, jogo 3 de 1999"
+      "canal": "x, instagram",
+      "hora": "11:00",
+      "formato": "agenda (Instagram com pergunta)",
+      "gancho": "Agenda até 30/12",
+      "fato": "7 jogos"
+    },
+    {
+      "canal": "x, tiktok",
+      "hora": "12:00",
+      "formato": "carrossel Raio-X (capa amarela)",
+      "gancho": "Raio-X 76ers 100 x 118 Magic",
+      "fato": "rebotes, banco, Maxey 0 de 15"
     },
     {
       "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel (capa amarela, número azul, pergunta)",
-      "gancho": "Iverson roubou 10 bolas do Magic",
-      "fato": "playoff de 1999, 3 a 1"
+      "hora": "12:30",
+      "formato": "carrossel Raio-X 6 fotos",
+      "gancho": "3 números da terceira derrota seguida",
+      "fato": "rebotes, banco, Maxey"
     },
     {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca",
-      "gancho": "Maxey 11 de 36 nos dois últimos jogos",
-      "fato": "Gina Mizell, Inquirer"
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "número azul (Instagram com pergunta)",
+      "gancho": "Líder do Leste com saldo de +4",
+      "fato": "2.903 x 2.899"
     },
     {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo azul",
-      "gancho": "O Magic é o visitante que assusta",
-      "fato": "10-4 fora, 1-7 em casa"
-    },
-    {
-      "canal": "x, instagram, tiktok",
+      "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel (gancho azul, drumline)",
-      "gancho": "Perdia por 17 e virou",
-      "fato": "Magic 116 x 121 76ers em 18/11, Edgecombe 24"
+      "formato": "carrossel número",
+      "gancho": "Líder com saldo de +4",
+      "fato": "2.903 x 2.899"
     },
     {
-      "canal": "x",
-      "hora": "20:30",
-      "formato": "texto (aquecimento)",
-      "gancho": "Falta 1 hora",
-      "fato": "palpite 115 x 107"
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel (gancho amarelo, lofi)",
+      "gancho": "Quem foi o primeiro melhor reserva da NBA?",
+      "fato": "Bobby Jones 1983"
     },
     {
       "canal": "instagram story",
-      "hora": "20:30",
-      "formato": "story amarelo",
-      "gancho": "Quem decide hoje?",
-      "fato": "pergunta"
+      "hora": "20:15",
+      "formato": "story azul",
+      "gancho": "Revanche segunda em Orlando",
+      "fato": "palpite"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "reel",
+      "gancho": "Quem foi o primeiro melhor reserva da NBA?",
+      "fato": "Bobby Jones 1983"
     }
   ],
   "fios": [
@@ -2540,9 +2586,9 @@
     },
     {
       "fio": "Campanha fora de casa",
-      "valor": "7-1 (6-2 em casa)",
-      "ate": "jogo de 18/11 (Magic); desde então perdeu em Houston (28/11), número atual a conferir",
-      "fonte": "ESPN e Yardbarker",
+      "valor": "8-3 fora (10-5 em casa)",
+      "ate": "jogo de 12/12",
+      "fonte": "ESPN, classificação de 13/12",
       "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
       "proximo_marco": "só volta se virar a melhor da liga, com fonte"
     },
@@ -2588,10 +2634,10 @@
     },
     {
       "fio": "Saldo de pontos x campanha",
-      "valor": "+1,2 por jogo (113,8 x 112,6), campanha esperada 11-10, real 16-5",
-      "ate": "jogo de 28/11 (Rockets)",
-      "fonte": "Basketball-Reference (29/11) e Inquirer (saldo +1)",
-      "ultimo_post": "30/11 (número do dia em todos os canais)",
+      "valor": "+4 no total, +0,2 por jogo (2.903 x 2.899 em 26 jogos), campanha 18-8",
+      "ate": "jogo de 12/12 (Magic)",
+      "fonte": "ESPN (classificação, 13/12) e Stats Crew (totais até 25 jogos) mais o box score do Magic",
+      "ultimo_post": "13/12 (número do dia em todos os canais)",
       "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
     },
     {
@@ -2620,11 +2666,19 @@
     },
     {
       "fio": "Sequência de derrotas",
-      "valor": "2 seguidas (Hawks 4/12 e Pistons 10/12), a primeira da temporada",
-      "ate": "jogo de 10/12 (Pistons)",
-      "fonte": "Inquirer (Chris Hine) e NBC Sports Philadelphia (Noah Levick)",
-      "ultimo_post": "11/12 (Raio-X no X)",
-      "proximo_marco": "3 seguidas, ou a volta às vitórias contra o Magic"
+      "valor": "3 seguidas (Hawks 4/12, Pistons 10/12, Magic 12/12), a primeira da temporada",
+      "ate": "jogo de 12/12 (Magic)",
+      "fonte": "Inquirer (Gabriela Carroll)",
+      "ultimo_post": "13/12 (capa do Raio-X)",
+      "proximo_marco": "a volta às vitórias, ou 4 seguidas"
+    },
+    {
+      "fio": "Maxey nas bolas de três",
+      "valor": "0 de 15 nos últimos 3 jogos, nenhuma desde 2/12 (Nuggets)",
+      "ate": "jogo de 12/12 (Magic)",
+      "fonte": "Inquirer (Mizell 11/12 e Carroll 12/12) e box score",
+      "ultimo_post": "13/12 (Raio-X)",
+      "proximo_marco": "a primeira de três de volta, com jogo bom"
     }
   ],
   "fila_pautas": [],
