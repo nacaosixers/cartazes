@@ -697,6 +697,24 @@
       "titulo": "Bryan Toporek (Liberty Ballers): 'peel the onion'; Maxey e Simons -8,1 por 100 posses em 617; 28º em bolas de três",
       "data": "2026-12-13",
       "status": "apoio"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/76ers-joel-embiid-shooting-tyrese-maxey-lebron-james-20261214.html",
+      "titulo": "Chris Hine (Inquirer): onde Embiid deixou de acertar; Maxey 5 de 40 de três em 7 jogos",
+      "data": "2026-12-14",
+      "status": "publicado (Na Filadélfia e reel)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-magic-injury-report-status-jaylen-brown-update-dean-wade-nick-nurse-paolo-banchero-franz-wagner-nba/",
+      "titulo": "Adam Aaronson (PhillyVoice): Brown e Wade fora, Barlow provável; Magic sem Banchero e Wagner",
+      "data": "2026-12-14",
+      "status": "publicado (pré-jogo, story, aquecimento)"
+    },
+    {
+      "url": "https://www.foxsports.com/articles/nba/philadelphia-takes-on-orlando-on-3game-losing-streak",
+      "titulo": "AP: prévia 76ers x Magic, últimos 10, 16-6 no Leste",
+      "data": "2026-12-14",
+      "status": "publicado (comparativo e número)"
     }
   ],
   "curiosidades": [
@@ -815,6 +833,10 @@
     {
       "tema": "Você sabia? Bobby Jones, primeiro Sexto Homem da NBA (1983), campeão, camisa 24 aposentada",
       "data": "2026-12-13"
+    },
+    {
+      "tema": "Número do dia: 16-6 contra o Leste",
+      "data": "2026-12-14"
     }
   ],
   "reels": [
@@ -961,6 +983,10 @@
     {
       "tema": "Você sabia? O primeiro melhor reserva da NBA (Bobby Jones, 1983)",
       "data": "2026-12-13"
+    },
+    {
+      "tema": "Duelo da noite: Maxey 24,6 x Bane 18,8 (revanche em Orlando)",
+      "data": "2026-12-14"
     }
   ],
   "prejogos": [
@@ -1019,6 +1045,11 @@
       "jogo": "76ers x Magic",
       "data": "2026-12-12",
       "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "Magic x 76ers",
+      "data": "2026-12-14",
+      "canais": "x 12h, instagram 12h (carrossel), tiktok 12h (carrossel)"
     }
   ],
   "posjogo": [
@@ -1464,6 +1495,16 @@
       "formato": "Reel",
       "tema": "Você sabia? Bobby Jones, primeiro Sexto Homem",
       "data": "2026-12-13"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Magic revanche (comparativo últimos 10, prejogo, Embiid, palpite)",
+      "data": "2026-12-14"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Maxey x Bane: quem decide?",
+      "data": "2026-12-14"
     }
   ],
   "agendas": [
@@ -1689,6 +1730,11 @@
       "estilo": "lofi",
       "video": "reel-reserva.mp4",
       "data": "2026-12-13"
+    },
+    {
+      "estilo": "trap",
+      "video": "reel-duelo.mp4",
+      "data": "2026-12-14"
     }
   ],
   "fatos": [
@@ -2511,10 +2557,40 @@
       "fato": "LeBron em setembro (Mind the Game): 'espero que a gente perca três jogos seguidos'; a sequência veio",
       "canal": "x",
       "data": "2026-12-13"
+    },
+    {
+      "fato": "Pré-jogo Magic (revanche): 18-8 x 12-11, Brown e Wade fora, Barlow provável, Magic sem Banchero e Wagner (AP, PhillyVoice)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-14"
+    },
+    {
+      "fato": "Últimos 10 jogos: 5-5 x 6-4, 107,1 x 107,6 pontos, 111,4 x 105,1 sofridos, rebotes 41,0 x 45,3 (AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-14"
+    },
+    {
+      "fato": "Na Filadélfia: Embiid 39% nos arremessos (49,7% na carreira), 3 a 10 pés de 42,4% para 31,8% (Chris Hine, Inquirer)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-14"
+    },
+    {
+      "fato": "Número do dia: 16-6 contra o Leste, 2-2 contra o Oeste (AP)",
+      "canal": "x, instagram",
+      "data": "2026-12-14"
+    },
+    {
+      "fato": "Duelo: Maxey 24,6 e 5 de 40 de três em 7 jogos (Inquirer) x Bane 18,8 (AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-14"
+    },
+    {
+      "fato": "Stories: Barlow provável; acaba hoje a sequência?",
+      "canal": "instagram story",
+      "data": "2026-12-14"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-14 07:52 em andamento",
+    "manha": "2026-12-14 08:06 feito: dia de jogo (Magic x 76ers, 21h, revanche). 13 posts agendados: X 12h pré-jogo, 14h 16-6 no Leste, 15h30 Na Filadélfia (Embiid, Hine), 16h30 comparativo, 18h reel Maxey x Bane, 20h aquecimento; Instagram 12h carrossel do pré-jogo, 13h30 story Barlow provável, 15h carrossel 16-6, 18h reel, 20h story; TikTok 12h carrossel, 18h reel. Balanço da semana 07 a 13/12 e promoção na central. Sem história/curiosidade hoje (Neste dia 14/12 sem fato do 76ers com duas fontes).",
     "radar": "2026-12-13 17:58 feito: 1 post no X às 18h15 (LeBron em setembro, no Mind the Game: 'Espero que a gente perca três jogos seguidos'; Linderman/Inquirer 25/09 e Chauhan/EssentiallySports 13/12). Instagram sem espaço. Barlow: nova avaliação ainda sem resultado publicado.",
     "posjogo": "2026-12-13 00:12 feito pelo Claude na conversa (76ers 100 x 118 Magic)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2524,73 +2600,73 @@
   "plano": [
     {
       "canal": "x",
-      "hora": "09:30",
-      "formato": "manchete branca",
-      "gancho": "Barlow saiu com dor no joelho direito",
-      "fato": "lesão sem contato, avaliação no domingo"
+      "hora": "12:00",
+      "formato": "prejogo amarelo",
+      "gancho": "Hoje tem 76ers em Orlando",
+      "fato": "revanche, 18-8, sem Brown e Wade"
+    },
+    {
+      "canal": "instagram, tiktok",
+      "hora": "12:00",
+      "formato": "carrossel (comparativo azul, prejogo, manchete Embiid, palpite)",
+      "gancho": "O Magic chega melhor nos últimos 10 jogos",
+      "fato": "últimos 10 jogos (AP)"
     },
     {
       "canal": "instagram story",
-      "hora": "09:45",
-      "formato": "story amarelo",
-      "gancho": "Barlow fora? Quem entra?",
-      "fato": "pergunta"
+      "hora": "13:30",
+      "formato": "story azul",
+      "gancho": "Barlow provável",
+      "fato": "torção no joelho direito"
     },
     {
-      "canal": "x, instagram",
-      "hora": "11:00",
-      "formato": "agenda (Instagram com pergunta)",
-      "gancho": "Agenda até 30/12",
-      "fato": "7 jogos"
-    },
-    {
-      "canal": "x, tiktok",
-      "hora": "12:00",
-      "formato": "carrossel Raio-X (capa amarela)",
-      "gancho": "Raio-X 76ers 100 x 118 Magic",
-      "fato": "rebotes, banco, Maxey 0 de 15"
+      "canal": "x",
+      "hora": "14:00",
+      "formato": "numero azul",
+      "gancho": "16 dos 22 contra o Leste",
+      "fato": "16-6 Leste, 2-2 Oeste"
     },
     {
       "canal": "instagram",
-      "hora": "12:30",
-      "formato": "carrossel Raio-X 6 fotos",
-      "gancho": "3 números da terceira derrota seguida",
-      "fato": "rebotes, banco, Maxey"
+      "hora": "15:00",
+      "formato": "carrossel número + pergunta amarela",
+      "gancho": "16 dos 22 contra o Leste",
+      "fato": "16-6 Leste"
     },
     {
-      "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "número azul (Instagram com pergunta)",
-      "gancho": "Líder do Leste com saldo de +4",
-      "fato": "2.903 x 2.899"
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca",
+      "gancho": "Embiid acerta 39%",
+      "fato": "Chris Hine, Inquirer"
     },
     {
-      "canal": "tiktok",
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo branco",
+      "gancho": "últimos 10 jogos",
+      "fato": "defesa e rebotes"
+    },
+    {
+      "canal": "x, instagram, tiktok",
       "hora": "18:00",
-      "formato": "carrossel número",
-      "gancho": "Líder com saldo de +4",
-      "fato": "2.903 x 2.899"
+      "formato": "reel (gancho amarelo, trap)",
+      "gancho": "Maxey x Bane: quem decide?",
+      "fato": "Maxey 24,6 e 5 de 40; Bane 18,8"
     },
     {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel (gancho amarelo, lofi)",
-      "gancho": "Quem foi o primeiro melhor reserva da NBA?",
-      "fato": "Bobby Jones 1983"
+      "canal": "x",
+      "hora": "20:00",
+      "formato": "texto (aquecimento)",
+      "gancho": "Falta 1 hora",
+      "fato": "desfalques e palpite 112 x 106"
     },
     {
       "canal": "instagram story",
-      "hora": "20:15",
-      "formato": "story azul",
-      "gancho": "Revanche segunda em Orlando",
-      "fato": "palpite"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "reel",
-      "gancho": "Quem foi o primeiro melhor reserva da NBA?",
-      "fato": "Bobby Jones 1983"
+      "hora": "20:00",
+      "formato": "story amarelo",
+      "gancho": "Acaba hoje?",
+      "fato": "3 derrotas seguidas"
     }
   ],
   "fios": [
