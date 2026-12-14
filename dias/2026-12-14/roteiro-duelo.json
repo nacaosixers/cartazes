@@ -1,0 +1,44 @@
+{
+ "cenas": [
+  {
+   "papel": "amarelo",
+   "kicker": "Magic x 76ers, hoje 21h",
+   "linhas": [
+    [
+     "Maxey x Bane",
+     "as",
+     "vermelho",
+     260
+    ],
+    [
+     "quem decide?",
+     "an",
+     "azul",
+     220
+    ]
+   ]
+  },
+  {
+   "papel": "branco",
+   "kicker": "Tyrese Maxey",
+   "numero": "24,6",
+   "rotulo": "pontos por jogo",
+   "texto": "De três: 5 de 40 em 7 jogos",
+   "fixa": true,
+   "dur": 3.8
+  },
+  {
+   "papel": "azul",
+   "kicker": "Desmond Bane",
+   "numero": "18,8",
+   "rotulo": "pontos por jogo no Magic",
+   "texto": "Hoje: A) Maxey B) Bane",
+   "fixa": true,
+   "dur": 3.8
+  }
+ ],
+ "cta": true,
+ "trilha": true,
+ "estilo": "trap",
+ "semente": 1412
+}
