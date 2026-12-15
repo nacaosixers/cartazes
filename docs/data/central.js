@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 15/12, às 13h",
+ "atualizado": "terça, 15/12, às 18h",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
@@ -11,8 +11,19 @@ window.CENTRAL = {
   "resumo": "Dia seguinte ao Magic 133 x 101 76ers, quarta derrota seguida. O 76ers caiu do primeiro para o terceiro lugar do Leste, e Jaylen Brown mira a volta na quinta, contra o Mavericks.",
   "itens": [
    {
-    "tipo": "Rumor: 76ers é candidato a Anthony Davis",
+    "tipo": "Rumor: 8 a 12 times atrás de pivô reserva",
     "status": "agendado",
+    "quando": "18h15 no X",
+    "img": "img/hoje/1512-numero-mercado.png",
+    "arquivo": "numero-mercado.png",
+    "x": "RUMOR: o 76ers não está sozinho na busca por um pivô reserva. Uma fonte da liga disse a Chris Hine, do Inquirer, que de 8 a 12 times podem querer o mesmo.",
+    "obs": "Fonte: Chris Hine (Inquirer, 15/12). A folga de 1,8 milhão de dólares também está em Bryan Toporek (Liberty Ballers). As fontes divergem sobre as escolhas de draft: Hine diz que a do Clippers de 2029 também pode ser trocada; Hoops Rumors e Liberty Ballers dizem que só a de 2033, como saiu no post do Davis no Instagram.",
+    "link": "https://inquirer.com/sixers/76ers-trade-deadline-backup-center-joel-embiid-lebron-james-20261215.html",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Rumor: 76ers é candidato a Anthony Davis",
+    "status": "publicado",
     "quando": "13h10 no X; 14h15 no Instagram (carrossel)",
     "img": "img/hoje/1512-manchete-davis.png",
     "arquivo": "manchete-davis.png",
@@ -66,7 +77,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Número do dia: do primeiro para o terceiro lugar",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "16h no X",
     "img": "img/hoje/1512-numero-leste.png",
     "arquivo": "numero-leste.png",
@@ -77,7 +88,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Na Filadélfia: os minutos de Barlow",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "17h30 no X",
     "img": "img/hoje/1512-manchete-barlow.png",
     "arquivo": "manchete-barlow.png",

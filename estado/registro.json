@@ -769,6 +769,24 @@
       "titulo": "Adam Aaronson (PhillyVoice): elenco todo pode ser trocado desde 15/12 (Wade, Simons, LeBron, Hukporti, Caldwell-Pope)",
       "data": "2026-12-15",
       "status": "sem uso"
+    },
+    {
+      "url": "https://inquirer.com/sixers/76ers-trade-deadline-backup-center-joel-embiid-lebron-james-20261215.html",
+      "titulo": "Chris Hine (Inquirer): 8 a 12 times atrás de pivô reserva; 76ers 1,8 milhão abaixo do teto",
+      "data": "2026-12-15",
+      "status": "publicado (radar 18h15, X)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/where-sixers-stand-heading-start-162027646.html",
+      "titulo": "Bryan Toporek (Liberty Ballers): situação do 76ers no mercado; só a primeira rodada de 2033 pode ser trocada",
+      "data": "2026-12-15",
+      "status": "apoio"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/multiple-sixers-discuss-possible-jaylen-182227647.html",
+      "titulo": "Ky Carlin (Sixers Wire): LeBron, Maxey e Nurse sobre a volta de Brown",
+      "data": "2026-12-15",
+      "status": "sem uso"
     }
   ],
   "curiosidades": [
@@ -2672,11 +2690,16 @@
       "fato": "Rumor: 76ers é time para ficar de olho por Anthony Davis; Embiid provavelmente teria que sair (Marc Stein, The Stein Line)",
       "canal": "x, instagram",
       "data": "2026-12-15"
+    },
+    {
+      "fato": "Rumor: 8 a 12 times podem buscar pivô reserva; 76ers com 1,8 milhão de folga (Chris Hine, Inquirer)",
+      "canal": "x",
+      "data": "2026-12-15"
     }
   ],
   "rodadas": {
     "manha": "2026-12-15 08:15 feito: dia seguinte ao Magic 133 x 101 76ers, sem jogo. 14 posts agendados: X 9h Brown, 12h Raio-X, 14h rumor do pivô, 16h terceiro no Leste, 17h30 Barlow, 19h30 vitrine Cunningham; Instagram 11h story, 12h Raio-X, 16h Brown, 19h30 Reel, 20h30 story; TikTok 12h Raio-X, 18h Brown, 21h30 vitrine. Sem item de promoção (saiu ontem); o vitrine abre a lista de 16/12. Envio por link raw no create_post, sem upload_asset. Story de 14/12 13h30 deu erro no Buffer.",
-    "radar": "2026-12-15 13:00 feito: rumor Anthony Davis (Marc Stein), X 13h10 e Instagram 14h15 (carrossel de 3). Elenco todo liberado para troca (PhillyVoice) ficou sem uso.",
+    "radar": "2026-12-15 18:00 feito: rumor do mercado de pivôs (Chris Hine), X 18h15. Instagram já com 4 no feed e 2 stories.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2759,6 +2782,13 @@
       "formato": "reel (gancho azul, arena)",
       "gancho": "Quem foi campeão jogando e treinando?",
       "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)"
+    },
+    {
+      "canal": "x",
+      "hora": "18h15",
+      "formato": "numero",
+      "gancho": "o 76ers não está sozinho na busca por um pivô reserva",
+      "fato": "8 a 12 times na mesma busca (Hine)"
     }
   ],
   "fios": [
