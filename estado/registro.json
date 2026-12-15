@@ -179,27 +179,15 @@
       "data_jogo": "2026-12-12",
       "carrossel": "2026-12-13 12h (X 4 imagens), 12h30 (Instagram 6)",
       "tiktok": "2026-12-13 12h (carrossel)"
+    },
+    {
+      "jogo": "Magic 133 x 101 76ers",
+      "data_jogo": "2026-12-14",
+      "carrossel": "2026-12-15 12h (X 4 imagens, Instagram 6)",
+      "tiktok": "2026-12-15 12h (carrossel)"
     }
   ],
   "noticias": [
-    {
-      "url": "https://www.phillyvoice.com/sixers-raptors-76ers-news-analysis-box-score-joel-embiid-tyrese-maxey-jaylen-brown-lebron-james-vj-edgecombe/",
-      "titulo": "Embiid: não tenho sido agressivo; susto no joelho",
-      "data": "2026-11-13",
-      "status": "agendado"
-    },
-    {
-      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-tacko-fall-highlights-interview-bio-stats-jaylen-brown-nba-rumors/",
-      "titulo": "Tacko Fall: quero ser visto como jogador de basquete (gritos da torcida)",
-      "data": "2026-11-13",
-      "status": "agendado"
-    },
-    {
-      "url": "https://www.crossingbroad.com/news/sixers/the-sixers-are-the-nbas-most-clutch-team/",
-      "titulo": "8-0 nos jogos apertados (Crossing Broad, FanSided, LeBron no Fadeaway World)",
-      "data": "2026-11-14",
-      "status": "agendado"
-    },
     {
       "url": "https://www.espn.com/nba/story/_/id/50484216/76ers-joel-embiid-vs-pacers-due-plantar-fascia-management",
       "titulo": "Embiid fora contra o Pacers (fascite plantar); LeBron fora do relatório (no pré-jogo)",
@@ -721,17 +709,51 @@
       "titulo": "AP: prévia 76ers x Magic, últimos 10, 16-6 no Leste",
       "data": "2026-12-14",
       "status": "publicado (comparativo e número)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/jaylen-brown-hamstring-injury-update-mavericks-20261214.html",
+      "titulo": "Gina Mizell (Inquirer): Brown mira a volta na quinta contra o Mavericks",
+      "data": "2026-12-15",
+      "status": "publicado (X 9h, Instagram 16h, TikTok 18h)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-vs-magic-76ers-news-analysis-nick-nurse-lebron-james-tyrese-maxey-joel-embiid-nba-rumors-scores/",
+      "titulo": "Adam Aaronson (PhillyVoice): pior defesa da temporada; Barlow, melhor defensor, com menos minutos",
+      "data": "2026-12-15",
+      "status": "publicado (X 17h30)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/76ers-trade-plans-come-focus-020007847.html",
+      "titulo": "Shams Charania (ESPN) via Alder Almo (Heavy): pivô reserva é prioridade no mercado, salário de 5 a 8 milhões",
+      "data": "2026-12-15",
+      "status": "publicado (X 14h, story 20h30)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-magic-score-highlights-jalen-suggs-joel-embiid-tyrese-maxey-20261214.html",
+      "titulo": "Gina Mizell (Inquirer): Magic 133 x 101, rebotes 49 a 25",
+      "data": "2026-12-15",
+      "status": "publicado (Raio-X)"
+    },
+    {
+      "url": "https://www.bostonglobe.com/2026/12/14/sports/celtics-wizards-game-score/",
+      "titulo": "Boston Globe: Celtics 134 x 103 Wizards, 18-8, passa o 76ers no Leste",
+      "data": "2026-12-15",
+      "status": "publicado (número, X 16h)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-tries-diagnose-76ers-055627963.html",
+      "titulo": "Jedd Pagaduan (ClutchPoints): LeBron diz que tudo começa na defesa",
+      "data": "2026-12-15",
+      "status": "apoio"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/3-biggest-takeaways-sixers-following-103112371.html",
+      "titulo": "Ky Carlin (Sixers Wire): LeBron 'just way too many breakdowns'; Nurse queria mais arremessos de Maxey",
+      "data": "2026-12-15",
+      "status": "apoio"
     }
   ],
   "curiosidades": [
-    {
-      "tema": "Número do dia: Edgecombe 38,8% de três",
-      "data": "2026-11-13"
-    },
-    {
-      "tema": "Número do dia: 8-0 nos jogos apertados",
-      "data": "2026-11-14"
-    },
     {
       "tema": "Número do dia: 10-0 no clutch",
       "data": "2026-11-17"
@@ -843,17 +865,17 @@
     {
       "tema": "Número do dia: 16-6 contra o Leste",
       "data": "2026-12-14"
+    },
+    {
+      "tema": "Número do dia: do primeiro para o terceiro lugar do Leste (18-9)",
+      "data": "2026-12-15"
+    },
+    {
+      "tema": "Adivinha quem é: Billy Cunningham (campeão como jogador em 1967 e técnico em 1983)",
+      "data": "2026-12-15"
     }
   ],
   "reels": [
-    {
-      "tema": "Raio-X 76ers x Raptors",
-      "data": "2026-11-13"
-    },
-    {
-      "tema": "O começo do 76ers em 3 números (10-3, 8-0, Maxey 26,7)",
-      "data": "2026-11-14"
-    },
     {
       "tema": "Contagem 76ers x Pacers",
       "data": "2026-11-15"
@@ -993,6 +1015,10 @@
     {
       "tema": "Duelo da noite: Maxey 24,6 x Bane 18,8 (revanche em Orlando)",
       "data": "2026-12-14"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Billy Cunningham",
+      "data": "2026-12-15"
     }
   ],
   "prejogos": [
@@ -1097,26 +1123,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Adivinha quem é",
-      "tema": "Allen Iverson (1,83 m, 31,1 pontos, 56 vitórias em 2000-01)",
-      "data": "2026-11-13"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "8-0 nos jogos apertados (número, LeBron, Maxey)",
-      "data": "2026-11-14"
-    },
-    {
-      "formato": "Reel",
-      "tema": "O começo do 76ers em 3 números",
-      "data": "2026-11-14"
-    },
-    {
-      "formato": "Explicando o 76ers",
-      "tema": "Quem é quem: Maxey, Brown, Embiid, LeBron, Edgecombe, Simons",
-      "data": "2026-11-14"
-    },
     {
       "formato": "Carrossel",
       "tema": "Pré-jogo Pacers + agenda 15 a 23/11",
@@ -1511,6 +1517,21 @@
       "formato": "Reel",
       "tema": "Maxey x Bane: quem decide?",
       "data": "2026-12-14"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Magic 133 x 101 (3 números)",
+      "data": "2026-12-15"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Brown mira a volta na quinta, 3-5 sem ele",
+      "data": "2026-12-15"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Vitrine: Billy Cunningham (1967 e 1983)",
+      "data": "2026-12-15"
     }
   ],
   "agendas": [
@@ -1741,6 +1762,11 @@
       "estilo": "trap",
       "video": "reel-duelo.mp4",
       "data": "2026-12-14"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-cunningham.mp4",
+      "data": "2026-12-15"
     }
   ],
   "fatos": [
@@ -2593,10 +2619,40 @@
       "fato": "Stories: Barlow provável; acaba hoje a sequência?",
       "canal": "instagram story",
       "data": "2026-12-14"
+    },
+    {
+      "fato": "Raio-X Magic: rebotes 25 x 49, 56% de acerto do Magic, 52 pontos de Suggs e Black (ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-15"
+    },
+    {
+      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-15"
+    },
+    {
+      "fato": "Rumor: pivô reserva é prioridade no mercado (Shams Charania, ESPN)",
+      "canal": "x, instagram story",
+      "data": "2026-12-15"
+    },
+    {
+      "fato": "76ers cai do primeiro para o terceiro lugar do Leste: Celtics 18-8, Heat 17-8, 76ers 18-9",
+      "canal": "x, instagram story",
+      "data": "2026-12-15"
+    },
+    {
+      "fato": "Na Filadélfia: Barlow só 14 minutos, melhor defensor desde que voltou (Aaronson, PhillyVoice)",
+      "canal": "x",
+      "data": "2026-12-15"
+    },
+    {
+      "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-15"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-15 07:53 em andamento",
+    "manha": "2026-12-15 08:15 feito: dia seguinte ao Magic 133 x 101 76ers, sem jogo. 14 posts agendados: X 9h Brown, 12h Raio-X, 14h rumor do pivô, 16h terceiro no Leste, 17h30 Barlow, 19h30 vitrine Cunningham; Instagram 11h story, 12h Raio-X, 16h Brown, 19h30 Reel, 20h30 story; TikTok 12h Raio-X, 18h Brown, 21h30 vitrine. Sem item de promoção (saiu ontem); o vitrine abre a lista de 16/12. Envio por link raw no create_post, sem upload_asset. Story de 14/12 13h30 deu erro no Buffer.",
     "radar": "2026-12-14 17:58 feito: sem novidade desde a manhã (relatório de lesões igual: Barlow provável, Brown e Wade fora; Magic sem Banchero e Wagner). Nada agendado, central sem mudança.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2606,73 +2662,80 @@
   "plano": [
     {
       "canal": "x",
-      "hora": "12:00",
-      "formato": "prejogo amarelo",
-      "gancho": "Hoje tem 76ers em Orlando",
-      "fato": "revanche, 18-8, sem Brown e Wade"
-    },
-    {
-      "canal": "instagram, tiktok",
-      "hora": "12:00",
-      "formato": "carrossel (comparativo azul, prejogo, manchete Embiid, palpite)",
-      "gancho": "O Magic chega melhor nos últimos 10 jogos",
-      "fato": "últimos 10 jogos (AP)"
+      "hora": "09:00",
+      "formato": "manchete branca",
+      "gancho": "Brown mira a volta na quinta",
+      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
     },
     {
       "canal": "instagram story",
-      "hora": "13:30",
+      "hora": "11:00",
       "formato": "story azul",
-      "gancho": "Barlow provável",
-      "fato": "torção no joelho direito"
+      "gancho": "76ers caiu para terceiro",
+      "fato": "76ers cai do primeiro para o terceiro lugar do Leste: Celtics 18-8, Heat 17-8, 76ers 18-9"
+    },
+    {
+      "canal": "x, instagram, tiktok",
+      "hora": "12:00",
+      "formato": "carrossel (capa azul)",
+      "gancho": "Raio-X de Magic 133 x 101 76ers",
+      "fato": "Raio-X Magic: rebotes 25 x 49, 56% de acerto do Magic, 52 pontos de Suggs e Black (ESPN)"
     },
     {
       "canal": "x",
       "hora": "14:00",
+      "formato": "manchete branca",
+      "gancho": "RUMOR: pivô reserva",
+      "fato": "Rumor: pivô reserva é prioridade no mercado (Shams Charania, ESPN)"
+    },
+    {
+      "canal": "x",
+      "hora": "16:00",
       "formato": "numero azul",
-      "gancho": "16 dos 22 contra o Leste",
-      "fato": "16-6 Leste, 2-2 Oeste"
+      "gancho": "Do primeiro para o terceiro lugar",
+      "fato": "76ers cai do primeiro para o terceiro lugar do Leste: Celtics 18-8, Heat 17-8, 76ers 18-9"
     },
     {
       "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel número + pergunta amarela",
-      "gancho": "16 dos 22 contra o Leste",
-      "fato": "16-6 Leste"
+      "hora": "16:00",
+      "formato": "carrossel (capa amarela)",
+      "gancho": "Brown mira a volta na quinta",
+      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
     },
     {
       "canal": "x",
-      "hora": "15:30",
+      "hora": "17:30",
       "formato": "manchete branca",
-      "gancho": "Embiid acerta 39%",
-      "fato": "Chris Hine, Inquirer"
+      "gancho": "OPINIÃO: Barlow só 14 minutos",
+      "fato": "Na Filadélfia: Barlow só 14 minutos, melhor defensor desde que voltou (Aaronson, PhillyVoice)"
     },
     {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "últimos 10 jogos",
-      "fato": "defesa e rebotes"
-    },
-    {
-      "canal": "x, instagram, tiktok",
+      "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel (gancho amarelo, trap)",
-      "gancho": "Maxey x Bane: quem decide?",
-      "fato": "Maxey 24,6 e 5 de 40; Bane 18,8"
+      "formato": "carrossel (capa amarela)",
+      "gancho": "Brown mira a volta na quinta",
+      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
     },
     {
-      "canal": "x",
-      "hora": "20:00",
-      "formato": "texto (aquecimento)",
-      "gancho": "Falta 1 hora",
-      "fato": "desfalques e palpite 112 x 106"
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel (gancho azul, arena)",
+      "gancho": "Quem foi campeão jogando e treinando?",
+      "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)"
     },
     {
       "canal": "instagram story",
-      "hora": "20:00",
+      "hora": "20:30",
       "formato": "story amarelo",
-      "gancho": "Acaba hoje?",
-      "fato": "3 derrotas seguidas"
+      "gancho": "Quem você traria de pivô reserva?",
+      "fato": "Rumor: pivô reserva é prioridade no mercado (Shams Charania, ESPN)"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "reel (gancho azul, arena)",
+      "gancho": "Quem foi campeão jogando e treinando?",
+      "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)"
     }
   ],
   "fios": [
@@ -2702,9 +2765,9 @@
     },
     {
       "fio": "Campanha fora de casa",
-      "valor": "8-3 fora (10-5 em casa)",
-      "ate": "jogo de 12/12",
-      "fonte": "ESPN, classificação de 13/12",
+      "valor": "8-4 fora (10-5 em casa)",
+      "ate": "jogo de 14/12 (Magic)",
+      "fonte": "Fox Sports (até 13/12) mais o jogo de 14/12",
       "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
       "proximo_marco": "só volta se virar a melhor da liga, com fonte"
     },
@@ -2750,9 +2813,9 @@
     },
     {
       "fio": "Saldo de pontos x campanha",
-      "valor": "+4 no total, +0,2 por jogo (2.903 x 2.899 em 26 jogos), campanha 18-8",
-      "ate": "jogo de 12/12 (Magic)",
-      "fonte": "ESPN (classificação, 13/12) e Stats Crew (totais até 25 jogos) mais o box score do Magic",
+      "valor": "-28 no total (3.004 x 3.032 em 27 jogos), campanha 18-9; primeiro saldo negativo desde o registro",
+      "ate": "jogo de 14/12 (Magic)",
+      "fonte": "conta do registro mais o placar; PhillyVoice confirma saldo negativo",
       "ultimo_post": "13/12 (número do dia em todos os canais)",
       "proximo_marco": "só volta se a diferença crescer muito ou o saldo virar elite"
     },
@@ -2782,19 +2845,35 @@
     },
     {
       "fio": "Sequência de derrotas",
-      "valor": "3 seguidas (Hawks 4/12, Pistons 10/12, Magic 12/12), a primeira da temporada",
-      "ate": "jogo de 12/12 (Magic)",
-      "fonte": "Inquirer (Gabriela Carroll)",
-      "ultimo_post": "13/12 (capa do Raio-X)",
-      "proximo_marco": "a volta às vitórias, ou 4 seguidas"
+      "valor": "4 seguidas (Hawks 4/12, Pistons 10/12, Magic 12/12 e 14/12)",
+      "ate": "jogo de 14/12 (Magic)",
+      "fonte": "Inquirer (Gina Mizell)",
+      "ultimo_post": "15/12 (capa do Raio-X)",
+      "proximo_marco": "a volta às vitórias"
     },
     {
       "fio": "Maxey nas bolas de três",
-      "valor": "0 de 15 nos últimos 3 jogos, nenhuma desde 2/12 (Nuggets)",
-      "ate": "jogo de 12/12 (Magic)",
-      "fonte": "Inquirer (Mizell 11/12 e Carroll 12/12) e box score",
-      "ultimo_post": "13/12 (Raio-X)",
-      "proximo_marco": "a primeira de três de volta, com jogo bom"
+      "valor": "voltou a acertar em 14/12 (1 de 5), a primeira desde 2/12",
+      "ate": "jogo de 14/12 (Magic)",
+      "fonte": "box score da ESPN e NBC Sports Philadelphia",
+      "ultimo_post": "15/12 (apoio no Raio-X)",
+      "proximo_marco": "um jogo bom de três"
+    },
+    {
+      "fio": "Lugar no Leste",
+      "valor": "terceiro, 18-9, a meio jogo do Celtics (18-8); Heat 17-8",
+      "ate": "jogos de 14/12",
+      "fonte": "Boston Globe, TalkBasket, Standings Today",
+      "ultimo_post": "15/12 (X e story)",
+      "proximo_marco": "voltar ao primeiro lugar"
+    },
+    {
+      "fio": "Sem Jaylen Brown (sequência atual)",
+      "valor": "3-5 em 8 jogos seguidos",
+      "ate": "jogo de 14/12 (Magic)",
+      "fonte": "placares do registro; Inquirer (8 jogos)",
+      "ultimo_post": "15/12 (Instagram e TikTok)",
+      "proximo_marco": "a volta dele, prevista para 17/12"
     }
   ],
   "fila_pautas": [],
