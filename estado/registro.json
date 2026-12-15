@@ -87,6 +87,12 @@
       "data_jogo": "2026-12-12",
       "publicado": "2026-12-13: X 00h11 (cartaz), Instagram feed em carrossel de 4 (placar, 16 bolas de três do Magic, campanha 18-8, pergunta) e story 00h12, TikTok em carrossel de 3 00h12, feitos pelo Claude na conversa",
       "obs": "Terceira derrota seguida; o 76ers não liderou em nenhum momento (Magic abriu 12 a 2 e chegou a 20). Magic 16 de 39 de três (da Silva 5), 21 pontos de segunda chance, banco 46 x 26. Maxey 29 (15 de 18 no lance livre), LeBron 16, Embiid 14 pts e 11 reb (4 de 13), Caldwell-Pope 11. Magic: Suggs 22, Bane 20, Wagner 18, da Silva 15, Porter Jr. 14. Corrida de 10 a 0 no 3º quarto levou a 65 x 72. Comentários ao vivo no X: abertura 21h39, 21h47, 22h10, 22h24, intervalo com cartaz 22h45, 23h12, 23h38, 23h56 e placar 00h11. Campanha 18-8; segunda (14/12) tem Magic x 76ers em Orlando."
+    },
+    {
+      "jogo": "Magic 133 x 101 76ers",
+      "data_jogo": "2026-12-14",
+      "publicado": "2026-12-14: X 23h26 (cartaz), Instagram feed em carrossel de 4 (placar, 34 pontos de vantagem, campanha 18-9, pergunta) e story 23h27, TikTok em carrossel de 3 23h27, feitos pelo Claude na conversa",
+      "obs": "Quarta derrota seguida; o Magic venceu os dois jogos da série (118-100 no sábado). Magic 19 de 41 de três, 33 assistências, chegou a abrir 34. Mesmo placar de intervalo de sábado (68 x 52). Magic: Black 26 (5 de 6 de três), Suggs 26 pts e 10 reb, Bane 18, da Silva 17, Bitadze 16. 76ers: Embiid 26 (10 de 10 no lance livre), Maxey 15, LeBron 14. Três técnicas do 76ers (Embiid, Caldwell-Pope, Bona). Comentários ao vivo no X: abertura 21h09, 21h17, 21h36, 21h54, intervalo com cartaz 22h12, 22h39, 22h59 e placar 23h26. Campanha 18-9; quinta (17/12) tem 76ers x Mavericks."
     }
   ],
   "raiox": [
@@ -2592,7 +2598,7 @@
   "rodadas": {
     "manha": "2026-12-14 08:06 feito: dia de jogo (Magic x 76ers, 21h, revanche). 13 posts agendados: X 12h pré-jogo, 14h 16-6 no Leste, 15h30 Na Filadélfia (Embiid, Hine), 16h30 comparativo, 18h reel Maxey x Bane, 20h aquecimento; Instagram 12h carrossel do pré-jogo, 13h30 story Barlow provável, 15h carrossel 16-6, 18h reel, 20h story; TikTok 12h carrossel, 18h reel. Balanço da semana 07 a 13/12 e promoção na central. Sem história/curiosidade hoje (Neste dia 14/12 sem fato do 76ers com duas fontes).",
     "radar": "2026-12-14 17:58 feito: sem novidade desde a manhã (relatório de lesões igual: Barlow provável, Brown e Wade fora; Magic sem Banchero e Wagner). Nada agendado, central sem mudança.",
-    "posjogo": "2026-12-13 00:12 feito pelo Claude na conversa (76ers 100 x 118 Magic)",
+    "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou"
