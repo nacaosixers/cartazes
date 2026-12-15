@@ -1,15 +1,26 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 15/12, às 8h10",
+ "atualizado": "terça, 15/12, às 13h",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
   "data": "Terça, 15/12",
   "resumo": "Dia seguinte ao Magic 133 x 101 76ers, quarta derrota seguida. O 76ers caiu do primeiro para o terceiro lugar do Leste, e Jaylen Brown mira a volta na quinta, contra o Mavericks.",
   "itens": [
+   {
+    "tipo": "Rumor: 76ers é candidato a Anthony Davis",
+    "status": "agendado",
+    "quando": "13h10 no X; 14h15 no Instagram (carrossel)",
+    "img": "img/hoje/1512-manchete-davis.png",
+    "arquivo": "manchete-davis.png",
+    "x": "RUMOR: o 76ers é um time para ficar de olho na troca de Anthony Davis, do Wizards, segundo Marc Stein, do The Stein Line.",
+    "obs": "Rumor de Marc Stein (The Stein Line, 15/12), lido no PhillyVoice (Adam Aaronson) e no Hoops Rumors (Luke Adams). A saída de Embiid é a conta dos salários, não uma negociação confirmada.",
+    "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-lebron-james-nba-trade-rumors-draft-picks-jaylen-brown/",
+    "linkTexto": "Ler a matéria"
+   },
    {
     "tipo": "Notícia: Brown mira a volta na quinta",
     "status": "agendado",
@@ -23,7 +34,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Story: 76ers caiu para terceiro",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "11h no Instagram",
     "img": "img/hoje/1512-story-leste-base.png",
     "arquivo": "story-leste.png",
@@ -33,7 +44,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Raio-X: Magic 133 x 101 76ers",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "12h no X (4 imagens), no Instagram (6) e no TikTok (4)",
     "img": "img/hoje/1512-capa-raiox.png",
     "arquivo": "capa-raiox.png",
@@ -101,23 +112,76 @@ window.CENTRAL = {
  },
  "cola": null,
  "jogos": [
-  {"d": "QUI 17/12", "j": "76ers x Mavericks", "h": "21h", "o": "NBA League Pass"},
-  {"d": "SEG 21/12", "j": "Hornets x 76ers", "h": "21h", "o": "NBA League Pass"},
-  {"d": "QUA 23/12", "j": "76ers x Rockets", "h": "21h30", "o": "NBA League Pass"},
-  {"d": "SEX 25/12", "j": "Lakers x 76ers", "h": "19h", "o": "Natal, NBA League Pass"},
-  {"d": "DOM 27/12", "j": "Clippers x 76ers", "h": "23h", "o": "NBA League Pass"},
-  {"d": "QUA 30/12", "j": "Kings x 76ers", "h": "0h", "o": "virada de terça para quarta, NBA League Pass"},
-  {"d": "QUA 30/12", "j": "Suns x 76ers", "h": "23h", "o": "NBA League Pass"}
+  {
+   "d": "QUI 17/12",
+   "j": "76ers x Mavericks",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEG 21/12",
+   "j": "Hornets x 76ers",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "QUA 23/12",
+   "j": "76ers x Rockets",
+   "h": "21h30",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEX 25/12",
+   "j": "Lakers x 76ers",
+   "h": "19h",
+   "o": "Natal, NBA League Pass"
+  },
+  {
+   "d": "DOM 27/12",
+   "j": "Clippers x 76ers",
+   "h": "23h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "QUA 30/12",
+   "j": "Kings x 76ers",
+   "h": "0h",
+   "o": "virada de terça para quarta, NBA League Pass"
+  },
+  {
+   "d": "QUA 30/12",
+   "j": "Suns x 76ers",
+   "h": "23h",
+   "o": "NBA League Pass"
+  }
  ],
  "semana": {
   "titulo": "Semana de 07/12 a 13/12",
   "itens": [
-   {"rotulo": "TikTok · 20 posts", "valor": "2.770 visualizações · 1.900 pessoas alcançadas (1.958 e 1.536 na semana anterior)"},
-   {"rotulo": "Instagram · 39 posts e stories", "valor": "300 visualizações · 196 pessoas alcançadas (370 e 272)"},
-   {"rotulo": "X · 47 posts", "valor": "5.963 impressões (5.507 na semana anterior)"},
-   {"rotulo": "Curtidas e comentários", "valor": "TikTok 31 e 0 · Instagram 11 e 0 · X 67 e 3"},
-   {"rotulo": "Tempo médio assistido no TikTok", "valor": "carrossel 3,0 s · vídeo 1,4 s"},
-   {"rotulo": "Alcance médio no Instagram", "valor": "Reel 14 contas · foto, carrossel e story 2,9"}
+   {
+    "rotulo": "TikTok · 20 posts",
+    "valor": "2.770 visualizações · 1.900 pessoas alcançadas (1.958 e 1.536 na semana anterior)"
+   },
+   {
+    "rotulo": "Instagram · 39 posts e stories",
+    "valor": "300 visualizações · 196 pessoas alcançadas (370 e 272)"
+   },
+   {
+    "rotulo": "X · 47 posts",
+    "valor": "5.963 impressões (5.507 na semana anterior)"
+   },
+   {
+    "rotulo": "Curtidas e comentários",
+    "valor": "TikTok 31 e 0 · Instagram 11 e 0 · X 67 e 3"
+   },
+   {
+    "rotulo": "Tempo médio assistido no TikTok",
+    "valor": "carrossel 3,0 s · vídeo 1,4 s"
+   },
+   {
+    "rotulo": "Alcance médio no Instagram",
+    "valor": "Reel 14 contas · foto, carrossel e story 2,9"
+   }
   ],
   "destaques": [
    "X, pré-jogo do 76ers x Pistons (10/12): 1.030 impressões e 22 curtidas, o melhor post da semana; o aquecimento do mesmo jogo teve 304.",
