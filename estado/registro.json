@@ -2653,7 +2653,7 @@
   ],
   "rodadas": {
     "manha": "2026-12-15 08:15 feito: dia seguinte ao Magic 133 x 101 76ers, sem jogo. 14 posts agendados: X 9h Brown, 12h Raio-X, 14h rumor do pivô, 16h terceiro no Leste, 17h30 Barlow, 19h30 vitrine Cunningham; Instagram 11h story, 12h Raio-X, 16h Brown, 19h30 Reel, 20h30 story; TikTok 12h Raio-X, 18h Brown, 21h30 vitrine. Sem item de promoção (saiu ontem); o vitrine abre a lista de 16/12. Envio por link raw no create_post, sem upload_asset. Story de 14/12 13h30 deu erro no Buffer.",
-    "radar": "2026-12-14 17:58 feito: sem novidade desde a manhã (relatório de lesões igual: Barlow provável, Brown e Wade fora; Magic sem Banchero e Wagner). Nada agendado, central sem mudança.",
+    "radar": "2026-12-15 12:51 em andamento",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
