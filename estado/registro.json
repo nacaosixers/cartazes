@@ -805,6 +805,18 @@
       "titulo": "Michaela Althouse (PhillyVoice): prefeita diz que acordo da nova arena está muito perto",
       "data": "2026-12-16",
       "status": "agendado"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-76ers-news-analysis-jaylen-brown-dean-wade-injury-update-return-nick-nurse-nba-rumors/",
+      "titulo": "Adam Aaronson (PhillyVoice): Brown e Wade treinam completo; Philon Jr. fora do treino, doente",
+      "data": "2026-12-16",
+      "status": "agendado (radar, X 18h10)"
+    },
+    {
+      "url": "https://espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+      "titulo": "Kris Rhim (ESPN): Nurse minimiza rumor de troca de Embiid por Davis",
+      "data": "2026-12-16",
+      "status": "agendado (radar, X 20h45)"
     }
   ],
   "curiosidades": [
@@ -2730,11 +2742,21 @@
       "fato": "Nova arena: prefeita quer acordo até o Ano-Novo; terreno do antigo Spectrum, obra de 2027 a 2030",
       "canal": "instagram",
       "data": "2026-12-16"
+    },
+    {
+      "fato": "Brown e Wade em treino completo na véspera do Mavericks; não jogam desde 25/11 (Aaronson, PhillyVoice)",
+      "canal": "x",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "Nurse sobre os rumores de Embiid: vão soltar o nome que quiserem (Kris Rhim, ESPN)",
+      "canal": "x",
+      "data": "2026-12-16"
     }
   ],
   "rodadas": {
     "manha": "2026-12-16 08:30 feito: dia livre, véspera do Mavericks. 13 posts agendados: X 9h LeBron, 12h número 67, 14h Simons, 16h jogo 7 de 2001, 19h30 reel 1973; Instagram 11h story, 12h carrossel 67, 16h carrossel 2001, 19h30 Reel, 20h30 story; TikTok 12h Simons, 18h reel 1973, 21h30 2001. Instagram com 3 no feed: sobra 1 vaga para o radar. Item de promoção na central (o próximo só em 18/12). Envio por link raw.",
-    "radar": "2026-12-16 17:52 em andamento",
+    "radar": "2026-12-16 17:58 feito: Brown e Wade em treino completo (X 18h10) e Nurse sobre os rumores de Embiid (X 20h45). X fica com 8 no dia; Instagram (4 no feed e 2 stories) e TikTok (3) já estavam cheios.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2838,6 +2860,20 @@
       "formato": "carrossel (capa branca)",
       "gancho": "Casa nova do 76ers está perto",
       "fato": "Acordo da nova arena até o Ano-Novo"
+    },
+    {
+      "canal": "x",
+      "hora": "18:10",
+      "formato": "manchete branca",
+      "gancho": "Brown e Wade fazem treino completo",
+      "fato": "Brown e Wade em treino completo na véspera do Mavericks; não jogam desde 25/11 (Aaronson, PhillyVoice)"
+    },
+    {
+      "canal": "x",
+      "hora": "20:45",
+      "formato": "direto branco",
+      "gancho": "Embiid trocado por Davis?",
+      "fato": "Nurse sobre os rumores de Embiid: vão soltar o nome que quiserem (Kris Rhim, ESPN)"
     }
   ],
   "fios": [

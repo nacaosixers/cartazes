@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quarta, 16/12, às 13h05",
+ "atualizado": "quarta, 16/12, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
   "data": "Quarta, 16/12",
-  "resumo": "Dia livre, véspera de 76ers x Mavericks. O assunto é a sequência de 4 derrotas, com as cobranças de LeBron e Embiid, e o jogo 7 de 2001 contra o Raptors. No radar das 12h51, a nova arena.",
+  "resumo": "Dia livre, véspera de 76ers x Mavericks. O assunto é a sequência de 4 derrotas, com as cobranças de LeBron e Embiid, e o jogo 7 de 2001 contra o Raptors. No radar das 12h51, a nova arena. No das 17h51, Brown e Wade em treino completo e Nurse sobre os rumores de troca de Embiid.",
   "itens": [
    {
     "tipo": "LeBron sobre o Magic",
@@ -55,7 +55,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Notícia: acordo da nova arena está perto",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "13h16 no X; 17h45 no Instagram (carrossel com pergunta)",
     "img": "img/hoje/1612-noticia-arena.png",
     "arquivo": "noticia-arena.png",
@@ -83,6 +83,28 @@ window.CENTRAL = {
     "obs": "9-73 em 1972-73 (Guinness e ESPN) e título em 1982-83 (NBA.com). 13,9 s, trilha drumline, capa em 500 ms; no TikTok vai a versão de capa azul.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-16/reel-1973-amarelo.mp4",
     "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Notícia: Brown e Wade fazem treino completo",
+    "status": "agendado",
+    "quando": "18h10 no X",
+    "img": "img/hoje/1612-noticia-brown-wade.png",
+    "arquivo": "noticia-brown-wade.png",
+    "x": "Jaylen Brown e Dean Wade treinaram com o 76ers do começo ao fim nesta quarta.",
+    "obs": "Adam Aaronson (PhillyVoice, 16/12). Nurse ainda quer ver como eles reagem ao treino; a volta contra o Mavericks não está confirmada.",
+    "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-jaylen-brown-dean-wade-injury-update-return-nick-nurse-nba-rumors/",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Nurse sobre os rumores de troca de Embiid",
+    "status": "agendado",
+    "quando": "20h45 no X",
+    "img": "img/hoje/1612-direto-nurse.png",
+    "arquivo": "direto-nurse.png",
+    "x": "Joel Embiid trocado por Anthony Davis? Nick Nurse minimizou o rumor.",
+    "obs": "Fala desta quarta, por Kris Rhim (ESPN). O rumor é de Marc Stein (The Stein Line).",
+    "link": "https://espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+    "linkTexto": "Ler a matéria"
    },
    {
     "tipo": "Promoção paga no TikTok (opcional)",
