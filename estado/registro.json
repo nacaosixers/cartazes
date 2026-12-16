@@ -189,12 +189,6 @@
   ],
   "noticias": [
     {
-      "url": "https://www.espn.com/nba/story/_/id/50484216/76ers-joel-embiid-vs-pacers-due-plantar-fascia-management",
-      "titulo": "Embiid fora contra o Pacers (fascite plantar); LeBron fora do relatório (no pré-jogo)",
-      "data": "2026-11-15",
-      "status": "agendado"
-    },
-    {
       "url": "https://heavy.com/sports/nba/philadelphia-76ers/lebron-james-didnt-foresee-historical-nba-moment-in-76ers-pacers-game/",
       "titulo": "LeBron passa Jason Kidd: terceiro em assistências (12.092)",
       "data": "2026-11-16",
@@ -787,6 +781,24 @@
       "titulo": "Ky Carlin (Sixers Wire): LeBron, Maxey e Nurse sobre a volta de Brown",
       "data": "2026-12-15",
       "status": "sem uso"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/losing-streak-east-standings-lebron-embiid-maxey-20261215.html",
+      "titulo": "Gina Mizell (Inquirer): falas de LeBron, Embiid e Maxey depois da quarta derrota",
+      "data": "2026-12-16",
+      "status": "publicado (X 9h, Instagram 11h e 12h)"
+    },
+    {
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-losing-streak-maxey-embiid-simons-barlow.html",
+      "titulo": "Rory Maher (Hoops Rumors), via Adam Aaronson (PhillyVoice): Simons nas vitórias e nas derrotas",
+      "data": "2026-12-16",
+      "status": "publicado (TikTok 12h, X 14h, story 20h30)"
+    },
+    {
+      "url": "https://allphly.com/76ers/sixers-magic-recap-nick-nurse-joel-embiid-tyrese-maxey/",
+      "titulo": "Kyle Neubeck (PHLY): defesa de Maxey e leituras de Embiid, críticas às escalações de Nurse",
+      "data": "2026-12-16",
+      "status": "sem uso"
     }
   ],
   "curiosidades": [
@@ -909,13 +921,21 @@
     {
       "tema": "Adivinha quem é: Billy Cunningham (campeão como jogador em 1967 e técnico em 1983)",
       "data": "2026-12-15"
+    },
+    {
+      "tema": "Número do dia: 67 pontos de diferença em 3 derrotas",
+      "data": "2026-12-16"
+    },
+    {
+      "tema": "2001: 25 anos: jogo 7 contra o Raptors, Iverson 16 assistências, Carter erra no fim",
+      "data": "2026-12-16"
+    },
+    {
+      "tema": "Você sabia? 9-73 em 1972-73 e campeão em 1983",
+      "data": "2026-12-16"
     }
   ],
   "reels": [
-    {
-      "tema": "Contagem 76ers x Pacers",
-      "data": "2026-11-15"
-    },
     {
       "tema": "História Nets x 76ers: 1984, o Nets derrubou o campeão",
       "data": "2026-11-16"
@@ -1055,6 +1075,10 @@
     {
       "tema": "Vitrine: Adivinha quem é, Billy Cunningham",
       "data": "2026-12-15"
+    },
+    {
+      "tema": "O pior time da história virou campeão? (9-73 em 1972-73, título em 1983)",
+      "data": "2026-12-16"
     }
   ],
   "prejogos": [
@@ -1159,26 +1183,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo Pacers + agenda 15 a 23/11",
-      "data": "2026-11-15"
-    },
-    {
-      "formato": "Reel",
-      "tema": "Contagem 76ers x Pacers",
-      "data": "2026-11-15"
-    },
-    {
-      "formato": "História do confronto",
-      "tema": "Miller x Iverson: 1999, 2000 e 2001",
-      "data": "2026-11-15"
-    },
-    {
-      "formato": "Pós-jogo",
-      "tema": "76ers 131 x 124 Pacers, LeBron passa Jason Kidd",
-      "data": "2026-11-15"
-    },
     {
       "formato": "Reel",
       "tema": "Raio-X Pacers: 18 x 8 de três, 20 x 7 contra-ataque, 39 x 30 no terceiro quarto",
@@ -1568,6 +1572,21 @@
       "formato": "Adivinha quem é",
       "tema": "Vitrine: Billy Cunningham (1967 e 1983)",
       "data": "2026-12-15"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Simons nas vitórias e nas derrotas",
+      "data": "2026-12-16"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Você sabia? O pior time da história virou campeão (1973 e 1983)",
+      "data": "2026-12-16"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "2001: jogo 7 contra o Raptors",
+      "data": "2026-12-16"
     }
   ],
   "agendas": [
@@ -1589,16 +1608,6 @@
     }
   ],
   "trilhas": [
-    {
-      "estilo": "drumline",
-      "video": "tiktok-historia-pacers.mp4",
-      "data": "2026-11-15"
-    },
-    {
-      "estilo": "arena",
-      "video": "tiktok-posjogo-pacers.mp4",
-      "data": "2026-11-15"
-    },
     {
       "estilo": "trap",
       "video": "tiktok-raiox-pacers.mp4",
@@ -1803,34 +1812,14 @@
       "estilo": "arena",
       "video": "reel-cunningham.mp4",
       "data": "2026-12-15"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-1973-amarelo.mp4 e reel-1973-azul.mp4",
+      "data": "2026-12-16"
     }
   ],
   "fatos": [
-    {
-      "fato": "76ers x Pacers: 4 séries de playoff (1981, 1999, 2000, 2001), 116 a 89 na temporada regular",
-      "canal": "tiktok, x, instagram story",
-      "data": "2026-11-15"
-    },
-    {
-      "fato": "Metro Philadelphia (Tim Sullivan): sem Embiid, bola precisa girar; palpite 113 x 108",
-      "canal": "x",
-      "data": "2026-11-15"
-    },
-    {
-      "fato": "Pré-jogo Pacers: Embiid fora, primeiro duelo 114 x 109",
-      "canal": "todos",
-      "data": "2026-11-15"
-    },
-    {
-      "fato": "Placar 76ers 131 x 124 Pacers; Brown 31, Maxey 27; LeBron passa Jason Kidd (terceiro em assistências, 12.092)",
-      "canal": "x, instagram",
-      "data": "2026-11-15"
-    },
-    {
-      "fato": "LeBron passa Jason Kidd: 12.092 assistências, terceiro da história",
-      "canal": "todos",
-      "data": "2026-11-15"
-    },
     {
       "fato": "Raio-X Pacers: 18 x 8 bolas de três, 20 x 7 contra-ataque (12 de Maxey), 39 x 30 no terceiro quarto, 62 pontos do Pacers no garrafão",
       "canal": "todos",
@@ -2695,10 +2684,40 @@
       "fato": "Rumor: 8 a 12 times podem buscar pivô reserva; 76ers com 1,8 milhão de folga (Chris Hine, Inquirer)",
       "canal": "x",
       "data": "2026-12-15"
+    },
+    {
+      "fato": "LeBron: contra a gente, o Magic parece capaz de ganhar um título; 76ers um passo atrás (Mizell, Inquirer, 15/12)",
+      "canal": "x, instagram",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "67 pontos de diferença somados nas 3 últimas derrotas (17, 18 e 32)",
+      "canal": "x, instagram",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)",
+      "canal": "x, tiktok, instagram story",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "1972-73: 9-73, recorde de derrotas da NBA; campeão dez anos depois, 65 vitórias (Guinness, ESPN, NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "Embiid: 'não tem como continuar assim', sobre a própria mira (Mizell, Inquirer)",
+      "canal": "instagram story",
+      "data": "2026-12-16"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-16 07:53 em andamento",
+    "manha": "2026-12-16 08:30 feito: dia livre, véspera do Mavericks. 13 posts agendados: X 9h LeBron, 12h número 67, 14h Simons, 16h jogo 7 de 2001, 19h30 reel 1973; Instagram 11h story, 12h carrossel 67, 16h carrossel 2001, 19h30 Reel, 20h30 story; TikTok 12h Simons, 18h reel 1973, 21h30 2001. Instagram com 3 no feed: sobra 1 vaga para o radar. Item de promoção na central (o próximo só em 18/12). Envio por link raw.",
     "radar": "2026-12-15 18:00 feito: rumor do mercado de pivôs (Chris Hine), X 18h15. Instagram já com 4 no feed e 2 stories.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2709,86 +2728,86 @@
     {
       "canal": "x",
       "hora": "09:00",
-      "formato": "manchete branca",
-      "gancho": "Brown mira a volta na quinta",
-      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
+      "formato": "direto branco",
+      "gancho": "LeBron sobre o Magic",
+      "fato": "LeBron: contra a gente, o Magic parece capaz de ganhar um título; 76ers um passo atrás (Mizell, Inquirer, 15/12)"
     },
     {
       "canal": "instagram story",
       "hora": "11:00",
-      "formato": "story azul",
-      "gancho": "76ers caiu para terceiro",
-      "fato": "76ers cai do primeiro para o terceiro lugar do Leste: Celtics 18-8, Heat 17-8, 76ers 18-9"
+      "formato": "story branco",
+      "gancho": "Não tem como continuar assim",
+      "fato": "Embiid: 'não tem como continuar assim', sobre a própria mira (Mizell, Inquirer)"
     },
     {
-      "canal": "x, instagram, tiktok",
+      "canal": "x",
       "hora": "12:00",
-      "formato": "carrossel (capa azul)",
-      "gancho": "Raio-X de Magic 133 x 101 76ers",
-      "fato": "Raio-X Magic: rebotes 25 x 49, 56% de acerto do Magic, 52 pontos de Suggs e Black (ESPN)"
+      "formato": "numero azul",
+      "gancho": "67 pontos em 3 derrotas",
+      "fato": "67 pontos de diferença somados nas 3 últimas derrotas (17, 18 e 32)"
+    },
+    {
+      "canal": "instagram",
+      "hora": "12:00",
+      "formato": "carrossel (capa amarela)",
+      "gancho": "3 derrotas, 67 pontos de diferença",
+      "fato": "67 pontos de diferença somados nas 3 últimas derrotas (17, 18 e 32)"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "12:00",
+      "formato": "carrossel (capa amarela)",
+      "gancho": "Quando Simons acerta, o 76ers vence?",
+      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
     },
     {
       "canal": "x",
       "hora": "14:00",
-      "formato": "manchete branca",
-      "gancho": "RUMOR: pivô reserva",
-      "fato": "Rumor: pivô reserva é prioridade no mercado (Shams Charania, ESPN)"
+      "formato": "comparativo branco",
+      "gancho": "Simons nas vitórias e nas derrotas",
+      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
     },
     {
       "canal": "x",
       "hora": "16:00",
-      "formato": "numero azul",
-      "gancho": "Do primeiro para o terceiro lugar",
-      "fato": "76ers cai do primeiro para o terceiro lugar do Leste: Celtics 18-8, Heat 17-8, 76ers 18-9"
+      "formato": "numero azul e lista",
+      "gancho": "2001: o último arremesso de Carter",
+      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
     },
     {
       "canal": "instagram",
       "hora": "16:00",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "Brown mira a volta na quinta",
-      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
-    },
-    {
-      "canal": "x",
-      "hora": "17:30",
-      "formato": "manchete branca",
-      "gancho": "OPINIÃO: Barlow só 14 minutos",
-      "fato": "Na Filadélfia: Barlow só 14 minutos, melhor defensor desde que voltou (Aaronson, PhillyVoice)"
+      "formato": "carrossel (capa azul)",
+      "gancho": "Errou no último segundo",
+      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "Brown mira a volta na quinta",
-      "fato": "Jaylen Brown mira a volta na quinta, contra o Mavericks (Mizell, Inquirer); 3-5 nos 8 jogos sem ele"
+      "formato": "reel (gancho azul, drumline)",
+      "gancho": "O pior time da história virou campeão?",
+      "fato": "1972-73: 9-73, recorde de derrotas da NBA; campeão dez anos depois, 65 vitórias (Guinness, ESPN, NBA.com)"
     },
     {
       "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "reel (gancho azul, arena)",
-      "gancho": "Quem foi campeão jogando e treinando?",
-      "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)"
+      "formato": "reel (gancho amarelo, drumline)",
+      "gancho": "O pior time da história virou campeão?",
+      "fato": "1972-73: 9-73, recorde de derrotas da NBA; campeão dez anos depois, 65 vitórias (Guinness, ESPN, NBA.com)"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
-      "formato": "story amarelo",
-      "gancho": "Quem você traria de pivô reserva?",
-      "fato": "Rumor: pivô reserva é prioridade no mercado (Shams Charania, ESPN)"
+      "formato": "story azul",
+      "gancho": "11,1 nas vitórias, 6,9 nas derrotas",
+      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
     },
     {
       "canal": "tiktok",
       "hora": "21:30",
-      "formato": "reel (gancho azul, arena)",
-      "gancho": "Quem foi campeão jogando e treinando?",
-      "fato": "Billy Cunningham campeão como jogador (1967) e técnico (1983) (NBA.com, Wikipedia)"
-    },
-    {
-      "canal": "x",
-      "hora": "18h15",
-      "formato": "numero",
-      "gancho": "o 76ers não está sozinho na busca por um pivô reserva",
-      "fato": "8 a 12 times na mesma busca (Hine)"
+      "formato": "carrossel (capa amarela)",
+      "gancho": "Errou no último segundo",
+      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
     }
   ],
   "fios": [
