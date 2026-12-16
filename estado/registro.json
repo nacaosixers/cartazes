@@ -799,6 +799,12 @@
       "titulo": "Kyle Neubeck (PHLY): defesa de Maxey e leituras de Embiid, críticas às escalações de Nurse",
       "data": "2026-12-16",
       "status": "sem uso"
+    },
+    {
+      "url": "https://www.phillyvoice.com/new-76ers-flyers-arena-philly-mayor-parker/",
+      "titulo": "Michaela Althouse (PhillyVoice): prefeita diz que acordo da nova arena está muito perto",
+      "data": "2026-12-16",
+      "status": "agendado"
     }
   ],
   "curiosidades": [
@@ -2714,11 +2720,21 @@
       "fato": "Embiid: 'não tem como continuar assim', sobre a própria mira (Mizell, Inquirer)",
       "canal": "instagram story",
       "data": "2026-12-16"
+    },
+    {
+      "fato": "Nova arena: prefeita quer acordo até o Ano-Novo; terreno do antigo Spectrum, obra de 2027 a 2030",
+      "canal": "x",
+      "data": "2026-12-16"
+    },
+    {
+      "fato": "Nova arena: prefeita quer acordo até o Ano-Novo; terreno do antigo Spectrum, obra de 2027 a 2030",
+      "canal": "instagram",
+      "data": "2026-12-16"
     }
   ],
   "rodadas": {
     "manha": "2026-12-16 08:30 feito: dia livre, véspera do Mavericks. 13 posts agendados: X 9h LeBron, 12h número 67, 14h Simons, 16h jogo 7 de 2001, 19h30 reel 1973; Instagram 11h story, 12h carrossel 67, 16h carrossel 2001, 19h30 Reel, 20h30 story; TikTok 12h Simons, 18h reel 1973, 21h30 2001. Instagram com 3 no feed: sobra 1 vaga para o radar. Item de promoção na central (o próximo só em 18/12). Envio por link raw.",
-    "radar": "2026-12-16 12:51 em andamento",
+    "radar": "2026-12-16 13:05 feito: nova arena (PhillyVoice), X 13h16 e Instagram 17h45. Instagram fica com 4 no feed e 2 stories. Volta de Brown/Wade e rumor do Davis já tinham saído em 15/12.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2808,6 +2824,20 @@
       "formato": "carrossel (capa amarela)",
       "gancho": "Errou no último segundo",
       "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
+    },
+    {
+      "canal": "x",
+      "hora": "13:16",
+      "formato": "manchete branca + lista",
+      "gancho": "Casa nova do 76ers está perto",
+      "fato": "Acordo da nova arena até o Ano-Novo"
+    },
+    {
+      "canal": "instagram",
+      "hora": "17:45",
+      "formato": "carrossel (capa branca)",
+      "gancho": "Casa nova do 76ers está perto",
+      "fato": "Acordo da nova arena até o Ano-Novo"
     }
   ],
   "fios": [

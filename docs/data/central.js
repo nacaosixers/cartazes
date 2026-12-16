@@ -1,18 +1,18 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quarta, 16/12, às 8h25",
+ "atualizado": "quarta, 16/12, às 13h05",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
   "data": "Quarta, 16/12",
-  "resumo": "Dia livre, véspera de 76ers x Mavericks. O assunto é a sequência de 4 derrotas, com as cobranças de LeBron e Embiid, e o jogo 7 de 2001 contra o Raptors.",
+  "resumo": "Dia livre, véspera de 76ers x Mavericks. O assunto é a sequência de 4 derrotas, com as cobranças de LeBron e Embiid, e o jogo 7 de 2001 contra o Raptors. No radar das 12h51, a nova arena.",
   "itens": [
    {
     "tipo": "LeBron sobre o Magic",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "9h no X",
     "img": "img/hoje/1612-direto-lebron.png",
     "arquivo": "direto-lebron.png",
@@ -23,7 +23,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Story: Embiid, não tem como continuar assim",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "11h no Instagram",
     "img": "img/hoje/1612-story-embiid-base.png",
     "arquivo": "story-embiid.png",
@@ -33,7 +33,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Número do dia: 67 pontos em 3 derrotas",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "12h no X e no Instagram (carrossel com LeBron e Embiid)",
     "img": "img/hoje/1612-numero-67.png",
     "arquivo": "numero-67.png",
@@ -45,13 +45,24 @@ window.CENTRAL = {
    {
     "tipo": "Na Filadélfia: Simons nas vitórias e nas derrotas",
     "status": "agendado",
-    "quando": "12h no TikTok (carrossel); 14h no X; 20h30 no Instagram (story)",
+    "quando": "12h no TikTok (já publicado); 14h no X; 20h30 no Instagram (story)",
     "img": "img/hoje/1612-comparativo-simons.png",
     "arquivo": "comparativo-simons.png",
     "x": "Anfernee Simons nas vitórias e nas derrotas do 76ers: 11,1 x 6,9 pontos.",
     "obs": "Números de Adam Aaronson (PhillyVoice), lidos no Hoops Rumors (Rory Maher, 13/12). Vão até 12/12: não incluem o jogo de 14/12.",
     "link": "https://www.hoopsrumors.com/2026/12/sixers-notes-losing-streak-maxey-embiid-simons-barlow.html",
     "linkTexto": "Ler a nota"
+   },
+   {
+    "tipo": "Notícia: acordo da nova arena está perto",
+    "status": "agendado",
+    "quando": "13h16 no X; 17h45 no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/1612-noticia-arena.png",
+    "arquivo": "noticia-arena.png",
+    "x": "O 76ers está perto de acertar a casa nova.",
+    "obs": "Discurso da prefeita Cherelle Parker na terça, por Michaela Althouse (PhillyVoice, 15/12). Meta: acordo até o Ano-Novo; a Câmara Municipal ainda precisa aprovar. Obra de 2027 a 2030. Anos do 76ers no Spectrum: Wikipedia e Clio.",
+    "link": "https://www.phillyvoice.com/new-76ers-flyers-arena-philly-mayor-parker/",
+    "linkTexto": "Ler a matéria"
    },
    {
     "tipo": "2001: 25 anos, o jogo 7 contra o Raptors",
