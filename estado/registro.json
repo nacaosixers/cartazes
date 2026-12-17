@@ -189,18 +189,6 @@
   ],
   "noticias": [
     {
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/lebron-james-didnt-foresee-historical-nba-moment-in-76ers-pacers-game/",
-      "titulo": "LeBron passa Jason Kidd: terceiro em assistências (12.092)",
-      "data": "2026-11-16",
-      "status": "agendado"
-    },
-    {
-      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-vs-nets-injury-report-lebron-james-status-joel-embiid-update-dominick-barlow-nba/",
-      "titulo": "LeBron fora contra o Nets (controle das costas); Embiid dúvida",
-      "data": "2026-11-16",
-      "status": "agendado"
-    },
-    {
       "url": "https://www.inquirer.com/sixers/jaylen-brown-injury-status-orlando-magic-20261117.html",
       "titulo": "Jaylen Brown fora contra o Magic (posterior da coxa esquerda)",
       "data": "2026-11-18",
@@ -817,6 +805,30 @@
       "titulo": "Kris Rhim (ESPN): Nurse minimiza rumor de troca de Embiid por Davis",
       "data": "2026-12-16",
       "status": "agendado (radar, X 20h45)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/",
+      "titulo": "Adam Aaronson (PhillyVoice): relatório de lesões, Brown, Wade e Philon Jr. questionáveis",
+      "data": "2026-12-17",
+      "status": "agendado (pré-jogo e aquecimento)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-trade-rumors-nick-nurse-anthony-davis-nba-trade-deadline-20261216.html",
+      "titulo": "Gina Mizell (Inquirer): ataque sem Brown foi o 29º da NBA",
+      "data": "2026-12-17",
+      "status": "agendado (X 15h30, Instagram e TikTok 12h)"
+    },
+    {
+      "url": "https://www.nba.com/mavs/news/flagg-scored-35-and-added-a-career-high-13-assists-to-lead-mavs-to-124-118-win-over-nets",
+      "titulo": "NBA.com (Mavericks): Flagg a 1 jogo de 30 pontos do recorde de LeBron",
+      "data": "2026-12-17",
+      "status": "agendado (reel 18h)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/nba-power-rankings-sixers-tyrese-maxey-20261216.html",
+      "titulo": "Mike Livingston (Inquirer): 76ers cai nos rankings (ESPN 8, NBA.com 10, NBC 10, CBS 15)",
+      "data": "2026-12-17",
+      "status": "sem uso"
     }
   ],
   "curiosidades": [
@@ -951,13 +963,13 @@
     {
       "tema": "Você sabia? 9-73 em 1972-73 e campeão em 1983",
       "data": "2026-12-16"
+    },
+    {
+      "tema": "História do confronto: Edgecombe x Flagg e 5 vitórias seguidas contra o Mavericks",
+      "data": "2026-12-17"
     }
   ],
   "reels": [
-    {
-      "tema": "História Nets x 76ers: 1984, o Nets derrubou o campeão",
-      "data": "2026-11-16"
-    },
     {
       "tema": "Vitrine: Adivinha quem é (Julius Erving: mais de 30 mil pontos ABA+NBA, MVP 1980-81, Hall da Fama 1993)",
       "data": "2026-11-17"
@@ -1097,6 +1109,10 @@
     {
       "tema": "O pior time da história virou campeão? (9-73 em 1972-73, título em 1983)",
       "data": "2026-12-16"
+    },
+    {
+      "tema": "Flagg iguala LeBron hoje? (19 de 20 jogos de 30+ antes dos 20 anos)",
+      "data": "2026-12-17"
     }
   ],
   "prejogos": [
@@ -1160,6 +1176,11 @@
       "jogo": "Magic x 76ers",
       "data": "2026-12-14",
       "canais": "x 12h, instagram 12h (carrossel), tiktok 12h (carrossel)"
+    },
+    {
+      "jogo": "76ers x Mavericks",
+      "data": "2026-12-17",
+      "publicado": "X, Instagram e TikTok 12h"
     }
   ],
   "posjogo": [
@@ -1201,21 +1222,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Reel",
-      "tema": "Raio-X Pacers: 18 x 8 de três, 20 x 7 contra-ataque, 39 x 30 no terceiro quarto",
-      "data": "2026-11-16"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo Nets x 76ers: comparativo, pré-jogo, Na Filadélfia",
-      "data": "2026-11-16"
-    },
-    {
-      "formato": "História do confronto",
-      "tema": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos",
-      "data": "2026-11-16"
-    },
     {
       "formato": "Placar em vídeo",
       "tema": "Nets 123 x 135 76ers: Embiid 37 na volta, Maxey 24 e 9 assistências, 12-3",
@@ -1605,6 +1611,16 @@
       "formato": "Carrossel",
       "tema": "2001: jogo 7 contra o Raptors",
       "data": "2026-12-16"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Mavericks (comparativo últimos 5, prejogo, ataque sem Brown, palpite)",
+      "data": "2026-12-17"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Flagg iguala LeBron hoje?",
+      "data": "2026-12-17"
     }
   ],
   "agendas": [
@@ -1626,16 +1642,6 @@
     }
   ],
   "trilhas": [
-    {
-      "estilo": "trap",
-      "video": "tiktok-raiox-pacers.mp4",
-      "data": "2026-11-16"
-    },
-    {
-      "estilo": "drumline",
-      "video": "reel-historia-nets.mp4",
-      "data": "2026-11-16"
-    },
     {
       "estilo": "arena",
       "video": "tiktok-posjogo-nets.mp4",
@@ -1835,44 +1841,14 @@
       "estilo": "drumline",
       "video": "reel-1973-amarelo.mp4 e reel-1973-azul.mp4",
       "data": "2026-12-16"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-flagg-azul.mp4 e reel-flagg-amarelo.mp4",
+      "data": "2026-12-17"
     }
   ],
   "fatos": [
-    {
-      "fato": "Raio-X Pacers: 18 x 8 bolas de três, 20 x 7 contra-ataque (12 de Maxey), 39 x 30 no terceiro quarto, 62 pontos do Pacers no garrafão",
-      "canal": "todos",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "Pré-jogo Nets x 76ers: Embiid dúvida (ESPN), segundo jogo em duas noites, 11-3 x 3-9",
-      "canal": "todos",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "Na Filadélfia: Bryan Toporek (Liberty Ballers) e a falta de pivô reserva",
-      "canal": "x, instagram story, tiktok",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "Comparativo Nets x 76ers: 112,6 x 110,2 pontos, 110,4 x 116,4 sofridos, 76ers 5-1 fora, Nets 1-3 em casa",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "1984: Nets 3-2 no 76ers campeão, visitante venceu os 5 jogos; 76ers 3 x 1 em séries (1979, 2019, 2023)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "LeBron terceiro em assistências na história (12.092, passou Kidd)",
-      "canal": "x",
-      "data": "2026-11-16"
-    },
-    {
-      "fato": "LeBron fora contra o Nets (controle das costas, segundo jogo em duas noites); Embiid dúvida",
-      "canal": "x",
-      "data": "2026-11-16"
-    },
     {
       "fato": "Placar Nets 123 x 135 76ers: Embiid 37 na volta (13 de 22, 9 de 10 nos lances livres), Maxey 24 e 9 assistências, Edgecombe 14 e 9 rebotes, sem LeBron, maior vantagem 24, 12-3",
       "canal": "todos",
@@ -2752,10 +2728,45 @@
       "fato": "Nurse sobre os rumores de Embiid: vão soltar o nome que quiserem (Kris Rhim, ESPN)",
       "canal": "x",
       "data": "2026-12-16"
+    },
+    {
+      "fato": "Pré-jogo Mavericks: 18-9 x 15-10, 4 derrotas seguidas, Brown e Wade dúvida (PhillyVoice)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "Últimos 5 jogos: 1 x 3 vitórias, 102,2 x 118,0 pontos, 114,2 x 110,0 sofridos (Sports Mole, conferido nos placares)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "Na Filadélfia: ataque sem Brown foi o 29º da NBA, 105,5 pontos por 100 posses em 8 jogos (Gina Mizell, Inquirer, 16/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "Edgecombe x Flagg em 2025-26: 26 x 24 (20/12/2025, 121 x 114) e 23 x 12 (1/1/2026, 123 x 108) (AP, CBS Sports)",
+      "canal": "x, instagram",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "Flagg tem 19 jogos de 30+ antes dos 20 anos; recorde de LeBron é 20; aniversário em 21/12 (NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "76ers venceu os últimos 5 contra o Mavericks (desde 3/3/2024); 46 a 43 na história (Champs or Chumps, CBS Sports)",
+      "canal": "x, instagram story",
+      "data": "2026-12-17"
+    },
+    {
+      "fato": "Stories: vem a sexta? e quem marca o Flagg",
+      "canal": "instagram story",
+      "data": "2026-12-17"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-17 07:52 em andamento",
+    "manha": "2026-12-17 08:06 feito: dia de jogo (76ers x Mavericks, 21h). 13 posts agendados: X 12h pré-jogo, 14h Edgecombe x Flagg, 15h30 ataque sem Brown, 16h30 comparativo, 18h reel Flagg e LeBron, 20h aquecimento; Instagram 12h carrossel, 15h carrossel, 18h Reel, stories 13h30 e 20h; TikTok 12h carrossel, 18h reel. Sobram 2 vagas no X e 1 no feed do Instagram para o radar. Sem item de promoção (o próximo é 18/12). O radar deve conferir Brown, Wade e Irving e corrigir o aquecimento.",
     "radar": "2026-12-16 17:58 feito: Brown e Wade em treino completo (X 18h10) e Nurse sobre os rumores de Embiid (X 20h45). X fica com 8 no dia; Instagram (4 no feed e 2 stories) e TikTok (3) já estavam cheios.",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
@@ -2765,115 +2776,87 @@
   "plano": [
     {
       "canal": "x",
-      "hora": "09:00",
-      "formato": "direto branco",
-      "gancho": "LeBron sobre o Magic",
-      "fato": "LeBron: contra a gente, o Magic parece capaz de ganhar um título; 76ers um passo atrás (Mizell, Inquirer, 15/12)"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "story branco",
-      "gancho": "Não tem como continuar assim",
-      "fato": "Embiid: 'não tem como continuar assim', sobre a própria mira (Mizell, Inquirer)"
-    },
-    {
-      "canal": "x",
       "hora": "12:00",
-      "formato": "numero azul",
-      "gancho": "67 pontos em 3 derrotas",
-      "fato": "67 pontos de diferença somados nas 3 últimas derrotas (17, 18 e 32)"
+      "formato": "prejogo amarelo",
+      "gancho": "Hoje tem 76ers x Mavericks",
+      "fato": "4 derrotas seguidas, mas 5 vitórias seguidas contra o Mavericks; Brown e Wade dúvida"
     },
     {
       "canal": "instagram",
       "hora": "12:00",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "3 derrotas, 67 pontos de diferença",
-      "fato": "67 pontos de diferença somados nas 3 últimas derrotas (17, 18 e 32)"
+      "formato": "carrossel (capa comparativo azul)",
+      "gancho": "1 vitória em 5 x 3 em 5",
+      "fato": "Últimos 5 jogos: 102,2 x 118,0 pontos, 114,2 x 110,0 sofridos"
     },
     {
       "canal": "tiktok",
       "hora": "12:00",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "Quando Simons acerta, o 76ers vence?",
-      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
+      "formato": "carrossel (capa comparativo azul)",
+      "gancho": "Onde assistir 76ers x Mavericks",
+      "fato": "Últimos 5 jogos e pré-jogo"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "13:30",
+      "formato": "story azul",
+      "gancho": "5 vitórias seguidas contra o Mavericks",
+      "fato": "76ers venceu os últimos 5 contra o Mavericks"
     },
     {
       "canal": "x",
       "hora": "14:00",
-      "formato": "comparativo branco",
-      "gancho": "Simons nas vitórias e nas derrotas",
-      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
-    },
-    {
-      "canal": "x",
-      "hora": "16:00",
-      "formato": "numero azul e lista",
-      "gancho": "2001: o último arremesso de Carter",
-      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
+      "formato": "numero azul",
+      "gancho": "Edgecombe levou a melhor sobre Flagg",
+      "fato": "Edgecombe 49 x 36 Flagg nos 2 duelos (26 x 24 e 23 x 12)"
     },
     {
       "canal": "instagram",
-      "hora": "16:00",
-      "formato": "carrossel (capa azul)",
-      "gancho": "Errou no último segundo",
-      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
+      "hora": "15:00",
+      "formato": "carrossel (capa amarela)",
+      "gancho": "Edgecombe levou a melhor sobre Flagg",
+      "fato": "Edgecombe 49 x 36 Flagg nos 2 duelos (26 x 24 e 23 x 12)"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca",
+      "gancho": "Sem Brown, o segundo pior ataque da NBA",
+      "fato": "105,5 pontos por 100 posses nos 8 jogos sem Brown, 29º da NBA (Mizell, Inquirer)"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo branco",
+      "gancho": "Últimos 5 jogos",
+      "fato": "Últimos 5 jogos: 1 x 3 vitórias, 102,2 x 118,0 pontos"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "18:00",
+      "formato": "reel (gancho azul, house)",
+      "gancho": "Flagg iguala LeBron hoje?",
+      "fato": "Flagg 19 jogos de 30+ antes dos 20 anos; recorde de LeBron, 20"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel (gancho azul, drumline)",
-      "gancho": "O pior time da história virou campeão?",
-      "fato": "1972-73: 9-73, recorde de derrotas da NBA; campeão dez anos depois, 65 vitórias (Guinness, ESPN, NBA.com)"
+      "formato": "reel (gancho amarelo, house)",
+      "gancho": "Flagg iguala LeBron hoje?",
+      "fato": "Flagg 19 jogos de 30+ antes dos 20 anos; recorde de LeBron, 20"
     },
     {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel (gancho amarelo, drumline)",
-      "gancho": "O pior time da história virou campeão?",
-      "fato": "1972-73: 9-73, recorde de derrotas da NBA; campeão dez anos depois, 65 vitórias (Guinness, ESPN, NBA.com)"
+      "canal": "x",
+      "hora": "20:00",
+      "formato": "texto (aquecimento)",
+      "gancho": "Falta 1 hora",
+      "fato": "18-9, 4 derrotas, Brown e Wade dúvida, palpite 114 x 109"
     },
     {
       "canal": "instagram story",
-      "hora": "20:30",
-      "formato": "story azul",
-      "gancho": "11,1 nas vitórias, 6,9 nas derrotas",
-      "fato": "Simons 11,1 pontos e 41,1% de três nas vitórias x 6,9 e 28,9% nas derrotas, até 12/12 (Aaronson, PhillyVoice, via Hoops Rumors)"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "Errou no último segundo",
-      "fato": "2001, jogo 7 contra o Raptors (20/5/2001): 88 x 87, Iverson 16 assistências, Carter errou o último arremesso (ESPN, Inquirer)"
-    },
-    {
-      "canal": "x",
-      "hora": "13:16",
-      "formato": "manchete branca + lista",
-      "gancho": "Casa nova do 76ers está perto",
-      "fato": "Acordo da nova arena até o Ano-Novo"
-    },
-    {
-      "canal": "instagram",
-      "hora": "17:45",
-      "formato": "carrossel (capa branca)",
-      "gancho": "Casa nova do 76ers está perto",
-      "fato": "Acordo da nova arena até o Ano-Novo"
-    },
-    {
-      "canal": "x",
-      "hora": "18:10",
-      "formato": "manchete branca",
-      "gancho": "Brown e Wade fazem treino completo",
-      "fato": "Brown e Wade em treino completo na véspera do Mavericks; não jogam desde 25/11 (Aaronson, PhillyVoice)"
-    },
-    {
-      "canal": "x",
-      "hora": "20:45",
-      "formato": "direto branco",
-      "gancho": "Embiid trocado por Davis?",
-      "fato": "Nurse sobre os rumores de Embiid: vão soltar o nome que quiserem (Kris Rhim, ESPN)"
+      "hora": "20:00",
+      "formato": "story amarelo",
+      "gancho": "Quem marca o Flagg?",
+      "fato": "Edgecombe, LeBron ou Barlow"
     }
   ],
   "fios": [
@@ -3010,8 +2993,16 @@
       "valor": "3-5 em 8 jogos seguidos",
       "ate": "jogo de 14/12 (Magic)",
       "fonte": "placares do registro; Inquirer (8 jogos)",
-      "ultimo_post": "15/12 (Instagram e TikTok)",
-      "proximo_marco": "a volta dele, prevista para 17/12"
+      "ultimo_post": "17/12 (ataque 29º sem ele, todos os canais)",
+      "proximo_marco": "a volta dele; é dúvida para 17/12"
+    },
+    {
+      "fio": "Vitórias seguidas contra o Mavericks",
+      "valor": "5 (desde 3/3/2024); 46 a 43 na história",
+      "ate": "jogo de 1/1/2026",
+      "fonte": "Champs or Chumps e CBS Sports",
+      "ultimo_post": "17/12 (X e story)",
+      "proximo_marco": "jogo de 17/12; depois 15/2 em Dallas"
     }
   ],
   "fila_pautas": [],
