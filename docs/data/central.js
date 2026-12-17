@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 17/12, às 08h06",
+ "atualizado": "quinta, 17/12, às 13h05",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
@@ -20,6 +20,16 @@ window.CENTRAL = {
     "obs": "Brown, Wade e Philon Jr. questionáveis no relatório de quarta (Adam Aaronson, PhillyVoice). Transmissão: Hoop78 e Antenados na TV. Cinco vitórias seguidas contra o Mavericks: Champs or Chumps e CBS Sports.",
     "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/",
     "linkTexto": "Ler o relatório"
+   },
+   {
+    "tipo": "Bastidor: Embiid e as crianças no centro de treino",
+    "status": "agendado",
+    "quando": "13h16 no X; 16h30 no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/1712-direto-embiid-criancas.png",
+    "arquivo": "direto-embiid-criancas.png",
+    "obs": "Ariel Simpson (Inquirer, 16/12).",
+    "link": "https://www.inquirer.com/sixers/sixers-joel-embiid-chick-fil-a-philadelphia-youth-20261216.html",
+    "linkTexto": "Ler a matéria"
    },
    {
     "tipo": "Story: 5 vitórias seguidas contra o Mavericks",

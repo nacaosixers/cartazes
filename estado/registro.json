@@ -829,6 +829,18 @@
       "titulo": "Mike Livingston (Inquirer): 76ers cai nos rankings (ESPN 8, NBA.com 10, NBC 10, CBS 15)",
       "data": "2026-12-17",
       "status": "sem uso"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-chick-fil-a-philadelphia-youth-20261216.html",
+      "titulo": "Ariel Simpson (Inquirer): Embiid recebe crianças no centro de treino do 76ers",
+      "data": "2026-12-17",
+      "status": "agendado (radar, X 13h16, Instagram 16h30)"
+    },
+    {
+      "url": "https://www.nba.com/sixers/news/sixers-vs-mavericks-specter-edition-game-preview-injury-report-and-how-to-watch-12-17-2026",
+      "titulo": "Matt Murphy (sixers.com): prévia; Maxey com 35,0 pontos de média nos 3 últimos contra o Mavericks; 1 ponto separa os times em 89 jogos (falta segunda fonte)",
+      "data": "2026-12-17",
+      "status": "sem uso"
     }
   ],
   "curiosidades": [
@@ -2763,11 +2775,16 @@
       "fato": "Stories: vem a sexta? e quem marca o Flagg",
       "canal": "instagram story",
       "data": "2026-12-17"
+    },
+    {
+      "fato": "Embiid recebeu dezenas de crianças no centro de treino, em Camden, 16/12 (Ariel Simpson, Inquirer)",
+      "canal": "x, instagram",
+      "data": "2026-12-17"
     }
   ],
   "rodadas": {
     "manha": "2026-12-17 08:06 feito: dia de jogo (76ers x Mavericks, 21h). 13 posts agendados: X 12h pré-jogo, 14h Edgecombe x Flagg, 15h30 ataque sem Brown, 16h30 comparativo, 18h reel Flagg e LeBron, 20h aquecimento; Instagram 12h carrossel, 15h carrossel, 18h Reel, stories 13h30 e 20h; TikTok 12h carrossel, 18h reel. Sobram 2 vagas no X e 1 no feed do Instagram para o radar. Sem item de promoção (o próximo é 18/12). O radar deve conferir Brown, Wade e Irving e corrigir o aquecimento.",
-    "radar": "2026-12-16 17:58 feito: Brown e Wade em treino completo (X 18h10) e Nurse sobre os rumores de Embiid (X 20h45). X fica com 8 no dia; Instagram (4 no feed e 2 stories) e TikTok (3) já estavam cheios.",
+    "radar": "2026-12-17 13:05 feito: Embiid e as crianças no centro de treino (X 13h16, Instagram 16h30). Lesões sem mudança até 12h (Brown, Wade e Philon Jr. questionáveis; Mavericks sem relatório): o aquecimento ficou igual. X com 7 no dia (1 vaga para o radar das 17h51) e feed do Instagram cheio (4).",
     "posjogo": "2026-12-14 23:27 feito pelo Claude na conversa (Magic 133 x 101 76ers)",
     "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
