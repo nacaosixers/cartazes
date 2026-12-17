@@ -1,0 +1,58 @@
+{
+ "cenas": [
+  {
+   "papel": "azul",
+   "kicker": "76ers x Mavericks, 21h",
+   "linhas": [
+    [
+     "Flagg iguala",
+     "an",
+     "creme",
+     240
+    ],
+    [
+     "LeBron",
+     "as",
+     "amarelo",
+     320
+    ],
+    [
+     "hoje?",
+     "an",
+     "creme",
+     240
+    ]
+   ]
+  },
+  {
+   "papel": "branco",
+   "kicker": "Cooper Flagg, 19 anos",
+   "numero": "19",
+   "rotulo": "jogos de 30+ pontos",
+   "texto": "Recorde de adolescente: 20, de LeBron"
+  },
+  {
+   "papel": "amarelo",
+   "kicker": "E LeBron está do outro lado",
+   "linhas": [
+    [
+     "Flagg faz 30",
+     "an",
+     "azul",
+     230
+    ],
+    [
+     "no 76ers?",
+     "as",
+     "vermelho",
+     260
+    ]
+   ],
+   "texto": "A) Sim B) Não"
+  }
+ ],
+ "cta": true,
+ "trilha": true,
+ "estilo": "house",
+ "semente": 1712
+}
