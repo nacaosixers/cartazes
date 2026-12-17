@@ -1,18 +1,18 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 17/12, às 13h05",
+ "atualizado": "quinta, 17/12, às 17h56",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "18 vitórias e 9 derrotas",
  "hoje": {
   "data": "Quinta, 17/12",
-  "resumo": "Dia de 76ers x Mavericks, 21h. O 76ers tenta parar a sequência de 4 derrotas, Brown e Wade são dúvida, e Cooper Flagg pode igualar um recorde de LeBron James.",
+  "resumo": "Dia de 76ers x Mavericks, 21h. Kyrie Irving está fora, Brown e Wade seguem dúvida, o 76ers tenta parar a sequência de 4 derrotas, e Cooper Flagg pode igualar um recorde de LeBron James.",
   "itens": [
    {
     "tipo": "Pré-jogo: 76ers x Mavericks",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "12h no X; 12h no Instagram e no TikTok (carrossel com comparativo, ataque sem Brown e palpite)",
     "img": "img/hoje/1712-prejogo-mavericks.png",
     "arquivo": "prejogo-mavericks.png",
@@ -23,7 +23,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Bastidor: Embiid e as crianças no centro de treino",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "13h16 no X; 16h30 no Instagram (carrossel com pergunta)",
     "img": "img/hoje/1712-direto-embiid-criancas.png",
     "arquivo": "direto-embiid-criancas.png",
@@ -33,7 +33,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Story: 5 vitórias seguidas contra o Mavericks",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "13h30 no Instagram",
     "img": "img/hoje/1712-story-5-base.png",
     "arquivo": "story-5.png",
@@ -43,7 +43,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "O duelo: Edgecombe x Flagg",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "14h no X; 15h no Instagram (carrossel)",
     "img": "img/hoje/1712-numero-edgecombe.png",
     "arquivo": "numero-edgecombe.png",
@@ -53,7 +53,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "Na Filadélfia: sem Brown, o segundo pior ataque da NBA",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "15h30 no X",
     "img": "img/hoje/1712-manchete-ataque.png",
     "arquivo": "manchete-ataque.png",
@@ -63,7 +63,7 @@ window.CENTRAL = {
    },
    {
     "tipo": "O confronto em números: últimos 5 jogos",
-    "status": "agendado",
+    "status": "publicado",
     "quando": "16h30 no X",
     "img": "img/hoje/1712-comparativo-branco.png",
     "arquivo": "comparativo-branco.png",
@@ -82,11 +82,21 @@ window.CENTRAL = {
     "linkTexto": "Ver o vídeo"
    },
    {
+    "tipo": "Rumor: Embiid por Davis? Nada avançado",
+    "status": "agendado",
+    "quando": "18h25 no X",
+    "img": "img/hoje/1712-manchete-embiid-davis.png",
+    "arquivo": "manchete-embiid-davis.png",
+    "obs": "Tony Jones (The Athletic), via Liberty Ballers e BasketNews.",
+    "link": "https://sports.yahoo.com/nba/articles/report-sixers-not-seriously-engaged-161302604.html",
+    "linkTexto": "Ler a matéria"
+   },
+   {
     "tipo": "Aquecimento: falta 1 hora",
     "status": "agendado",
     "quando": "20h no X (texto)",
-    "obs": "Se o relatório de lesões mudar, o radar corrige o texto.",
-    "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/",
+    "obs": "Corrigido pelo radar às 17h53: Kyrie Irving fora (Marc Stein); Brown e Wade eram dúvida até o começo da tarde.",
+    "link": "https://athlonsports.com/nba/philadelphia-76ers/dallas-mavericks-vs-philadelphia-76ers-injury-report-december-17-2026",
     "linkTexto": "Ler o relatório"
    },
    {
@@ -114,7 +124,8 @@ window.CENTRAL = {
   "pontos": [
    "Campanha: 76ers 18-9 (10-5 em casa), com 4 derrotas seguidas; Mavericks 15-10 (6-5 fora), com 3 vitórias seguidas.",
    "Últimos 5 jogos: 76ers 1-4, 102,2 pontos e 114,2 sofridos; Mavericks 3-2, 118,0 e 110,0. O Mavericks jogou ontem: 124 x 118 no Nets.",
-   "Desfalques do 76ers: Brown, Wade (posterior da coxa) e Philon Jr. (doente) são dúvida; Hukporti fora. Mavericks: Washington, Lively II, De Larrea, Lawal, Howard e Biberovic fora; Irving saiu ontem com dor no joelho esquerdo, sem definição.",
+   "Desfalques do 76ers (relatório das 15h de Brasília): Brown, Wade (posterior da coxa) e Jabari Walker (doente) são dúvida; Philon Jr. é provável; Hukporti fora. Mavericks: Irving (joelho esquerdo), Washington, Lively II, Howard e Biberovic fora; De Larrea improvável; Lawal dúvida.",
+   "Provável escalação do 76ers, se Brown jogar (FanSided): Maxey, Edgecombe, Brown, LeBron e Embiid.",
    "Destaques: Maxey 24,3 pontos; Embiid 19,6, com 40,1% nos arremessos; Flagg 26,0, com 35 em cada um dos 2 últimos jogos.",
    "Retrospecto: 76ers venceu os últimos 5 contra o Mavericks e lidera por 46 a 43. Edgecombe fez 49 pontos nos 2 duelos com Flagg, que fez 36."
   ],
@@ -126,8 +137,8 @@ window.CENTRAL = {
   ],
   "fontes": [
    {
-    "t": "PhillyVoice (lesões)",
-    "u": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/"
+    "t": "Athlon Sports (lesões, 15h)",
+    "u": "https://athlonsports.com/nba/philadelphia-76ers/dallas-mavericks-vs-philadelphia-76ers-injury-report-december-17-2026"
    },
    {
     "t": "Inquirer (ataque sem Brown)",
@@ -140,6 +151,10 @@ window.CENTRAL = {
    {
     "t": "Hoops Nightly (campanhas e lesões)",
     "u": "https://hoopsnightly.com/games/2026-12-17-dal-at-phi"
+   },
+   {
+    "t": "ClutchPoints (Irving fora)",
+    "u": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-kyrie-irving-official-injury-status-76ers-game"
    }
   ]
  },
