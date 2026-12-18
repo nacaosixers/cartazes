@@ -1,0 +1,5 @@
+{"cenas":[
+ {"papel":"azul","kicker":"Você sabia?","linhas":[["O time que","an","creme",230],["parou o","an","creme",230],["Celtics","as","amarelo",320]]},
+ {"papel":"branco","kicker":"Boston, de 1959 a 1966","numero":"8","rotulo":"títulos seguidos do Celtics"},
+ {"papel":"amarelo","kicker":"1967: o 76ers de Wilt venceu e foi campeão","linhas":[["Maior 76ers","an","azul",230],["da história?","as","vermelho",250]],"texto":"A) 1967 B) 1983 C) 2001"}
+],"cta":true,"trilha":true,"estilo":"arena","semente":1967}
