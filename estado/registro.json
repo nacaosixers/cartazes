@@ -883,6 +883,12 @@
       "titulo": "Noah Levick (NBC Sports Philadelphia): observações do Mavericks; 14ª vitória no clutch",
       "data": "2026-12-18",
       "status": "usado como fonte"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-nba-trade-rumors-contract-stats-highlights/",
+      "titulo": "Adam Aaronson (PhillyVoice): Embiid, 'não vou ser trocado', quer jogar por um time só",
+      "data": "2026-12-18",
+      "status": "agendado (radar, X 13h15, Instagram carrossel 14h)"
     }
   ],
   "curiosidades": [
@@ -2885,11 +2891,16 @@
       "fato": "Você sabia? 1967: 76ers 4 x 1 no Celtics, que tinha 8 títulos seguidos (1959 a 1966), e campeão (NBA.com e Inquirer)",
       "canal": "tiktok",
       "data": "2026-12-18"
+    },
+    {
+      "fato": "Embiid: 'Não vou ser trocado'; quer jogar por um time só, é leal (Adam Aaronson, PhillyVoice, 17/12)",
+      "canal": "x, instagram",
+      "data": "2026-12-18"
     }
   ],
   "rodadas": {
     "manha": "2026-12-18 07:55 em andamento",
-    "radar": "2026-12-18 12:53 em andamento",
+    "radar": "2026-12-18 12:58 feito: Embiid 'não vou ser trocado' (X 13h15, Instagram carrossel 14h). X com 5 no dia; feed do Instagram com 4: cheio.",
     "posjogo": "2026-12-17 23:31 feito pelo Claude na conversa (76ers 111 x 108 Mavericks)",
     "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2958,6 +2969,13 @@
       "formato": "reel Você sabia? (gancho azul, arena)",
       "gancho": "O time que parou o Celtics",
       "fato": "1967: 76ers 4 x 1 no Celtics, que tinha 8 títulos seguidos; campeão"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "13:15 (X), 14:00 (Instagram)",
+      "formato": "direto branco + pergunta amarela (carrossel no Instagram)",
+      "gancho": "Embiid: não vou ser trocado",
+      "fato": "fala de Embiid sobre o rumor com Davis (radar)"
     }
   ],
   "fios": [
