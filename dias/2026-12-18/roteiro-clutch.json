@@ -1,0 +1,5 @@
+{"cenas":[
+ {"papel":"amarelo","kicker":"76ers 2026-27","linhas":[["Jogo apertado","an","azul",230],["no fim?","as","vermelho",300],["Chama o 76ers","an","azul",200]]},
+ {"papel":"branco","kicker":"Até 5 pontos nos 5 minutos finais","numero":"14-1","rotulo":"vitórias e derrotas","texto":"A melhor arma do time na temporada"},
+ {"papel":"azul","kicker":"Quinta, contra o Dallas","linhas":[["Edgecombe virou","an","creme",200],["Maxey fechou","as","amarelo",230]],"texto":"Duas bolas de três no fim"}
+],"cta":true,"trilha":true,"estilo":"trap","semente":1812}
