@@ -93,6 +93,12 @@
       "data_jogo": "2026-12-14",
       "publicado": "2026-12-14: X 23h26 (cartaz), Instagram feed em carrossel de 4 (placar, 34 pontos de vantagem, campanha 18-9, pergunta) e story 23h27, TikTok em carrossel de 3 23h27, feitos pelo Claude na conversa",
       "obs": "Quarta derrota seguida; o Magic venceu os dois jogos da série (118-100 no sábado). Magic 19 de 41 de três, 33 assistências, chegou a abrir 34. Mesmo placar de intervalo de sábado (68 x 52). Magic: Black 26 (5 de 6 de três), Suggs 26 pts e 10 reb, Bane 18, da Silva 17, Bitadze 16. 76ers: Embiid 26 (10 de 10 no lance livre), Maxey 15, LeBron 14. Três técnicas do 76ers (Embiid, Caldwell-Pope, Bona). Comentários ao vivo no X: abertura 21h09, 21h17, 21h36, 21h54, intervalo com cartaz 22h12, 22h39, 22h59 e placar 23h26. Campanha 18-9; quinta (17/12) tem 76ers x Mavericks."
+    },
+    {
+      "jogo": "76ers 111 x 108 Mavericks",
+      "data_jogo": "2026-12-17",
+      "publicado": "2026-12-17: X 23h31 (cartaz), Instagram feed em carrossel de 4 (placar, 31 de Maxey, campanha 19-9, pergunta) e story 23h31, TikTok em carrossel de 3 23h31, feitos pelo Claude na conversa",
+      "obs": "Fim da sequência de quatro derrotas. Decidido no fim: 101 x 100 com 3:48, 105 x 102 com 1:30, 110 x 108 a 2 segundos, e LeBron fechou com 1 de 2 nos lances livres. 76ers: Maxey 31 (5 de 8 de três, 8 de 8 nos lances livres), Embiid 30 (terminou com 5 faltas), LeBron 21 (7 de 11), Edgecombe 16. Mavericks: Aldama 23, Flagg 19 pts, 13 reb, 13 ast e 10 perdas de bola (triplo-duplo), Gafford 18, Marshall 15; Kyrie Irving fora. Dallas teve 19 rebotes de ataque e 28 pontos de segunda chance, banco 54 x 7; o 76ers fez 24 pontos em bolas perdidas do Dallas contra 14. Técnicas de Brown e Caleb Martin. Comentários ao vivo no X: abertura 21h09, 21h16, 21h39, 21h55, intervalo com cartaz 22h13, 22h41, 22h54, 23h10, 23h16 e placar 23h31. Campanha 19-9; segunda (21/12) tem Hornets x 76ers, 21h."
     }
   ],
   "raiox": [
@@ -2808,8 +2814,8 @@
   "rodadas": {
     "manha": "2026-12-17 08:06 feito: dia de jogo (76ers x Mavericks, 21h). 13 posts agendados: X 12h pré-jogo, 14h Edgecombe x Flagg, 15h30 ataque sem Brown, 16h30 comparativo, 18h reel Flagg e LeBron, 20h aquecimento; Instagram 12h carrossel, 15h carrossel, 18h Reel, stories 13h30 e 20h; TikTok 12h carrossel, 18h reel. Sobram 2 vagas no X e 1 no feed do Instagram para o radar. Sem item de promoção (o próximo é 18/12). O radar deve conferir Brown, Wade e Irving e corrigir o aquecimento.",
     "radar": "2026-12-17 17:56 feito: rumor Embiid por Davis sem negociação séria (X 18h25) e aquecimento corrigido (Irving fora; Brown e Wade ainda dúvida). Cola atualizada. X com 8 no dia e feed do Instagram com 4: cheios.",
-    "posjogo": "2026-12-17 23:28 em andamento (76ers x Mavericks)",
-    "aovivo": "2026-12-04: nenhum comentário ao vivo no Hawks x 76ers: a tarefa diária falhou de novo e a conversa não tinha nada marcado. Tarefa diária do ao vivo desligada a pedido do Rodrigo (04/12). Daqui em diante os jogos rodam pela conversa, com despertadores marcados com antecedência.",
+    "posjogo": "2026-12-17 23:31 feito pelo Claude na conversa (76ers 111 x 108 Mavericks)",
+    "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou"
   },
@@ -3045,7 +3051,9 @@
       "proximo_marco": "jogo de 17/12; depois 15/2 em Dallas"
     }
   ],
-  "fila_pautas": [],
+  "fila_pautas": [
+    "Campanha no clutch (fio): vitória apertada sobre o Dallas em 17/12 (111 x 108, diferença de até 5 pontos nos minutos finais). Conferir com fonte se a campanha no clutch foi a 14-1 antes de usar."
+  ],
   "promovidos": [
     {
       "canal": "tiktok",
