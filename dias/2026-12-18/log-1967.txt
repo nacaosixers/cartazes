@@ -1,0 +1,3 @@
+trilha: arena
+reel-1967.mp4 12.2s 2.4 + 3.0 + 4.4 + 2.4
+capa_ms=500  (use este numero como thumbnailOffset no Instagram e no TikTok)

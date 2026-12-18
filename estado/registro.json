@@ -191,6 +191,12 @@
       "data_jogo": "2026-12-14",
       "carrossel": "2026-12-15 12h (X 4 imagens, Instagram 6)",
       "tiktok": "2026-12-15 12h (carrossel)"
+    },
+    {
+      "jogo": "76ers 111 x 108 Mavericks",
+      "data_jogo": "2026-12-17",
+      "carrossel": "2026-12-18 12h (X 4 imagens, Instagram 6)",
+      "tiktok": "2026-12-18 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -865,6 +871,18 @@
       "titulo": "Jake Fischer: Haywood Highsmith assina com a G League e deve ir para o Delaware Blue Coats, afiliado do 76ers",
       "data": "2026-12-17",
       "status": "sem uso"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-mavericks-score-joel-embiid-tyrese-maxey-jaylen-brown-20261217.html",
+      "titulo": "Chris Hine (Inquirer): 76ers vence o Mavericks, 14-1 no clutch, Wade fecha no lugar de Brown",
+      "data": "2026-12-18",
+      "status": "agendado (X 14h, Raio-X, reel)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-mavericks-observations/775031/",
+      "titulo": "Noah Levick (NBC Sports Philadelphia): observações do Mavericks; 14ª vitória no clutch",
+      "data": "2026-12-18",
+      "status": "usado como fonte"
     }
   ],
   "curiosidades": [
@@ -1003,6 +1021,10 @@
     {
       "tema": "História do confronto: Edgecombe x Flagg e 5 vitórias seguidas contra o Mavericks",
       "data": "2026-12-17"
+    },
+    {
+      "tema": "Você sabia? 1967, o 76ers parou os 8 títulos seguidos do Celtics e foi campeão",
+      "data": "2026-12-18"
     }
   ],
   "reels": [
@@ -1149,6 +1171,10 @@
     {
       "tema": "Flagg iguala LeBron hoje? (19 de 20 jogos de 30+ antes dos 20 anos)",
       "data": "2026-12-17"
+    },
+    {
+      "tema": "Jogo apertado no fim? Chama o 76ers (14-1 no clutch)",
+      "data": "2026-12-18"
     }
   ],
   "prejogos": [
@@ -1657,6 +1683,21 @@
       "formato": "Reel",
       "tema": "Flagg iguala LeBron hoje?",
       "data": "2026-12-17"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X 76ers 111 x 108 Mavericks (3 números)",
+      "data": "2026-12-18"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "14-1 nos jogos decididos no fim",
+      "data": "2026-12-18"
+    },
+    {
+      "formato": "Você sabia?",
+      "tema": "1967: o time que parou o Celtics",
+      "data": "2026-12-18"
     }
   ],
   "agendas": [
@@ -1882,6 +1923,16 @@
       "estilo": "house",
       "video": "reel-flagg-azul.mp4 e reel-flagg-amarelo.mp4",
       "data": "2026-12-17"
+    },
+    {
+      "estilo": "trap",
+      "video": "reel-clutch.mp4",
+      "data": "2026-12-18"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-1967.mp4",
+      "data": "2026-12-18"
     }
   ],
   "fatos": [
@@ -2809,6 +2860,31 @@
       "fato": "Rumor: 76ers não negociou a sério com o Wizards por Davis; ainda avalia o elenco (Tony Jones, The Athletic)",
       "canal": "x",
       "data": "2026-12-17"
+    },
+    {
+      "fato": "Raio-X Mavericks: contra-ataque 23 x 5, segunda chance 28 x 6 (19 x 7 rebotes de ataque), banco 54 x 7; quinteto titular junto pela 9ª vez, primeira desde 10/11 (box score NBA, Inquirer, AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-18"
+    },
+    {
+      "fato": "Na Filadélfia: Wade fechou o jogo no lugar de Brown; Wade +16, Brown 3 de 11 (Chris Hine, Inquirer, 17/12)",
+      "canal": "x, instagram story",
+      "data": "2026-12-18"
+    },
+    {
+      "fato": "From Brazil: the streak is over (Mavericks 111-108)",
+      "canal": "x, instagram",
+      "data": "2026-12-18"
+    },
+    {
+      "fato": "Clutch 14-1 depois do Mavericks (Inquirer e NBC Sports Philadelphia)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-18"
+    },
+    {
+      "fato": "Você sabia? 1967: 76ers 4 x 1 no Celtics, que tinha 8 títulos seguidos (1959 a 1966), e campeão (NBA.com e Inquirer)",
+      "canal": "tiktok",
+      "data": "2026-12-18"
     }
   ],
   "rodadas": {
@@ -2821,97 +2897,76 @@
   },
   "plano": [
     {
-      "canal": "x",
-      "hora": "12:00",
-      "formato": "prejogo amarelo",
-      "gancho": "Hoje tem 76ers x Mavericks",
-      "fato": "4 derrotas seguidas, mas 5 vitórias seguidas contra o Mavericks; Brown e Wade dúvida"
+      "canal": "instagram story",
+      "hora": "11:00",
+      "formato": "story azul",
+      "gancho": "Quem fecha os jogos?",
+      "fato": "Brown ou Wade"
     },
     {
-      "canal": "instagram",
+      "canal": "x, instagram",
       "hora": "12:00",
-      "formato": "carrossel (capa comparativo azul)",
-      "gancho": "1 vitória em 5 x 3 em 5",
-      "fato": "Últimos 5 jogos: 102,2 x 118,0 pontos, 114,2 x 110,0 sofridos"
+      "formato": "carrossel Raio-X (capa amarela)",
+      "gancho": "Raio-X: o quinteto titular junto pela primeira vez desde 10/11",
+      "fato": "contra-ataque 23 x 5, segunda chance 28 x 6, banco 54 x 7"
     },
     {
       "canal": "tiktok",
       "hora": "12:00",
-      "formato": "carrossel (capa comparativo azul)",
-      "gancho": "Onde assistir 76ers x Mavericks",
-      "fato": "Últimos 5 jogos e pré-jogo"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story azul",
-      "gancho": "5 vitórias seguidas contra o Mavericks",
-      "fato": "76ers venceu os últimos 5 contra o Mavericks"
+      "formato": "carrossel Raio-X (capa azul)",
+      "gancho": "Resultado 76ers ontem em 3 números",
+      "fato": "contra-ataque 23 x 5, segunda chance 28 x 6, banco 54 x 7"
     },
     {
       "canal": "x",
       "hora": "14:00",
-      "formato": "numero azul",
-      "gancho": "Edgecombe levou a melhor sobre Flagg",
-      "fato": "Edgecombe 49 x 36 Flagg nos 2 duelos (26 x 24 e 23 x 12)"
-    },
-    {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel (capa amarela)",
-      "gancho": "Edgecombe levou a melhor sobre Flagg",
-      "fato": "Edgecombe 49 x 36 Flagg nos 2 duelos (26 x 24 e 23 x 12)"
-    },
-    {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca",
-      "gancho": "Sem Brown, o segundo pior ataque da NBA",
-      "fato": "105,5 pontos por 100 posses nos 8 jogos sem Brown, 29º da NBA (Mizell, Inquirer)"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "Últimos 5 jogos",
-      "fato": "Últimos 5 jogos: 1 x 3 vitórias, 102,2 x 118,0 pontos"
+      "formato": "manchete branca (Na Filadélfia)",
+      "gancho": "Dean Wade fechou o jogo no lugar de Jaylen Brown",
+      "fato": "Wade +16, Brown 3 de 11 na volta (Chris Hine, Inquirer)"
     },
     {
       "canal": "x, instagram",
-      "hora": "18:00",
-      "formato": "reel (gancho azul, house)",
-      "gancho": "Flagg iguala LeBron hoje?",
-      "fato": "Flagg 19 jogos de 30+ antes dos 20 anos; recorde de LeBron, 20"
+      "hora": "16:00",
+      "formato": "cartaz azul (From Brazil, @sixers)",
+      "gancho": "From Brazil: the streak is over",
+      "fato": "Maxey 31, Embiid 30, quinteto completo"
     },
     {
       "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel (gancho amarelo, house)",
-      "gancho": "Flagg iguala LeBron hoje?",
-      "fato": "Flagg 19 jogos de 30+ antes dos 20 anos; recorde de LeBron, 20"
+      "formato": "carrossel (14-1 amarelo, lista, pergunta)",
+      "gancho": "76ers 14-1 nos jogos decididos no fim",
+      "fato": "14-1 no clutch; Edgecombe virou, Maxey fechou"
     },
     {
-      "canal": "x",
-      "hora": "20:00",
-      "formato": "texto (aquecimento)",
-      "gancho": "Falta 1 hora",
-      "fato": "18-9, 4 derrotas, Brown e Wade dúvida, palpite 114 x 109"
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel (gancho amarelo, trap)",
+      "gancho": "Jogo apertado no fim? Chama o 76ers",
+      "fato": "14-1 no clutch"
     },
     {
       "canal": "instagram story",
-      "hora": "20:00",
+      "hora": "20:30",
       "formato": "story amarelo",
-      "gancho": "Quem marca o Flagg?",
-      "fato": "Edgecombe, LeBron ou Barlow"
+      "gancho": "Hornets x 76ers: quanto termina?",
+      "fato": "segunda, 21h"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "reel Você sabia? (gancho azul, arena)",
+      "gancho": "O time que parou o Celtics",
+      "fato": "1967: 76ers 4 x 1 no Celtics, que tinha 8 títulos seguidos; campeão"
     }
   ],
   "fios": [
     {
       "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-      "valor": "13-1 (primeira derrota no clutch: Hawks 107 x 98, Copa, 4/12)",
-      "ate": "jogo de 4/12 (Hawks)",
-      "fonte": "NBC Sports Philadelphia (Noah Levick) e Sportsnaut/Yahoo (Janik Eckardt), 5/12",
-      "ultimo_post": "13-1 em 06/12 (número do dia em todos os canais)",
+      "valor": "14-1",
+      "ate": "jogo de 17/12 (Mavericks)",
+      "fonte": "Inquirer (Chris Hine) e NBC Sports Philadelphia, 17/12",
+      "ultimo_post": "14-1 em 18/12 (reel no X e no Instagram, carrossel no TikTok)",
       "proximo_marco": "20 vitórias ou melhor campanha da liga com fonte"
     },
     {
@@ -2996,11 +3051,11 @@
     },
     {
       "fio": "Quinteto titular (Maxey, Edgecombe, Brown, LeBron, Embiid) junto",
-      "valor": "8 vezes em 24 jogos; nunca completo",
-      "ate": "jogo de 4/12",
-      "fonte": "PhillyVoice (Adam Aaronson, 7/12)",
-      "ultimo_post": "07/12 (reel)",
-      "proximo_marco": "primeiro jogo com todos (Brown e Wade podem voltar 10/12)"
+      "valor": "9 vezes em 28 jogos; a 9ª em 17/12, primeira desde 10/11",
+      "ate": "jogo de 17/12 (Mavericks)",
+      "fonte": "Inquirer (Chris Hine) e AP, 17/12",
+      "ultimo_post": "18/12 (capa do Raio-X)",
+      "proximo_marco": "sequência de jogos com todos ou 10ª vez com campanha"
     },
     {
       "fio": "Maxey e Simons juntos",
@@ -3012,11 +3067,11 @@
     },
     {
       "fio": "Sequência de derrotas",
-      "valor": "4 seguidas (Hawks 4/12, Pistons 10/12, Magic 12/12 e 14/12)",
-      "ate": "jogo de 14/12 (Magic)",
+      "valor": "acabou em 4 (vitória sobre o Mavericks, 17/12)",
+      "ate": "jogo de 17/12",
       "fonte": "Inquirer (Gina Mizell)",
-      "ultimo_post": "15/12 (capa do Raio-X)",
-      "proximo_marco": "a volta às vitórias"
+      "ultimo_post": "17/12 (placar) e 18/12 (From Brazil)",
+      "proximo_marco": "nova sequência de vitórias"
     },
     {
       "fio": "Maxey nas bolas de três",
@@ -3036,24 +3091,22 @@
     },
     {
       "fio": "Sem Jaylen Brown (sequência atual)",
-      "valor": "3-5 em 8 jogos seguidos",
-      "ate": "jogo de 14/12 (Magic)",
+      "valor": "acabou em 3-5; Brown voltou em 17/12 (6 pontos, 3 de 11)",
+      "ate": "jogo de 17/12",
       "fonte": "placares do registro; Inquirer (8 jogos)",
-      "ultimo_post": "17/12 (ataque 29º sem ele, todos os canais)",
-      "proximo_marco": "a volta dele; é dúvida para 17/12"
+      "ultimo_post": "18/12 (X, Na Filadélfia)",
+      "proximo_marco": "só volta se ele se machucar de novo"
     },
     {
       "fio": "Vitórias seguidas contra o Mavericks",
-      "valor": "5 (desde 3/3/2024); 46 a 43 na história",
-      "ate": "jogo de 1/1/2026",
+      "valor": "6 (desde 3/3/2024); 47 a 43 na história",
+      "ate": "jogo de 17/12",
       "fonte": "Champs or Chumps e CBS Sports",
       "ultimo_post": "17/12 (X e story)",
-      "proximo_marco": "jogo de 17/12; depois 15/2 em Dallas"
+      "proximo_marco": "15/2 em Dallas"
     }
   ],
-  "fila_pautas": [
-    "Campanha no clutch (fio): vitória apertada sobre o Dallas em 17/12 (111 x 108, diferença de até 5 pontos nos minutos finais). Conferir com fonte se a campanha no clutch foi a 14-1 antes de usar."
-  ],
+  "fila_pautas": [],
   "promovidos": [
     {
       "canal": "tiktok",
@@ -3238,6 +3291,10 @@
     {
       "tema": "duas derrotas seguidas, ainda 18-7 e primeiro no Leste; Magic sábado",
       "data": "2026-12-11"
+    },
+    {
+      "tema": "the streak is over (Mavericks 111-108, quinteto completo)",
+      "data": "2026-12-18"
     }
   ],
   "seguidores": [

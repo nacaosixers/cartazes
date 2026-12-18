@@ -1,113 +1,104 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 17/12, às 17h56",
+ "atualizado": "sexta, 18/12, às 08h15",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h51."
+  "texto": "Ligado. Última rodada: manhã, 7h51."
  },
- "campanha": "18 vitórias e 9 derrotas",
+ "campanha": "19 vitórias e 9 derrotas",
  "hoje": {
-  "data": "Quinta, 17/12",
-  "resumo": "Dia de 76ers x Mavericks, 21h. Kyrie Irving está fora, Brown e Wade seguem dúvida, o 76ers tenta parar a sequência de 4 derrotas, e Cooper Flagg pode igualar um recorde de LeBron James.",
+  "data": "Sexta, 18/12",
+  "resumo": "Dia seguinte à vitória sobre o Mavericks (111 x 108), que acabou com a sequência de 4 derrotas: Raio-X, Wade no lugar de Brown no fim, From Brazil, o 14-1 nos jogos apertados e 1967 no TikTok. Sem jogo hoje; segunda tem Hornets x 76ers, 21h.",
   "itens": [
    {
-    "tipo": "Pré-jogo: 76ers x Mavericks",
-    "status": "publicado",
-    "quando": "12h no X; 12h no Instagram e no TikTok (carrossel com comparativo, ataque sem Brown e palpite)",
-    "img": "img/hoje/1712-prejogo-mavericks.png",
-    "arquivo": "prejogo-mavericks.png",
-    "x": "O 76ers perdeu 4 seguidas, mas venceu os últimos 5 jogos contra o Mavericks.",
-    "obs": "Brown, Wade e Philon Jr. questionáveis no relatório de quarta (Adam Aaronson, PhillyVoice). Transmissão: Hoop78 e Antenados na TV. Cinco vitórias seguidas contra o Mavericks: Champs or Chumps e CBS Sports.",
-    "link": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/",
-    "linkTexto": "Ler o relatório"
-   },
-   {
-    "tipo": "Bastidor: Embiid e as crianças no centro de treino",
-    "status": "publicado",
-    "quando": "13h16 no X; 16h30 no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/1712-direto-embiid-criancas.png",
-    "arquivo": "direto-embiid-criancas.png",
-    "obs": "Ariel Simpson (Inquirer, 16/12).",
-    "link": "https://www.inquirer.com/sixers/sixers-joel-embiid-chick-fil-a-philadelphia-youth-20261216.html",
-    "linkTexto": "Ler a matéria"
-   },
-   {
-    "tipo": "Story: 5 vitórias seguidas contra o Mavericks",
-    "status": "publicado",
-    "quando": "13h30 no Instagram",
-    "img": "img/hoje/1712-story-5-base.png",
-    "arquivo": "story-5.png",
-    "obs": "Jogos de 3/3/2024 a 1/1/2026.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-17/story-5.png",
+    "tipo": "Story: quem fecha os jogos, Brown ou Wade?",
+    "status": "agendado",
+    "quando": "11h no Instagram",
+    "img": "img/hoje/1812-pergunta-wade.png",
+    "arquivo": "st-pergunta-wade.png",
+    "obs": "Pergunta para responder por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/st-pergunta-wade.png",
     "linkTexto": "Ver o story"
    },
    {
-    "tipo": "O duelo: Edgecombe x Flagg",
-    "status": "publicado",
-    "quando": "14h no X; 15h no Instagram (carrossel)",
-    "img": "img/hoje/1712-numero-edgecombe.png",
-    "arquivo": "numero-edgecombe.png",
-    "obs": "26 x 24 em 20/12/2025 e 23 x 12 em 1/1/2026 (AP, via CBS Sports).",
-    "link": "https://www.cbssports.com/nba/gametracker/recap/NBA_20251220_DAL@PHI",
-    "linkTexto": "Ler o relato"
+    "tipo": "Raio-X: 76ers 111 x 108 Mavericks",
+    "status": "agendado",
+    "quando": "12h no X (4 imagens), no Instagram (carrossel de 6) e no TikTok (carrossel de 4, capa azul)",
+    "img": "img/hoje/1812-capa-raiox.png",
+    "arquivo": "capa-raiox.png",
+    "x": "Raio-X de 76ers 111 x 108 Mavericks: o quinteto titular jogou junto pela primeira vez desde 10/11, e o 76ers ganhou correndo.",
+    "obs": "Contra-ataque 23 x 5, segunda chance 28 x 6 (19 rebotes de ataque do Dallas), reservas 54 x 7. Quinteto junto pela 9ª vez, a primeira desde 10/11 (Chris Hine, Inquirer; AP).",
+    "link": "https://www.nba.com/game/dal-vs-phi-0022600382/box-score",
+    "linkTexto": "Ver o box score"
    },
    {
-    "tipo": "Na Filadélfia: sem Brown, o segundo pior ataque da NBA",
-    "status": "publicado",
-    "quando": "15h30 no X",
-    "img": "img/hoje/1712-manchete-ataque.png",
-    "arquivo": "manchete-ataque.png",
-    "obs": "29º em eficiência, 105,5 pontos por 100 posses nos 8 jogos sem ele. Gina Mizell (Inquirer, 16/12).",
-    "link": "https://www.inquirer.com/sixers/sixers-joel-embiid-trade-rumors-nick-nurse-anthony-davis-nba-trade-deadline-20261216.html",
+    "tipo": "Na Filadélfia: Wade fechou o jogo no lugar de Brown",
+    "status": "agendado",
+    "quando": "14h no X",
+    "img": "img/hoje/1812-manchete-wade.png",
+    "arquivo": "manchete-wade.png",
+    "obs": "Chris Hine (Inquirer, 17/12): Wade +16; Brown 3 de 11 na volta, depois de 8 jogos fora.",
+    "link": "https://www.inquirer.com/sixers/sixers-mavericks-score-joel-embiid-tyrese-maxey-jaylen-brown-20261217.html",
     "linkTexto": "Ler a matéria"
    },
    {
-    "tipo": "O confronto em números: últimos 5 jogos",
-    "status": "publicado",
-    "quando": "16h30 no X",
-    "img": "img/hoje/1712-comparativo-branco.png",
-    "arquivo": "comparativo-branco.png",
-    "obs": "Médias do Sports Mole; as do 76ers conferem com os placares do registro.",
-    "link": "https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview/dallas-mavericks-vs-philadelphia-76ers-player-props-injury-report-and-prediction--nba_611349.html",
-    "linkTexto": "Ler a prévia"
+    "tipo": "From Brazil: the streak is over (@sixers)",
+    "status": "agendado",
+    "quando": "16h no X e no Instagram",
+    "img": "img/hoje/1812-from-brazil.png",
+    "arquivo": "from-brazil.png",
+    "obs": "Em inglês, marcando @sixers nos dois canais.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/from-brazil.png",
+    "linkTexto": "Ver o cartaz"
    },
    {
-    "tipo": "Vídeo: Flagg iguala LeBron hoje?",
+    "tipo": "TikTok: 14-1 nos jogos decididos no fim",
     "status": "agendado",
-    "quando": "18h no X, no Instagram (Reel) e no TikTok",
-    "img": "img/hoje/1712-reel-flagg.png",
-    "arquivo": "reel-flagg-azul.mp4",
-    "obs": "19 jogos de 30 pontos ou mais antes dos 20 anos, contra 20 de LeBron (NBA.com). 13,6 s, trilha house, capa em 500 ms; no TikTok vai a versão de capa amarela.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-17/reel-flagg-azul.mp4",
+    "quando": "18h no TikTok (carrossel de 3)",
+    "img": "img/hoje/1812-numero-clutch.png",
+    "arquivo": "st-numero-clutch.png",
+    "obs": "14 vitórias e 1 derrota com até 5 pontos de diferença nos 5 minutos finais (Inquirer e NBC Sports Philadelphia). Fechamento: Edgecombe virou de três, Maxey fechou de três (AP, NBC).",
+    "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-mavericks-observations/775031/",
+    "linkTexto": "Ler as observações"
+   },
+   {
+    "tipo": "Vídeo: Jogo apertado no fim? Chama o 76ers",
+    "status": "agendado",
+    "quando": "19h30 no X e no Instagram (Reel)",
+    "img": "img/hoje/1812-reel-clutch.png",
+    "arquivo": "reel-clutch.mp4",
+    "obs": "13,9 s, trilha trap, capa em 500 ms. Convite para mandar ao amigo na legenda do Instagram.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/reel-clutch.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Rumor: Embiid por Davis? Nada avançado",
+    "tipo": "Story: Hornets x 76ers, quanto termina?",
     "status": "agendado",
-    "quando": "18h25 no X",
-    "img": "img/hoje/1712-manchete-embiid-davis.png",
-    "arquivo": "manchete-embiid-davis.png",
-    "obs": "Tony Jones (The Athletic), via Liberty Ballers e BasketNews.",
-    "link": "https://sports.yahoo.com/nba/articles/report-sixers-not-seriously-engaged-161302604.html",
-    "linkTexto": "Ler a matéria"
-   },
-   {
-    "tipo": "Aquecimento: falta 1 hora",
-    "status": "agendado",
-    "quando": "20h no X (texto)",
-    "obs": "Corrigido pelo radar às 17h53: Kyrie Irving fora (Marc Stein); Brown e Wade eram dúvida até o começo da tarde.",
-    "link": "https://athlonsports.com/nba/philadelphia-76ers/dallas-mavericks-vs-philadelphia-76ers-injury-report-december-17-2026",
-    "linkTexto": "Ler o relatório"
-   },
-   {
-    "tipo": "Story: quem marca o Flagg?",
-    "status": "agendado",
-    "quando": "20h no Instagram",
-    "img": "img/hoje/1712-story-flagg-base.png",
-    "arquivo": "story-flagg.png",
-    "obs": "Uma pergunta para responder por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-17/story-flagg.png",
+    "quando": "20h30 no Instagram",
+    "img": "img/hoje/1812-pergunta-hornets.png",
+    "arquivo": "st-pergunta-hornets.png",
+    "obs": "Palpite por direct para o jogo de segunda, 21h.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/st-pergunta-hornets.png",
     "linkTexto": "Ver o story"
+   },
+   {
+    "tipo": "TikTok: Você sabia? O time que parou o Celtics",
+    "status": "agendado",
+    "quando": "21h30 no TikTok",
+    "img": "img/hoje/1812-reel-1967.png",
+    "arquivo": "reel-1967.mp4",
+    "obs": "1967: 76ers 4 x 1 no Celtics, que vinha de 8 títulos seguidos (1959 a 1966), e campeão contra o Warriors (NBA.com e Inquirer). 12,2 s, trilha arena.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/reel-1967.mp4",
+    "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, entre 18h e 20h",
+    "img": "img/hoje/1812-placar-mavericks.png",
+    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: 1) vitrine Adivinha quem é, Billy Cunningham (15/12); 2) carrossel Simons nas vitórias e nas derrotas (16/12); 3) Você sabia? 9-73 e campeão (16/12); 4) carrossel do placar 76ers 111 x 108 Mavericks (17/12). Por quê: o carrossel do Simons segurou 4,1 s em média (142 visualizações), o melhor das últimas 48 horas; o 9-73 teve 2,5 s, o melhor vídeo; o placar é o jogo de menos de 24 horas (1,9 s); a vitrine é a mais nova.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-15/reel-cunningham.mp4",
+    "linkTexto": "Ver o vídeo"
    },
    {
     "tipo": "Seguidores",
@@ -117,54 +108,8 @@ window.CENTRAL = {
    }
   ]
  },
- "cola": {
-  "jogo": "76ers x Mavericks",
-  "quando": "Quinta, 17/12, 21h de Brasília, na Filadélfia",
-  "onde": "NBA League Pass",
-  "pontos": [
-   "Campanha: 76ers 18-9 (10-5 em casa), com 4 derrotas seguidas; Mavericks 15-10 (6-5 fora), com 3 vitórias seguidas.",
-   "Últimos 5 jogos: 76ers 1-4, 102,2 pontos e 114,2 sofridos; Mavericks 3-2, 118,0 e 110,0. O Mavericks jogou ontem: 124 x 118 no Nets.",
-   "Desfalques do 76ers (relatório das 15h de Brasília): Brown, Wade (posterior da coxa) e Jabari Walker (doente) são dúvida; Philon Jr. é provável; Hukporti fora. Mavericks: Irving (joelho esquerdo), Washington, Lively II, Howard e Biberovic fora; De Larrea improvável; Lawal dúvida.",
-   "Provável escalação do 76ers, se Brown jogar (FanSided): Maxey, Edgecombe, Brown, LeBron e Embiid.",
-   "Destaques: Maxey 24,3 pontos; Embiid 19,6, com 40,1% nos arremessos; Flagg 26,0, com 35 em cada um dos 2 últimos jogos.",
-   "Retrospecto: 76ers venceu os últimos 5 contra o Mavericks e lidera por 46 a 43. Edgecombe fez 49 pontos nos 2 duelos com Flagg, que fez 36."
-  ],
-  "roteiro": [
-   "Começo: Brown joga? Se sim, compare o ataque com os 105,5 pontos por 100 posses dos 8 jogos sem ele.",
-   "Intervalo: quantos pontos tem Flagg? Com 30 no jogo, ele iguala o recorde de LeBron (20 jogos de 30+ antes dos 20 anos).",
-   "Terceiro quarto: o Mavericks jogou ontem. O cansaço aparece?",
-   "Fim: se vencer, o 76ers encerra a sequência de 4 derrotas e chega a 6 seguidas contra o Mavericks."
-  ],
-  "fontes": [
-   {
-    "t": "Athlon Sports (lesões, 15h)",
-    "u": "https://athlonsports.com/nba/philadelphia-76ers/dallas-mavericks-vs-philadelphia-76ers-injury-report-december-17-2026"
-   },
-   {
-    "t": "Inquirer (ataque sem Brown)",
-    "u": "https://www.inquirer.com/sixers/sixers-joel-embiid-trade-rumors-nick-nurse-anthony-davis-nba-trade-deadline-20261216.html"
-   },
-   {
-    "t": "NBA.com (Flagg)",
-    "u": "https://www.nba.com/mavs/news/flagg-scored-35-and-added-a-career-high-13-assists-to-lead-mavs-to-124-118-win-over-nets"
-   },
-   {
-    "t": "Hoops Nightly (campanhas e lesões)",
-    "u": "https://hoopsnightly.com/games/2026-12-17-dal-at-phi"
-   },
-   {
-    "t": "ClutchPoints (Irving fora)",
-    "u": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-kyrie-irving-official-injury-status-76ers-game"
-   }
-  ]
- },
+ "cola": null,
  "jogos": [
-  {
-   "d": "QUI 17/12",
-   "j": "76ers x Mavericks",
-   "h": "21h",
-   "o": "NBA League Pass"
-  },
   {
    "d": "SEG 21/12",
    "j": "Hornets x 76ers",
@@ -199,6 +144,18 @@ window.CENTRAL = {
    "d": "QUA 30/12",
    "j": "Suns x 76ers",
    "h": "23h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEX 01/01",
+   "j": "Bucks x 76ers",
+   "h": "22h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEG 04/01",
+   "j": "76ers x Hawks",
+   "h": "21h",
    "o": "NBA League Pass"
   }
  ],
