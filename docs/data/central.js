@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sexta, 18/12, às 08h15",
+ "atualizado": "sexta, 18/12, às 12h59",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "19 vitórias e 9 derrotas",
  "hoje": {
   "data": "Sexta, 18/12",
-  "resumo": "Dia seguinte à vitória sobre o Mavericks (111 x 108), que acabou com a sequência de 4 derrotas: Raio-X, Wade no lugar de Brown no fim, From Brazil, o 14-1 nos jogos apertados e 1967 no TikTok. Sem jogo hoje; segunda tem Hornets x 76ers, 21h.",
+  "resumo": "Dia seguinte à vitória sobre o Mavericks (111 x 108), que acabou com a sequência de 4 derrotas: Raio-X, Wade no lugar de Brown no fim, From Brazil, o 14-1 nos jogos apertados e 1967 no TikTok. No radar: Embiid diz que não vai ser trocado. Sem jogo hoje; segunda tem Hornets x 76ers, 21h.",
   "itens": [
    {
     "tipo": "Story: quem fecha os jogos, Brown ou Wade?",
@@ -30,6 +30,17 @@ window.CENTRAL = {
     "obs": "Contra-ataque 23 x 5, segunda chance 28 x 6 (19 rebotes de ataque do Dallas), reservas 54 x 7. Quinteto junto pela 9ª vez, a primeira desde 10/11 (Chris Hine, Inquirer; AP).",
     "link": "https://www.nba.com/game/dal-vs-phi-0022600382/box-score",
     "linkTexto": "Ver o box score"
+   },
+   {
+    "tipo": "Direto da Filadélfia: Embiid, \"não vou ser trocado\"",
+    "status": "agendado",
+    "quando": "13h15 no X e 14h no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/1812-direto-embiid-troca.png",
+    "arquivo": "direto-embiid-troca.png",
+    "x": "Joel Embiid sobre o rumor de troca com Anthony Davis: \"Por que você está me perguntando se vou ser trocado? Não vou ser trocado.\"",
+    "obs": "Adam Aaronson (PhillyVoice, 17/12): depois da vitória sobre o Mavericks, Embiid disse que quer jogar por um time só e que é leal. Feed do Instagram fecha o dia com 4.",
+    "link": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-anthony-davis-nba-trade-rumors-contract-stats-highlights/",
+    "linkTexto": "Ler a matéria"
    },
    {
     "tipo": "Na Filadélfia: Wade fechou o jogo no lugar de Brown",
