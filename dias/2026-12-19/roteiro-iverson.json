@@ -1,0 +1,5 @@
+{"cenas":[
+ {"papel":"amarelo","kicker":"Adivinha quem é","linhas":[["Só fã raiz","an","azul",260],["acerta este","as","vermelho",280]]},
+ {"papel":"branco","kicker":"As pistas","linhas":[["A) Escolha 1 em 1996","an","azul",150],["B) MVP em 2001","an","vermelho",150],["C) 1,83 m","an","azul",150]]},
+ {"papel":"azul","kicker":"Resposta","linhas":[["Allen","an","creme",240],["Iverson","as","amarelo",290]],"texto":"Acertou na pista A, B ou C?"}
+],"cta":true,"trilha":true,"estilo":"pop","semente":1219}
