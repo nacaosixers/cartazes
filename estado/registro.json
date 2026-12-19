@@ -889,6 +889,12 @@
    "titulo": "Adam Aaronson (PhillyVoice): Embiid, 'não vou ser trocado', quer jogar por um time só",
    "data": "2026-12-18",
    "status": "agendado (radar, X 13h15, Instagram carrossel 14h)"
+  },
+  {
+   "url": "https://www.crossingbroad.com/news/sixers/tyrese-maxey-laughs-off-made-up-reports-about-him-and-vj-edgecombe-getting-into-a-fight/",
+   "titulo": "Matt Schultz (Crossing Broad): Maxey ri do boato inventado de briga com Edgecombe",
+   "data": "2026-12-19",
+   "status": "agendado (X e Instagram 12h, TikTok 18h)"
   }
  ],
  "curiosidades": [
@@ -1031,6 +1037,10 @@
   {
    "tema": "Você sabia? 1967, o 76ers parou os 8 títulos seguidos do Celtics e foi campeão",
    "data": "2026-12-18"
+  },
+  {
+   "tema": "Adivinha quem é: Allen Iverson",
+   "data": "2026-12-19"
   }
  ],
  "reels": [
@@ -1181,6 +1191,10 @@
   {
    "tema": "Jogo apertado no fim? Chama o 76ers (14-1 no clutch)",
    "data": "2026-12-18"
+  },
+  {
+   "tema": "Adivinha quem é: Allen Iverson (escolha 1 de 1996, MVP 2000-01, 1,83 m)",
+   "data": "2026-12-19"
   }
  ],
  "prejogos": [
@@ -1696,14 +1710,24 @@
    "data": "2026-12-18"
   },
   {
-   "formato": "Carrossel",
-   "tema": "14-1 nos jogos decididos no fim",
-   "data": "2026-12-18"
-  },
-  {
    "formato": "Você sabia?",
    "tema": "1967: o time que parou o Celtics",
    "data": "2026-12-18"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "14-1 nos jogos decididos no fim (nova tentativa, o de 18/12 deu erro)",
+   "data": "2026-12-19"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Maxey ri do boato de briga com Edgecombe",
+   "data": "2026-12-19"
+  },
+  {
+   "formato": "Adivinha quem é",
+   "tema": "Allen Iverson",
+   "data": "2026-12-19"
   }
  ],
  "agendas": [
@@ -1939,6 +1963,11 @@
    "estilo": "arena",
    "video": "reel-1967.mp4",
    "data": "2026-12-18"
+  },
+  {
+   "estilo": "pop",
+   "video": "reel-iverson.mp4",
+   "data": "2026-12-19"
   }
  ],
  "fatos": [
@@ -2896,10 +2925,30 @@
    "fato": "Embiid: 'Não vou ser trocado'; quer jogar por um time só, é leal (Adam Aaronson, PhillyVoice, 17/12)",
    "canal": "x, instagram",
    "data": "2026-12-18"
+  },
+  {
+   "fato": "Maxey ri do boato inventado de briga com Edgecombe; 'perguntem ao VJ quem ganhou' (Matt Schultz, Crossing Broad, 18/12)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-19"
+  },
+  {
+   "fato": "Celtics 20-8 com 8 vitórias seguidas, 76ers 19-9 em segundo no Leste (ESPN, 19/12)",
+   "canal": "instagram story",
+   "data": "2026-12-19"
+  },
+  {
+   "fato": "Você sabia? 1967, 76ers 4 x 1 no Celtics dos 8 títulos seguidos, e campeão",
+   "canal": "x, instagram",
+   "data": "2026-12-19"
+  },
+  {
+   "fato": "Adivinha quem é: Allen Iverson (escolha 1 de 1996, MVP e cestinha 2000-01, 1,83 m; NBA.com)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-19"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-19 07:52 em andamento",
+  "manha": "2026-12-19 08:09 feito: dia livre (Maxey x boato, 1967 no X e Instagram, Adivinha quem é Iverson, 14-1 de novo no TikTok após erro de 18/12); sem promoção (pedido foi em 18/12); canais conectados.",
   "radar": "2026-12-18 17:58 feito: sem novidade desde as 12h51 (PhillyVoice, Inquirer, NBC Sports Philadelphia); sem jogo hoje; canais conectados.",
   "posjogo": "2026-12-17 23:31 feito pelo Claude na conversa (76ers 111 x 108 Mavericks)",
   "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
@@ -2910,72 +2959,58 @@
   {
    "canal": "instagram story",
    "hora": "11:00",
-   "formato": "story azul",
-   "gancho": "Quem fecha os jogos?",
-   "fato": "Brown ou Wade"
+   "formato": "story amarelo",
+   "gancho": "Celtics 20-8, 76ers 19-9",
+   "fato": "Celtics 8 vitórias seguidas; quem fica em primeiro (ESPN)"
   },
   {
    "canal": "x, instagram",
    "hora": "12:00",
-   "formato": "carrossel Raio-X (capa amarela)",
-   "gancho": "Raio-X: o quinteto titular junto pela primeira vez desde 10/11",
-   "fato": "contra-ataque 23 x 5, segunda chance 28 x 6, banco 54 x 7"
+   "formato": "direto branco + pergunta azul (carrossel no Instagram)",
+   "gancho": "Maxey riu do boato de briga com Edgecombe",
+   "fato": "Maxey: perguntem ao VJ quem ganhou (Crossing Broad, 18/12)"
   },
   {
    "canal": "tiktok",
    "hora": "12:00",
-   "formato": "carrossel Raio-X (capa azul)",
-   "gancho": "Resultado 76ers ontem em 3 números",
-   "fato": "contra-ataque 23 x 5, segunda chance 28 x 6, banco 54 x 7"
-  },
-  {
-   "canal": "x",
-   "hora": "14:00",
-   "formato": "manchete branca (Na Filadélfia)",
-   "gancho": "Dean Wade fechou o jogo no lugar de Jaylen Brown",
-   "fato": "Wade +16, Brown 3 de 11 na volta (Chris Hine, Inquirer)"
+   "formato": "carrossel (14-1 amarelo, lista, pergunta)",
+   "gancho": "76ers 14-1 nos jogos decididos no fim",
+   "fato": "nova tentativa do carrossel que deu erro em 18/12"
   },
   {
    "canal": "x, instagram",
    "hora": "16:00",
-   "formato": "cartaz azul (From Brazil, @sixers)",
-   "gancho": "From Brazil: the streak is over",
-   "fato": "Maxey 31, Embiid 30, quinteto completo"
+   "formato": "reel Você sabia? (gancho azul, arena)",
+   "gancho": "O time que parou o Celtics",
+   "fato": "1967: 4 x 1 no Celtics e título (reel extra)"
   },
   {
    "canal": "tiktok",
    "hora": "18:00",
-   "formato": "carrossel (14-1 amarelo, lista, pergunta)",
-   "gancho": "76ers 14-1 nos jogos decididos no fim",
-   "fato": "14-1 no clutch; Edgecombe virou, Maxey fechou"
+   "formato": "carrossel (direto branco, pergunta azul)",
+   "gancho": "Maxey e Edgecombe brigaram?",
+   "fato": "boato inventado; Maxey riu"
   },
   {
    "canal": "x, instagram",
    "hora": "19:30",
-   "formato": "reel (gancho amarelo, trap)",
-   "gancho": "Jogo apertado no fim? Chama o 76ers",
-   "fato": "14-1 no clutch"
+   "formato": "reel Adivinha quem é (gancho amarelo, pop)",
+   "gancho": "Só fã raiz acerta este",
+   "fato": "Allen Iverson: escolha 1 de 1996, MVP 2000-01, 1,83 m"
   },
   {
    "canal": "instagram story",
    "hora": "20:30",
-   "formato": "story amarelo",
-   "gancho": "Hornets x 76ers: quanto termina?",
-   "fato": "segunda, 21h"
+   "formato": "story azul",
+   "gancho": "Iverson 2001 ou Maxey hoje?",
+   "fato": "pergunta"
   },
   {
    "canal": "tiktok",
    "hora": "21:30",
-   "formato": "reel Você sabia? (gancho azul, arena)",
-   "gancho": "O time que parou o Celtics",
-   "fato": "1967: 76ers 4 x 1 no Celtics, que tinha 8 títulos seguidos; campeão"
-  },
-  {
-   "canal": "x, instagram",
-   "hora": "13:15 (X), 14:00 (Instagram)",
-   "formato": "direto branco + pergunta amarela (carrossel no Instagram)",
-   "gancho": "Embiid: não vou ser trocado",
-   "fato": "fala de Embiid sobre o rumor com Davis (radar)"
+   "formato": "Adivinha quem é (gancho amarelo, pop)",
+   "gancho": "Só fã raiz acerta este",
+   "fato": "Allen Iverson"
   }
  ],
  "fios": [
@@ -3101,10 +3136,10 @@
   },
   {
    "fio": "Lugar no Leste",
-   "valor": "terceiro, 18-9, a meio jogo do Celtics (18-8); Heat 17-8",
-   "ate": "jogos de 14/12",
-   "fonte": "Boston Globe, TalkBasket, Standings Today",
-   "ultimo_post": "15/12 (X e story)",
+   "valor": "segundo, 19-9, a 1 jogo do Celtics (20-8, 8 vitórias seguidas); Heat 18-9",
+   "ate": "jogos de 18/12",
+   "fonte": "classificação da ESPN, 19/12",
+   "ultimo_post": "19/12 (story do Instagram)",
    "proximo_marco": "voltar ao primeiro lugar"
   },
   {
