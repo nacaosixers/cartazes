@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 19/12, às 08h10",
+ "atualizado": "sábado, 19/12, às 12h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51. Atenção: carrosséis de fotos do TikTok dando erro no Buffer."
  },
  "campanha": "19 vitórias e 9 derrotas, segundo no Leste (1 jogo atrás do Celtics)",
  "hoje": {
@@ -27,17 +27,17 @@ window.CENTRAL = {
     "img": "img/hoje/1912-direto-maxey-vj.png",
     "arquivo": "direto-maxey-vj.png",
     "x": "Tyrese Maxey riu do boato de briga com VJ Edgecombe: \"Pelo jeito, eu e o VJ brigamos.\"",
-    "obs": "Matt Schultz (Crossing Broad, 18/12): o boato saiu de um perfil que inventa histórias; Maxey contou que os dois voltaram rindo no avião depois da derrota em Orlando e brincou: perguntem ao VJ quem ganhou.",
+    "obs": "Matt Schultz (Crossing Broad, 18/12): o boato saiu de um perfil que inventa histórias; Maxey contou que os dois voltaram rindo no avião depois da derrota em Orlando e brincou: perguntem ao VJ quem ganhou. Atenção: o carrossel das 18h no TikTok corre o mesmo risco de erro do Buffer com posts de fotos.",
     "link": "https://www.crossingbroad.com/news/sixers/tyrese-maxey-laughs-off-made-up-reports-about-him-and-vj-edgecombe-getting-into-a-fight/",
     "linkTexto": "Ler a matéria"
    },
    {
     "tipo": "TikTok: 14-1 nos jogos decididos no fim (nova tentativa)",
-    "status": "agendado",
+    "status": "erro",
     "quando": "12h no TikTok (carrossel de 3)",
     "img": "img/hoje/1812-numero-clutch.png",
     "arquivo": "st-numero-clutch.png",
-    "obs": "O carrossel de ontem às 18h deu erro no Buffer (\"unknown error\") e não saiu no TikTok; agendado de novo com as mesmas imagens.",
+    "obs": "Deu erro de novo às 12h: o Buffer diz que o TikTok está com problema para publicar posts de fotos (status.buffer.com). Não saiu no TikTok nem ontem nem hoje.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/st-numero-clutch.png",
     "linkTexto": "Ver o cartaz"
    },
