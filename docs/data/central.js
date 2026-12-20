@@ -1,75 +1,107 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 19/12, às 12h58",
+ "atualizado": "domingo, 20/12, às 08h20",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51. Atenção: carrosséis de fotos do TikTok dando erro no Buffer."
+  "texto": "Ligado. Última rodada: manhã, 7h51. Atenção: carrosséis de fotos do TikTok com erro no Buffer desde 18/12."
  },
  "campanha": "19 vitórias e 9 derrotas, segundo no Leste (1 jogo atrás do Celtics)",
  "hoje": {
-  "data": "Sábado, 19/12",
-  "resumo": "Dia livre: Maxey ri do boato de briga com Edgecombe, o 1967 no X e no Instagram, Adivinha quem é com Allen Iverson e o 14-1 de volta no TikTok (o de ontem deu erro). Sem promoção hoje (o pedido foi ontem). Segunda tem Hornets x 76ers, 21h.",
+  "data": "Domingo, 20/12",
+  "resumo": "Dia livre: agenda da semana (6 de 7 jogos fora, Natal contra o Lakers), Embiid 51 neste dia, Simons no Inquirer e o reel do 19-9 com saldo negativo. TikTok só em vídeo, por causa do erro de fotos no Buffer. Promoção de hoje: 1967 e Iverson. Amanhã: Hornets x 76ers, 21h.",
   "itens": [
    {
-    "tipo": "Story: Celtics 20-8 x 76ers 19-9, quem fica em primeiro?",
+    "tipo": "Agenda da semana: 6 dos próximos 7 jogos fora",
     "status": "agendado",
-    "quando": "11h no Instagram",
-    "img": "img/hoje/1912-story-leste.png",
-    "arquivo": "st-story-leste.png",
-    "obs": "Classificação da ESPN de hoje: o Celtics tem 8 vitórias seguidas e abriu 1 jogo. Pergunta para responder por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-19/st-story-leste.png",
-    "linkTexto": "Ver o story"
-   },
-   {
-    "tipo": "Direto da Filadélfia: Maxey ri do boato de briga com Edgecombe",
-    "status": "agendado",
-    "quando": "12h no X e no Instagram (carrossel com pergunta); 18h no TikTok (carrossel)",
-    "img": "img/hoje/1912-direto-maxey-vj.png",
-    "arquivo": "direto-maxey-vj.png",
-    "x": "Tyrese Maxey riu do boato de briga com VJ Edgecombe: \"Pelo jeito, eu e o VJ brigamos.\"",
-    "obs": "Matt Schultz (Crossing Broad, 18/12): o boato saiu de um perfil que inventa histórias; Maxey contou que os dois voltaram rindo no avião depois da derrota em Orlando e brincou: perguntem ao VJ quem ganhou. Atenção: o carrossel das 18h no TikTok corre o mesmo risco de erro do Buffer com posts de fotos.",
-    "link": "https://www.crossingbroad.com/news/sixers/tyrese-maxey-laughs-off-made-up-reports-about-him-and-vj-edgecombe-getting-into-a-fight/",
-    "linkTexto": "Ler a matéria"
-   },
-   {
-    "tipo": "TikTok: 14-1 nos jogos decididos no fim (nova tentativa)",
-    "status": "erro",
-    "quando": "12h no TikTok (carrossel de 3)",
-    "img": "img/hoje/1812-numero-clutch.png",
-    "arquivo": "st-numero-clutch.png",
-    "obs": "Deu erro de novo às 12h: o Buffer diz que o TikTok está com problema para publicar posts de fotos (status.buffer.com). Não saiu no TikTok nem ontem nem hoje.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/st-numero-clutch.png",
+    "quando": "11h no X e no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/2012-agenda.png",
+    "arquivo": "agenda.png",
+    "x": "Agenda do 76ers: 6 dos próximos 7 jogos são fora da Filadélfia. 🗓️\n\nSegunda, 21h de Brasília: Hornets x 76ers. Na quarta, Rockets em casa. Na sexta, Natal contra o Lakers de LeBron, 19h de Brasília (ESPN).\n\nQual jogo você não perde?",
+    "ig": "Agenda do 76ers: 6 dos próximos 7 jogos são fora da Filadélfia. 🗓️\n\nSegunda: Hornets x 76ers, 21h de Brasília\nQuarta: 76ers x Rockets, 21h30\nSexta, Natal: Lakers x 76ers, 19h\nDomingo: Clippers x 76ers, 23h\nDepois: Kings, Suns, Bucks e Hawks\n\nHorários de Brasília, pela agenda da ESPN. Longe de casa, o 76ers está 8-4 na temporada.\n\nQual jogo você não perde: A) Lakers no Natal, B) Rockets em casa ou C) Clippers? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "Agenda de 21/12 a 4/1 pela ESPN, horários de Brasília. Natal: Lakers x 76ers, 19h.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/agenda.png",
     "linkTexto": "Ver o cartaz"
    },
    {
-    "tipo": "Reel: Você sabia? 1967, o time que parou o Celtics",
+    "tipo": "Story: Natal, Lakers x 76ers, palpite?",
     "status": "agendado",
-    "quando": "16h no X e no Instagram",
-    "img": "img/hoje/1812-reel-1967.png",
-    "arquivo": "reel-1967.mp4",
-    "obs": "O vídeo do TikTok de ontem, com legenda nova (reel extra). No X é o post de história do dia.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/reel-1967.mp4",
+    "quando": "11h no Instagram",
+    "img": "img/hoje/2012-story-natal.png",
+    "arquivo": "story-natal.png",
+    "obs": "LeBron contra o ex-time. Pergunta para responder por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/story-natal.png",
+    "linkTexto": "Ver o story"
+   },
+   {
+    "tipo": "Neste dia: Embiid 51 pontos no Timberwolves (2023)",
+    "status": "agendado",
+    "quando": "12h no X; 12h30 no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/2012-neste-dia-embiid.png",
+    "arquivo": "neste-dia-embiid.png",
+    "x": "Neste dia, em 2023: Joel Embiid fez 51 pontos e 12 rebotes, e o 76ers bateu o Timberwolves por 127 x 113. 🔥\n\nFoi o 12º jogo seguido dele com 30 pontos e 10 rebotes, a maior sequência desde 1976 (NBA.com e AP).\n\nMelhor noite dele: os 51 ou os 70?",
+    "ig": "Neste dia, em 2023, Joel Embiid fez 51 pontos e 12 rebotes contra o Timberwolves, que liderava o Oeste. 🔥\n\nO 76ers venceu por 127 x 113. Foi o 12º jogo seguido de Embiid com pelo menos 30 pontos e 10 rebotes, a maior sequência da NBA desde a fusão com a antiga liga ABA, em 1976 (NBA.com e AP). Maxey fez mais 35.\n\nManda para o amigo que diz que Embiid não decide.\n\nQual foi a melhor noite dele: A) 51 contra o Timberwolves, em 2023, ou B) 70 contra o Spurs, em 2024? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "20/12/2023: 76ers 127 x 113, 51 pontos e 12 rebotes, 12º jogo seguido com 30 e 10. Fontes: NBA.com e AP (CBS News).",
+    "link": "https://www.nba.com/sixers/news/76ers-vs-minnesota-timberwolves-12-20-2023-recap",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Na Filadélfia: Simons, as vitórias apertadas escondiam os problemas",
+    "status": "agendado",
+    "quando": "16h no X e no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/2012-manchete-simons.png",
+    "arquivo": "manchete-simons.png",
+    "x": "Anfernee Simons explicou a fase ruim do 76ers: as vitórias apertadas escondiam problemas, que agora estão sendo resolvidos, contou Chris Hine, do Inquirer. 🗣️\n\nMaxey: \"Nunca nos dividimos.\" LeBron disse que a união do grupo não mudou nas 4 derrotas.\n\nO 76ers voltou?",
+    "ig": "Anfernee Simons explicou a fase ruim do 76ers: enquanto o time ganhava jogos apertados, deixou partes do jogo de lado, e isso apareceu nas 4 derrotas seguidas. \"Estamos resolvendo agora\", disse ele a Chris Hine, do Inquirer. 🗣️\n\nMaxey lembrou um conselho do ex-técnico John Calipari, \"não solta a corda\", e disse que o grupo nunca se dividiu. LeBron James disse que a união não mudou nem na sequência de derrotas. Jaylen Brown viu os mais novos com ainda mais atenção nos detalhes.\n\nO 76ers voltou: A) Sim, foi só uma fase, ou B) Ainda preocupa? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "Chris Hine (Inquirer, 19/12): como o elenco se manteve unido nas 4 derrotas; Maxey, LeBron, Brown e Barlow.",
+    "link": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-lebron-james-losing-streak-jaylen-brown-20261219.html",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Reel: Nenhum time da NBA tinha feito isso (19-9 com saldo negativo)",
+    "status": "agendado",
+    "quando": "18h no TikTok; 19h30 no X e no Instagram",
+    "img": "img/hoje/2012-reel-saldo.png",
+    "arquivo": "reel-saldo.mp4",
+    "x": "76ers 19-9 sofrendo mais pontos do que marcou: o saldo é de menos 25. 🤯\n\nSegundo Neil Paine e a CBS Sports, nenhum time da história tinha vencido 18 dos 27 primeiros jogos com saldo negativo. O segredo: 14-1 nos jogos apertados.\n\nSorte ou mérito?",
+    "ig": "76ers 19-9 sofrendo mais pontos do que marcou. 🤯\n\nSaldo: menos 25 pontos em 28 jogos. Segundo Neil Paine e Brad Botkin, da CBS Sports, nenhum time da história tinha vencido 18 dos 27 primeiros jogos com saldo negativo. As derrotas foram largas e as vitórias, apertadas: 14-1 nos jogos decididos no fim, com até 5 pontos de diferença nos 5 minutos finais (Inquirer e NBC Sports Philadelphia).\n\nIsso é A) sorte ou B) mérito? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "Número do dia. Neil Paine (15/12) e Brad Botkin, CBS Sports (16/12): primeiro time a vencer 18 dos 27 primeiros jogos com saldo negativo. Saldo hoje: menos 25 (menos 28 até o Magic, mais 3 contra o Mavericks; Stats Crew confere). Trilha house.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/reel-saldo.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Reel: Adivinha quem é, Allen Iverson",
-    "status": "agendado",
-    "quando": "19h30 no X e no Instagram; 21h30 no TikTok",
-    "img": "img/hoje/1912-reel-iverson.png",
-    "arquivo": "reel-iverson.mp4",
-    "obs": "Pistas: escolha 1 em 1996, MVP em 2000-01 (também cestinha), 1,83 m. Fontes: NBA.com (perfil de ex-jogador e matéria do MVP de 2001). Trilha pop.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-19/reel-iverson.mp4",
-    "linkTexto": "Ver o vídeo"
-   },
-   {
-    "tipo": "Story: Iverson 2001 ou Maxey hoje?",
+    "tipo": "Story: cestinha da semana?",
     "status": "agendado",
     "quando": "20h30 no Instagram",
-    "img": "img/hoje/1912-story-iverson.png",
-    "arquivo": "st-story-iverson.png",
-    "obs": "Depois da resposta do Adivinha quem é. Pergunta para responder por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-19/st-story-iverson.png",
+    "img": "img/hoje/2012-story-cestinha.png",
+    "arquivo": "story-cestinha.png",
+    "obs": "4 jogos até domingo. Pergunta para responder por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/story-cestinha.png",
     "linkTexto": "Ver o story"
+   },
+   {
+    "tipo": "TikTok: Você sabia? Neste dia, Embiid 51",
+    "status": "agendado",
+    "quando": "21h30 no TikTok",
+    "img": "img/hoje/2012-reel-embiid51.png",
+    "arquivo": "reel-embiid51.mp4",
+    "obs": "Formato próprio do TikTok, trilha lofi. Pergunta: melhor Embiid, 51 em 2023 ou 70 em 2024?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/reel-embiid51.mp4",
+    "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "TikTok sem carrossel hoje",
+    "status": "agendado",
+    "quando": "aviso",
+    "obs": "Os 3 últimos carrosséis de fotos do TikTok deram erro no Buffer (\"TikTok is currently experiencing issues with publishing photo posts\", 18 e 19/12). Hoje o TikTok sai só em vídeo (18h e 21h30); o horário das 12h ficou vazio. Quando o Buffer voltar a publicar fotos, o carrossel volta."
+   },
+   {
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, entre 18h e 20h",
+    "img": "img/hoje/1812-reel-1967.png",
+    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: Você sabia? 1967, o time que parou o Celtics (18/12, 21h30) e Adivinha quem é, Allen Iverson (19/12, 21h30). Por quê: são os 2 vídeos das últimas 48 horas, ambos sem data, que apresentam o time; 1967 segurou 1,33 s em média com 80 visualizações, Iverson 1,17 s com 40. Sem vídeo de jogo nas últimas 24 horas.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/reel-1967.mp4",
+    "linkTexto": "Ver o vídeo"
    },
    {
     "tipo": "Seguidores",
