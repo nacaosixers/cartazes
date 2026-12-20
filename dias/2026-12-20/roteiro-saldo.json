@@ -1,0 +1,5 @@
+{"cenas":[
+ {"papel":"azul","kicker":"Número do dia","linhas":[["Nenhum time da NBA","an","creme",200],["tinha feito isso","as","amarelo",230]]},
+ {"papel":"branco","kicker":"28 jogos","numero":"19-9","rotulo":"sofrendo mais pontos do que marcou","texto":"Saldo de menos 25."},
+ {"papel":"azul","kicker":"O segredo","linhas":[["14-1","as","amarelo",380],["nos jogos apertados","an","creme",170]],"texto":"A) Sorte ou B) mérito?"}
+],"cta":true,"trilha":true,"estilo":"house","semente":1220}

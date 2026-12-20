@@ -1,0 +1,5 @@
+{"cenas":[
+ {"papel":"amarelo","kicker":"Você sabia?","linhas":[["20 de dezembro:","an","azul",200],["noite de Embiid","as","vermelho",230]]},
+ {"papel":"branco","kicker":"Neste dia, em 2023","numero":"51","rotulo":"pontos contra o Timberwolves","texto":"E 12 rebotes: 76ers 127 x 113."},
+ {"papel":"azul","kicker":"Comenta a letra","linhas":[["Melhor Embiid?","an","creme",200],["A) 51  B) 70","as","amarelo",230]],"texto":"51 em 2023 ou 70 em 2024."}
+],"cta":true,"trilha":true,"estilo":"lofi","semente":2012}
