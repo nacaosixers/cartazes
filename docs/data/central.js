@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 20/12, às 08h20",
+ "atualizado": "domingo, 20/12, às 18h00",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51. Atenção: carrosséis de fotos do TikTok com erro no Buffer desde 18/12."
+  "texto": "Ligado. Última rodada: radar, 17h51. Atenção: carrosséis de fotos do TikTok com erro no Buffer desde 18/12."
  },
  "campanha": "19 vitórias e 9 derrotas, segundo no Leste (1 jogo atrás do Celtics)",
  "hoje": {
   "data": "Domingo, 20/12",
-  "resumo": "Dia livre: agenda da semana (6 de 7 jogos fora, Natal contra o Lakers), Embiid 51 neste dia, Simons no Inquirer e o reel do 19-9 com saldo negativo. TikTok só em vídeo, por causa do erro de fotos no Buffer. Promoção de hoje: 1967 e Iverson. Amanhã: Hornets x 76ers, 21h.",
+  "resumo": "Dia livre: agenda da semana (6 de 7 jogos fora, Natal contra o Lakers), Embiid 51 neste dia, Simons no Inquirer e o reel do 19-9 com saldo negativo. TikTok só em vídeo, por causa do erro de fotos no Buffer. Promoção de hoje: 1967 e Iverson. Amanhã: Hornets x 76ers, 21h. Radar das 17h51: Embiid fora do treino com o tornozelo dolorido, dúvida para o Hornets.",
   "itens": [
    {
     "tipo": "Agenda da semana: 6 dos próximos 7 jogos fora",
@@ -55,6 +55,17 @@ window.CENTRAL = {
     "obs": "Chris Hine (Inquirer, 19/12): como o elenco se manteve unido nas 4 derrotas; Maxey, LeBron, Brown e Barlow.",
     "link": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-lebron-james-losing-streak-jaylen-brown-20261219.html",
     "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "Direto da Filadélfia: Embiid fora do treino (tornozelo)",
+    "status": "agendado",
+    "quando": "18h10 no X (Instagram sem espaço: 4 no feed e 2 stories hoje)",
+    "img": "img/hoje/2012-direto-embiid-tornozelo.png",
+    "arquivo": "direto-embiid-tornozelo.png",
+    "x": "Joel Embiid ficou fora do treino deste domingo: torceu o tornozelo esquerdo na vitória sobre o Mavericks. 🩹 \"Ainda está um pouco dolorido, vamos ver como fica\", disse Nick Nurse, segundo Adam Aaronson, do PhillyVoice. Segunda tem Hornets x 76ers, 21h de Brasília. Embiid joga?",
+    "obs": "NOTÍCIA: fala de Nick Nurse depois do treino de 20/12, publicada por Adam Aaronson (PhillyVoice), Liberty Ballers, The Sixer Sense e EssentiallySports. Sem relatório oficial de lesões ainda.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/direto-embiid-tornozelo.png",
+    "linkTexto": "Ver o cartaz"
    },
    {
     "tipo": "Reel: Nenhum time da NBA tinha feito isso (19-9 com saldo negativo)",

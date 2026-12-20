@@ -901,6 +901,12 @@
    "titulo": "Brad Botkin (CBS Sports, 16/12): mesmo recorde histórico; 76ers 15º no ranking",
    "data": "2026-12-20",
    "status": "usado como fonte"
+  },
+  {
+   "url": "https://thesixersense.com/joel-embiid-gives-76ers-new-injury-worry-before-hornets-game",
+   "titulo": "Embiid fora do treino de domingo, tornozelo esquerdo torcido no Mavericks; Nurse: 'ainda dolorido, vamos ver' (via Adam Aaronson, PhillyVoice; também Liberty Ballers e EssentiallySports)",
+   "data": "2026-12-20",
+   "status": "agendado (radar, X 18h10)"
   }
  ],
  "curiosidades": [
@@ -2814,11 +2820,16 @@
    "fato": "Stories: Natal Lakers x 76ers palpite e cestinha da semana",
    "canal": "instagram story",
    "data": "2026-12-20"
+  },
+  {
+   "fato": "Embiid fora do treino de 20/12, tornozelo esquerdo, dúvida para o Hornets",
+   "canal": "x",
+   "data": "2026-12-20"
   }
  ],
  "rodadas": {
   "manha": "2026-12-20 08:22 feito: dia livre de domingo (agenda 21/12 a 4/1, Embiid 51 neste dia, Simons no Inquirer, reel 19-9 com saldo negativo); TikTok só em vídeo (carrossel de fotos com erro no Buffer desde 18/12, 12h pulado); promoção indicada (1967 e Iverson); canais conectados.",
-  "radar": "2026-12-19 17:58 feito: sem pauta nova (sem jogo hoje; só repetição do boato de troca do Embiid e da fala do Maxey, já publicados); canais conectados.",
+  "radar": "2026-12-20 18:00 feito: Embiid fora do treino (tornozelo esquerdo, fala de Nurse) no X às 18h10; Instagram sem espaço (4 no feed e 2 stories hoje); canais conectados.",
   "posjogo": "2026-12-17 23:31 feito pelo Claude na conversa (76ers 111 x 108 Mavericks)",
   "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
   "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
