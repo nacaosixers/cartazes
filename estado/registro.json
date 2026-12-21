@@ -1,34 +1,6 @@
 {
  "placares": [
   {
-   "jogo": "76ers 101 x 123 Celtics",
-   "data_jogo": "2026-11-10",
-   "publicado": "2026-11-11"
-  },
-  {
-   "jogo": "76ers 123 x 112 Raptors",
-   "data_jogo": "2026-11-12",
-   "publicado": "2026-11-13"
-  },
-  {
-   "jogo": "76ers 131 x 124 Pacers",
-   "data_jogo": "2026-11-15",
-   "publicado": "2026-11-15",
-   "obs": "radar 17h51: X 18h14 e Instagram feed 18h20; TikTok (vídeo) e story completados às 19h25 pelo Claude"
-  },
-  {
-   "jogo": "Nets 123 x 135 76ers",
-   "data_jogo": "2026-11-16",
-   "publicado": "2026-11-17: X 00h45, Instagram feed 00h47 e story 00h48, TikTok (vídeo) 00h59, feitos pelo Claude na conversa",
-   "obs": "Tentativa 1 (00h00) não conseguiu abrir a ESPN (pediu permissão); tentativa 2 (00h35) travou na plataforma."
-  },
-  {
-   "jogo": "Magic 116 x 121 76ers",
-   "data_jogo": "2026-11-18",
-   "publicado": "2026-11-18: X 23h37 (cartaz), story Instagram 23h37, TikTok (vídeo) 23h41, feitos pelo Claude na conversa; feed Instagram agendado para 0h01 de 19/11 (feed de 18/11 cheio)",
-   "obs": "Rodrigo em voo; comentários ao vivo no X pela conversa (aovivo.md)."
-  },
-  {
    "jogo": "76ers 132 x 129 Bucks",
    "data_jogo": "2026-11-21",
    "publicado": "2026-11-21: X 17h39 (cartaz), Instagram feed e story 17h39, TikTok (vídeo) 17h39, feitos pelo Claude na conversa",
@@ -103,36 +75,6 @@
  ],
  "raiox": [
   {
-   "jogo": "76ers 101 x 123 Celtics",
-   "data_jogo": "2026-11-10",
-   "carrossel": "2026-11-11 16h",
-   "reel": "2026-11-11 20h30"
-  },
-  {
-   "jogo": "76ers 123 x 112 Raptors",
-   "data_jogo": "2026-11-12",
-   "carrossel": "2026-11-13 12h",
-   "reel": "2026-11-13 19h30"
-  },
-  {
-   "jogo": "76ers 131 x 124 Pacers",
-   "data_jogo": "2026-11-15",
-   "tiktok": "2026-11-16 11h10",
-   "carrossel": "2026-11-16 11h30"
-  },
-  {
-   "jogo": "Nets 123 x 135 76ers",
-   "data_jogo": "2026-11-16",
-   "tiktok": "2026-11-17 12h",
-   "carrossel": "2026-11-17 12h"
-  },
-  {
-   "jogo": "Magic 116 x 121 76ers",
-   "data_jogo": "2026-11-18",
-   "tiktok": "2026-11-19 12h",
-   "carrossel": "2026-11-19 12h"
-  },
-  {
    "jogo": "76ers 132 x 129 Bucks",
    "data_jogo": "2026-11-21",
    "tiktok": "2026-11-22 11h",
@@ -200,12 +142,6 @@
   }
  ],
  "noticias": [
-  {
-   "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-update-report-tyrese-maxey-jaylen-brown-dean-wade-dominick-barlow-adem-bona/",
-   "titulo": "Maxey, Wade e Barlow treinaram sem restrição na sexta; Brown só individual (PhillyVoice, Heavy)",
-   "data": "2026-11-20",
-   "status": "agendado"
-  },
   {
    "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-bucks-jaylen-brown-tyrese-maxey-dominick-barlow-dean-wade-adem-bona/",
    "titulo": "Relatório 76ers x Bucks: Maxey dúvida, Brown e Wade fora, Barlow provável",
@@ -907,13 +843,27 @@
    "titulo": "Embiid fora do treino de domingo, tornozelo esquerdo torcido no Mavericks; Nurse: 'ainda dolorido, vamos ver' (via Adam Aaronson, PhillyVoice; também Liberty Ballers e EssentiallySports)",
    "data": "2026-12-20",
    "status": "agendado (radar, X 18h10)"
+  },
+  {
+   "url": "https://www.inquirer.com/sixers/joel-embiid-injury-report-ankle-re-evaluated-week-20261220.html",
+   "titulo": "Chris Hine (Inquirer): Embiid fora do Hornets, reavaliado em uma semana",
+   "data": "2026-12-21",
+   "status": "agendado (X 8h30)"
+  },
+  {
+   "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/joel-embiid-injury-update-sixers-vs-hornets-nba-christmas/775758/",
+   "titulo": "Noah Levick (NBC Sports Philadelphia): Embiid fora; pivô reserva jogo a jogo, Barlow doente, Bona",
+   "data": "2026-12-21",
+   "status": "agendado (Na Filadélfia, X 15h30, carrossel Instagram e TikTok 12h)"
+  },
+  {
+   "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-report-joel-embiid-timeline-update-return-video-nick-nurse-nba-rumors/",
+   "titulo": "Adam Aaronson (PhillyVoice): relatório de lesões; Kris Rhim (ESPN): Embiid perde pelo menos 3 jogos, incluindo o Natal",
+   "data": "2026-12-21",
+   "status": "usado como fonte"
   }
  ],
  "curiosidades": [
-  {
-   "tema": "Número do dia: 13-3, melhor começo em 26 anos",
-   "data": "2026-11-20"
-  },
   {
    "tema": "2001: Iverson 44 no jogo 7 da final do Leste contra o Bucks",
    "data": "2026-11-21"
@@ -1045,13 +995,13 @@
   {
    "tema": "Número do dia: 19-9 com saldo negativo, inédito na NBA",
    "data": "2026-12-20"
+  },
+  {
+   "tema": "História do confronto: virada de 31/10 em Charlotte",
+   "data": "2026-12-21"
   }
  ],
  "reels": [
-  {
-   "tema": "Na Filadélfia: VJ Edgecombe, o que Nick Nurse viu (24, 13 no último quarto)",
-   "data": "2026-11-20"
-  },
   {
    "tema": "História 76ers x Bucks: 2001, Iverson 44 no jogo 7 (108 x 91)",
    "data": "2026-11-21"
@@ -1191,21 +1141,13 @@
   {
    "tema": "Você sabia? Neste dia, Embiid 51 (2023)",
    "data": "2026-12-20"
+  },
+  {
+   "tema": "Da última vez em Charlotte, deu virada (31/10, 32 a 21 no último quarto)",
+   "data": "2026-12-21"
   }
  ],
  "prejogos": [
-  {
-   "jogo": "76ers x Pacers",
-   "data": "2026-11-15"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data": "2026-11-16"
-  },
-  {
-   "jogo": "Magic x 76ers",
-   "data": "2026-11-18"
-  },
   {
    "jogo": "76ers x Trail Blazers",
    "data": "2026-11-23"
@@ -1259,37 +1201,14 @@
    "jogo": "76ers x Mavericks",
    "data": "2026-12-17",
    "publicado": "X, Instagram e TikTok 12h"
+  },
+  {
+   "jogo": "Hornets x 76ers",
+   "data": "2026-12-21",
+   "publicado": "X, Instagram e TikTok 12h"
   }
  ],
  "posjogo": [
-  {
-   "jogo": "76ers x Pacers",
-   "data_jogo": "2026-11-15",
-   "gatilho": "trig_0129YJu5PNQ5xQDJSpzWJmcb",
-   "tentativa": 1,
-   "horario": "17h15"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data_jogo": "2026-11-16",
-   "gatilho": "trig_01DXEemwPkj66HzXaGaf5V3W",
-   "tentativa": 1,
-   "horario": "00h00 de 17/11"
-  },
-  {
-   "jogo": "Nets x 76ers",
-   "data_jogo": "2026-11-16",
-   "gatilho": "trig_011VwUqLP6KgDtCBb9hWxXxL",
-   "tentativa": 2,
-   "horario": "00h35 de 17/11"
-  },
-  {
-   "jogo": "Magic x 76ers",
-   "data_jogo": "2026-11-18",
-   "gatilho": "Claude na conversa (ao vivo)",
-   "tentativa": 1,
-   "horario": "23h37"
-  },
   {
    "jogo": "76ers x Pistons",
    "data_jogo": "2026-12-10",
@@ -1300,16 +1219,6 @@
   }
  ],
  "tiktok": [
-  {
-   "formato": "Carrossel",
-   "tema": "13-3 melhor começo em 26 anos + 2000-01 + cautela de Nurse",
-   "data": "2026-11-20"
-  },
-  {
-   "formato": "Reel",
-   "tema": "VJ Edgecombe, o que Nick Nurse viu",
-   "data": "2026-11-20"
-  },
   {
    "formato": "Carrossel",
    "tema": "Pré-jogo 76ers x Bucks: prejogo, comparativo, relatório",
@@ -1684,6 +1593,16 @@
    "formato": "Você sabia?",
    "tema": "Neste dia: Embiid 51 no Timberwolves (2023)",
    "data": "2026-12-20"
+  },
+  {
+   "formato": "Carrossel",
+   "tema": "Pré-jogo Hornets x 76ers (teste de fotos no Buffer)",
+   "data": "2026-12-21"
+  },
+  {
+   "formato": "Reel",
+   "tema": "Da última vez em Charlotte, deu virada",
+   "data": "2026-12-21"
   }
  ],
  "agendas": [
@@ -1709,11 +1628,6 @@
   }
  ],
  "trilhas": [
-  {
-   "estilo": "house",
-   "video": "reel-edgecombe.mp4",
-   "data": "2026-11-20"
-  },
   {
    "estilo": "drumline",
    "video": "reel-historia-bucks.mp4",
@@ -1903,39 +1817,14 @@
    "estilo": "lofi",
    "video": "reel-embiid51.mp4",
    "data": "2026-12-20"
+  },
+  {
+   "estilo": "drumline",
+   "video": "reel-virada-azul.mp4 e reel-virada-amarelo.mp4",
+   "data": "2026-12-21"
   }
  ],
  "fatos": [
-  {
-   "fato": "76ers 13-3, melhor começo em 26 anos; 2000-01 abriu 14-2 e foi à final (AP via CBS Philadelphia; SB Nation, Paul Hudrick)",
-   "canal": "x, instagram, tiktok, instagram story",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "From Brazil: virada em Orlando, down 17, sem Maxey e Brown; Edgecombe 13 no último quarto, Simons a bola de três final",
-   "canal": "x, instagram",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Nurse sobre Edgecombe: 'ele sente onde a bola vai estar, e é bem atlético' (NBC Sports Philadelphia via ClutchPoints); 24 pontos (recorde na temporada), 13 no último quarto, 8 rebotes, 6 assistências, 2 roubos",
-   "canal": "x, instagram, tiktok",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey, Brown e Wade: cautela, segundo Nurse (Kris Rhim, ESPN, via The Sixer Sense); sem status para o Bucks",
-   "canal": "tiktok",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
-   "canal": "x",
-   "data": "2026-11-20"
-  },
-  {
-   "fato": "Maxey treinou sem restrição na véspera do Bucks (Wade e Barlow também; Brown individual)",
-   "canal": "instagram",
-   "data": "2026-11-20"
-  },
   {
    "fato": "Relatório 76ers x Bucks (20/11): Maxey dúvida (pé direito), Brown e Wade fora, Barlow provável (pode estrear), Bona fora (PhillyVoice, Heavy)",
    "canal": "x, instagram, tiktok",
@@ -2825,10 +2714,45 @@
    "fato": "Embiid fora do treino de 20/12, tornozelo esquerdo, dúvida para o Hornets",
    "canal": "x",
    "data": "2026-12-20"
+  },
+  {
+   "fato": "Embiid fora por pelo menos uma semana, perde Hornets, Rockets e Natal (Kris Rhim ESPN, Hine Inquirer)",
+   "canal": "x",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "Pré-jogo Hornets x 76ers 21h League Pass, 19-9 x 9-18, 31/10 109 x 104",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "Na Filadélfia: sem Embiid, pivô jogo a jogo, Barlow doente, Bona (Noah Levick, NBC Sports Philadelphia)",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "Comparativo: Hornets pior ataque (103,8) e sétima defesa (108,9); 76ers 111,3 e 112,1",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "O que observar: rebote de ataque Hornets 1º (33,3%), 76ers último (22,6%), garrafão 51,4",
+   "canal": "instagram",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "Virada de 31/10 em Charlotte: 83 x 77 após 3 quartos, 32 a 21, 109 x 104",
+   "canal": "x, instagram, tiktok",
+   "data": "2026-12-21"
+  },
+  {
+   "fato": "Stories: sem Embiid quem decide; Maxey 24,5 passa de 30",
+   "canal": "instagram story",
+   "data": "2026-12-21"
   }
  ],
  "rodadas": {
-  "manha": "2026-12-21 07:52 em andamento",
+  "manha": "2026-12-21 08:20 feito: dia de jogo (Hornets x 76ers 21h, sem Embiid): notícia Embiid fora por uma semana no X 8h30, pré-jogo, Na Filadélfia (pivô), comparativo, O que observar (rebote), reel da virada de 31/10, aquecimento 20h, 2 stories; TikTok carrossel de teste 12h (erro de fotos no Buffer desde 18/12) e reel 18h; números da semana na central; sem promoção (ontem teve); canais conectados.",
   "radar": "2026-12-20 18:00 feito: Embiid fora do treino (tornozelo esquerdo, fala de Nurse) no X às 18h10; Instagram sem espaço (4 no feed e 2 stories hoje); canais conectados.",
   "posjogo": "2026-12-17 23:31 feito pelo Claude na conversa (76ers 111 x 108 Mavericks)",
   "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
@@ -2837,67 +2761,67 @@
  },
  "plano": [
   {
-   "canal": "x, instagram",
-   "hora": "11:00",
-   "formato": "agenda azul (+ pergunta azul no Instagram)",
-   "gancho": "Agenda do 76ers: 6 dos próximos 7 jogos fora",
-   "fato": "agenda 21/12 a 4/1 (ESPN), Natal contra o Lakers"
+   "canal": "x",
+   "hora": "08:30",
+   "formato": "manchete branca Notícia",
+   "gancho": "Embiid fora por pelo menos uma semana",
+   "fato": "reavaliado em uma semana, perde pelo menos 3 jogos incluindo o Natal (Kris Rhim ESPN, Chris Hine Inquirer)"
+  },
+  {
+   "canal": "x, instagram, tiktok",
+   "hora": "12:00",
+   "formato": "prejogo amarelo (Instagram carrossel com manchete, comparativo e palpite; TikTok carrossel comparativo azul, prejogo, manchete)",
+   "gancho": "Hoje tem 76ers: Hornets x 76ers",
+   "fato": "21h, League Pass, sem Embiid, 19-9 x 9-18"
   },
   {
    "canal": "instagram story",
-   "hora": "11:00",
+   "hora": "13:30",
    "formato": "story amarelo",
-   "gancho": "Natal: Lakers x 76ers",
-   "fato": "palpite; LeBron contra o ex-time"
-  },
-  {
-   "canal": "x, instagram",
-   "hora": "12:00 (Instagram 12:30)",
-   "formato": "numero azul neste dia (+ pergunta amarela no Instagram)",
-   "gancho": "Neste dia, em 2023: Embiid 51",
-   "fato": "Embiid 51 e 12 no Timberwolves, 127 x 113, 12 jogos seguidos com 30 e 10 (NBA.com, AP)"
-  },
-  {
-   "canal": "x, instagram",
-   "hora": "16:00",
-   "formato": "manchete branca Notícia (+ pergunta azul no Instagram)",
-   "gancho": "Simons: as vitórias apertadas escondiam os problemas",
-   "fato": "Chris Hine, Inquirer, 19/12"
-  },
-  {
-   "canal": "tiktok",
-   "hora": "18:00",
-   "formato": "reel (gancho azul, house)",
-   "gancho": "Nenhum time da NBA tinha feito isso",
-   "fato": "19-9 com saldo negativo (Paine, CBS)"
-  },
-  {
-   "canal": "x, instagram",
-   "hora": "19:30",
-   "formato": "reel (gancho azul, house)",
-   "gancho": "Nenhum time da NBA tinha feito isso",
-   "fato": "19-9 com saldo de menos 25; 14-1 no clutch"
-  },
-  {
-   "canal": "instagram story",
-   "hora": "20:30",
-   "formato": "story azul",
-   "gancho": "Cestinha da semana?",
+   "gancho": "Sem Embiid, quem decide?",
    "fato": "pergunta"
   },
   {
-   "canal": "tiktok",
-   "hora": "21:30",
-   "formato": "Você sabia? (gancho amarelo, lofi)",
-   "gancho": "20 de dezembro: noite de Embiid",
-   "fato": "Embiid 51 em 2023"
+   "canal": "instagram",
+   "hora": "15:00",
+   "formato": "carrossel lista + pergunta amarela",
+   "gancho": "O que observar: o rebote",
+   "fato": "Hornets 1º em rebote de ataque (33,3%), 76ers último (22,6%); 51,4 pontos sofridos no garrafão"
   },
   {
-   "canal": "tiktok",
-   "hora": "12:00",
-   "formato": "pulado",
-   "gancho": "-",
-   "fato": "carrossel de fotos com erro no Buffer desde 18/12"
+   "canal": "x",
+   "hora": "15:30",
+   "formato": "manchete branca Na Filadélfia",
+   "gancho": "Sem Embiid, quem joga de pivô?",
+   "fato": "Noah Levick (NBC Sports Philadelphia): pivô jogo a jogo, Barlow doente, Bona"
+  },
+  {
+   "canal": "x",
+   "hora": "16:30",
+   "formato": "comparativo branco",
+   "gancho": "Hornets x 76ers em números",
+   "fato": "pior ataque da NBA (103,8) e sétima defesa (108,9); 76ers 111,3 e 112,1"
+  },
+  {
+   "canal": "x, instagram, tiktok",
+   "hora": "18:00",
+   "formato": "reel drumline (gancho azul no X e Instagram, amarelo no TikTok)",
+   "gancho": "Da última vez em Charlotte, deu virada",
+   "fato": "31/10: 83 x 77 depois de 3 quartos, 32 a 21 no último, 109 x 104"
+  },
+  {
+   "canal": "x",
+   "hora": "20:00",
+   "formato": "texto aquecimento",
+   "gancho": "Falta 1 hora: Hornets x 76ers",
+   "fato": "sem Embiid e Knueppel; palpite 112 x 106"
+  },
+  {
+   "canal": "instagram story",
+   "hora": "20:00",
+   "formato": "story numero azul",
+   "gancho": "24,5 pontos de Maxey",
+   "fato": "passa de 30 hoje?"
   }
  ],
  "fios": [

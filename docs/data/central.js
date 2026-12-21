@@ -1,118 +1,114 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "domingo, 20/12, às 18h00",
+ "atualizado": "segunda, 21/12, às 8h20",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h51. Atenção: carrosséis de fotos do TikTok com erro no Buffer desde 18/12."
+  "texto": "Ligado. Última rodada: manhã, 7h51. Atenção: o TikTok recebe hoje um carrossel de teste (12h), depois dos erros de fotos no Buffer em 18 e 19/12."
  },
  "campanha": "19 vitórias e 9 derrotas, segundo no Leste (1 jogo atrás do Celtics)",
  "hoje": {
-  "data": "Domingo, 20/12",
-  "resumo": "Dia livre: agenda da semana (6 de 7 jogos fora, Natal contra o Lakers), Embiid 51 neste dia, Simons no Inquirer e o reel do 19-9 com saldo negativo. TikTok só em vídeo, por causa do erro de fotos no Buffer. Promoção de hoje: 1967 e Iverson. Amanhã: Hornets x 76ers, 21h. Radar das 17h51: Embiid fora do treino com o tornozelo dolorido, dúvida para o Hornets.",
+  "data": "Segunda, 21/12",
+  "resumo": "Dia de jogo: Hornets x 76ers, 21h, sem Embiid (fora por pelo menos uma semana, deve perder o Natal). Notícia cedo no X, pré-jogo, quem joga de pivô, o confronto em números, o rebote e o reel da virada de outubro. Números da semana no bloco Semana.",
   "itens": [
    {
-    "tipo": "Agenda da semana: 6 dos próximos 7 jogos fora",
+    "tipo": "Notícia: Embiid fora por pelo menos uma semana",
     "status": "agendado",
-    "quando": "11h no X e no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/2012-agenda.png",
-    "arquivo": "agenda.png",
-    "x": "Agenda do 76ers: 6 dos próximos 7 jogos são fora da Filadélfia. 🗓️\n\nSegunda, 21h de Brasília: Hornets x 76ers. Na quarta, Rockets em casa. Na sexta, Natal contra o Lakers de LeBron, 19h de Brasília (ESPN).\n\nQual jogo você não perde?",
-    "ig": "Agenda do 76ers: 6 dos próximos 7 jogos são fora da Filadélfia. 🗓️\n\nSegunda: Hornets x 76ers, 21h de Brasília\nQuarta: 76ers x Rockets, 21h30\nSexta, Natal: Lakers x 76ers, 19h\nDomingo: Clippers x 76ers, 23h\nDepois: Kings, Suns, Bucks e Hawks\n\nHorários de Brasília, pela agenda da ESPN. Longe de casa, o 76ers está 8-4 na temporada.\n\nQual jogo você não perde: A) Lakers no Natal, B) Rockets em casa ou C) Clippers? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "Agenda de 21/12 a 4/1 pela ESPN, horários de Brasília. Natal: Lakers x 76ers, 19h.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/agenda.png",
-    "linkTexto": "Ver o cartaz"
-   },
-   {
-    "tipo": "Story: Natal, Lakers x 76ers, palpite?",
-    "status": "agendado",
-    "quando": "11h no Instagram",
-    "img": "img/hoje/2012-story-natal.png",
-    "arquivo": "story-natal.png",
-    "obs": "LeBron contra o ex-time. Pergunta para responder por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/story-natal.png",
-    "linkTexto": "Ver o story"
-   },
-   {
-    "tipo": "Neste dia: Embiid 51 pontos no Timberwolves (2023)",
-    "status": "agendado",
-    "quando": "12h no X; 12h30 no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/2012-neste-dia-embiid.png",
-    "arquivo": "neste-dia-embiid.png",
-    "x": "Neste dia, em 2023: Joel Embiid fez 51 pontos e 12 rebotes, e o 76ers bateu o Timberwolves por 127 x 113. 🔥\n\nFoi o 12º jogo seguido dele com 30 pontos e 10 rebotes, a maior sequência desde 1976 (NBA.com e AP).\n\nMelhor noite dele: os 51 ou os 70?",
-    "ig": "Neste dia, em 2023, Joel Embiid fez 51 pontos e 12 rebotes contra o Timberwolves, que liderava o Oeste. 🔥\n\nO 76ers venceu por 127 x 113. Foi o 12º jogo seguido de Embiid com pelo menos 30 pontos e 10 rebotes, a maior sequência da NBA desde a fusão com a antiga liga ABA, em 1976 (NBA.com e AP). Maxey fez mais 35.\n\nManda para o amigo que diz que Embiid não decide.\n\nQual foi a melhor noite dele: A) 51 contra o Timberwolves, em 2023, ou B) 70 contra o Spurs, em 2024? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "20/12/2023: 76ers 127 x 113, 51 pontos e 12 rebotes, 12º jogo seguido com 30 e 10. Fontes: NBA.com e AP (CBS News).",
-    "link": "https://www.nba.com/sixers/news/76ers-vs-minnesota-timberwolves-12-20-2023-recap",
+    "quando": "8h30 no X",
+    "img": "img/hoje/2112-manchete-embiid-semana.png",
+    "arquivo": "manchete-embiid-semana.png",
+    "x": "Joel Embiid está fora do jogo de hoje contra o Hornets e só volta a ser avaliado daqui a uma semana. 🩹 Segundo Kris Rhim, da ESPN, ele perde pelo menos três jogos, incluindo o Natal contra o Lakers. Torção com contusão óssea no tornozelo esquerdo, desde o jogo do Mavericks.",
+    "obs": "NOTÍCIA: fora do Hornets no relatório de lesões (torção e contusão óssea no tornozelo esquerdo); reavaliado em uma semana (Chris Hine, Inquirer; Noah Levick, NBC Sports Philadelphia); pelo menos 3 jogos, incluindo o Natal (Kris Rhim, ESPN, via PhillyVoice).",
+    "link": "https://www.inquirer.com/sixers/joel-embiid-injury-report-ankle-re-evaluated-week-20261220.html",
     "linkTexto": "Ler a matéria"
    },
    {
-    "tipo": "Na Filadélfia: Simons, as vitórias apertadas escondiam os problemas",
+    "tipo": "Pré-jogo: Hornets x 76ers, 21h",
     "status": "agendado",
-    "quando": "16h no X e no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/2012-manchete-simons.png",
-    "arquivo": "manchete-simons.png",
-    "x": "Anfernee Simons explicou a fase ruim do 76ers: as vitórias apertadas escondiam problemas, que agora estão sendo resolvidos, contou Chris Hine, do Inquirer. 🗣️\n\nMaxey: \"Nunca nos dividimos.\" LeBron disse que a união do grupo não mudou nas 4 derrotas.\n\nO 76ers voltou?",
-    "ig": "Anfernee Simons explicou a fase ruim do 76ers: enquanto o time ganhava jogos apertados, deixou partes do jogo de lado, e isso apareceu nas 4 derrotas seguidas. \"Estamos resolvendo agora\", disse ele a Chris Hine, do Inquirer. 🗣️\n\nMaxey lembrou um conselho do ex-técnico John Calipari, \"não solta a corda\", e disse que o grupo nunca se dividiu. LeBron James disse que a união não mudou nem na sequência de derrotas. Jaylen Brown viu os mais novos com ainda mais atenção nos detalhes.\n\nO 76ers voltou: A) Sim, foi só uma fase, ou B) Ainda preocupa? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "Chris Hine (Inquirer, 19/12): como o elenco se manteve unido nas 4 derrotas; Maxey, LeBron, Brown e Barlow.",
-    "link": "https://www.inquirer.com/sixers/76ers-tyrese-maxey-lebron-james-losing-streak-jaylen-brown-20261219.html",
-    "linkTexto": "Ler a matéria"
-   },
-   {
-    "tipo": "Direto da Filadélfia: Embiid fora do treino (tornozelo)",
-    "status": "agendado",
-    "quando": "18h10 no X (Instagram sem espaço: 4 no feed e 2 stories hoje)",
-    "img": "img/hoje/2012-direto-embiid-tornozelo.png",
-    "arquivo": "direto-embiid-tornozelo.png",
-    "x": "Joel Embiid ficou fora do treino deste domingo: torceu o tornozelo esquerdo na vitória sobre o Mavericks. 🩹 \"Ainda está um pouco dolorido, vamos ver como fica\", disse Nick Nurse, segundo Adam Aaronson, do PhillyVoice. Segunda tem Hornets x 76ers, 21h de Brasília. Embiid joga?",
-    "obs": "NOTÍCIA: fala de Nick Nurse depois do treino de 20/12, publicada por Adam Aaronson (PhillyVoice), Liberty Ballers, The Sixer Sense e EssentiallySports. Sem relatório oficial de lesões ainda.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/direto-embiid-tornozelo.png",
+    "quando": "12h no X, no Instagram (carrossel: pré-jogo, Na Filadélfia, comparativo e palpite) e no TikTok (carrossel)",
+    "img": "img/hoje/2112-prejogo-hornets.png",
+    "arquivo": "prejogo-hornets.png",
+    "x": "Hoje tem 76ers: Hornets x 76ers, 21h de Brasília, no NBA League Pass. 🏀 Sem Joel Embiid (tornozelo). O 76ers é 19-9, segundo no Leste; o Hornets é 9-18, mas venceu 4 dos últimos 5. Em 31/10, em Charlotte, deu 76ers por 109 x 104. Seu palpite?",
+    "obs": "League Pass (Hoops Brasil e agenda do dia). 76ers 19-9, Hornets 9-18 (ESPN, Hoops Nightly). Em 31/10, Hornets 104 x 109 76ers. TikTok: teste do carrossel de fotos, que deu erro no Buffer em 18 e 19/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/prejogo-hornets.png",
     "linkTexto": "Ver o cartaz"
    },
    {
-    "tipo": "Reel: Nenhum time da NBA tinha feito isso (19-9 com saldo negativo)",
+    "tipo": "Story: sem Embiid, quem decide?",
     "status": "agendado",
-    "quando": "18h no TikTok; 19h30 no X e no Instagram",
-    "img": "img/hoje/2012-reel-saldo.png",
-    "arquivo": "reel-saldo.mp4",
-    "x": "76ers 19-9 sofrendo mais pontos do que marcou: o saldo é de menos 25. 🤯\n\nSegundo Neil Paine e a CBS Sports, nenhum time da história tinha vencido 18 dos 27 primeiros jogos com saldo negativo. O segredo: 14-1 nos jogos apertados.\n\nSorte ou mérito?",
-    "ig": "76ers 19-9 sofrendo mais pontos do que marcou. 🤯\n\nSaldo: menos 25 pontos em 28 jogos. Segundo Neil Paine e Brad Botkin, da CBS Sports, nenhum time da história tinha vencido 18 dos 27 primeiros jogos com saldo negativo. As derrotas foram largas e as vitórias, apertadas: 14-1 nos jogos decididos no fim, com até 5 pontos de diferença nos 5 minutos finais (Inquirer e NBC Sports Philadelphia).\n\nIsso é A) sorte ou B) mérito? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "Número do dia. Neil Paine (15/12) e Brad Botkin, CBS Sports (16/12): primeiro time a vencer 18 dos 27 primeiros jogos com saldo negativo. Saldo hoje: menos 25 (menos 28 até o Magic, mais 3 contra o Mavericks; Stats Crew confere). Trilha house.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/reel-saldo.mp4",
-    "linkTexto": "Ver o vídeo"
-   },
-   {
-    "tipo": "Story: cestinha da semana?",
-    "status": "agendado",
-    "quando": "20h30 no Instagram",
-    "img": "img/hoje/2012-story-cestinha.png",
-    "arquivo": "story-cestinha.png",
-    "obs": "4 jogos até domingo. Pergunta para responder por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/story-cestinha.png",
+    "quando": "13h30 no Instagram",
+    "img": "img/hoje/2112-story-decide.png",
+    "arquivo": "story-decide.png",
+    "obs": "A) Maxey B) LeBron C) Brown. Resposta por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/story-decide.png",
     "linkTexto": "Ver o story"
    },
    {
-    "tipo": "TikTok: Você sabia? Neste dia, Embiid 51",
+    "tipo": "O que observar: o rebote (carrossel)",
     "status": "agendado",
-    "quando": "21h30 no TikTok",
-    "img": "img/hoje/2012-reel-embiid51.png",
-    "arquivo": "reel-embiid51.mp4",
-    "obs": "Formato próprio do TikTok, trilha lofi. Pergunta: melhor Embiid, 51 em 2023 ou 70 em 2024?",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-20/reel-embiid51.mp4",
+    "quando": "15h no Instagram",
+    "img": "img/hoje/2112-lista-observar.png",
+    "arquivo": "lista-observar.png",
+    "obs": "Hornets primeiro da NBA em rebote de ataque (33,3%), 76ers último (22,6%); 76ers sofre 51,4 pontos por jogo no garrafão (Predictem); Hornets 4-1 nos últimos 5 (Hoops Nightly). Fecha com a pergunta: quem pega o rebote?",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/lista-observar.png",
+    "linkTexto": "Ver o cartaz"
+   },
+   {
+    "tipo": "Na Filadélfia: sem Embiid, quem joga de pivô?",
+    "status": "agendado",
+    "quando": "15h30 no X (no Instagram, dentro do carrossel do pré-jogo)",
+    "img": "img/hoje/2112-manchete-pivo.png",
+    "arquivo": "manchete-pivo.png",
+    "x": "Sem Joel Embiid, quem joga de pivô no 76ers? 🤔 Noah Levick, da NBC Sports Philadelphia, conta que Nick Nurse escolhe o reserva jogo a jogo. Dominick Barlow está doente e perdeu dois treinos; contra o Mavericks, Nurse usou Adem Bona no último quarto. Barlow ou Bona?",
+    "obs": "Noah Levick (NBC Sports Philadelphia, 20/12): Nurse escolhe o pivô reserva jogo a jogo; Barlow provável, mas doente e fora de dois treinos; Bona no último quarto contra o Mavericks.",
+    "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/joel-embiid-injury-update-sixers-vs-hornets-nba-christmas/775758/",
+    "linkTexto": "Ler a matéria"
+   },
+   {
+    "tipo": "O confronto em números",
+    "status": "agendado",
+    "quando": "16h30 no X",
+    "img": "img/hoje/2112-comparativo-hornets-branco.png",
+    "arquivo": "comparativo-hornets-branco.png",
+    "x": "Hornets x 76ers em números: o Hornets tem o pior ataque da NBA, 103,8 pontos por jogo, mas sofre só 108,9, a sétima melhor defesa. O 76ers marca 111,3 e sofre 112,1. 📊 Hoje decide o ataque do 76ers ou a defesa do Hornets? (ESPN e Hoops Nightly)",
+    "obs": "Vitórias 19 x 9; pontos por jogo 111,3 x 103,8 (pior ataque da NBA); sofridos 112,1 x 108,9 (sétima defesa). ESPN e Hoops Nightly.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/comparativo-hornets-branco.png",
+    "linkTexto": "Ver o cartaz"
+   },
+   {
+    "tipo": "Reel: da última vez em Charlotte, deu virada",
+    "status": "agendado",
+    "quando": "18h no X, no Instagram e no TikTok",
+    "img": "img/hoje/2112-reel-virada.png",
+    "arquivo": "reel-virada-azul.mp4",
+    "x": "Da última vez em Charlotte, o 76ers virou. 🔥 Em 31/10, perdia por 83 x 77 depois de três quartos, fez 32 a 21 no último e ganhou por 109 x 104 (ESPN). Hoje, 21h de Brasília, sem Embiid: A) vitória tranquila ou B) sofrimento até o fim?",
+    "obs": "31/10: Hornets 83 x 77 depois de três quartos; 76ers fez 32 a 21 no último e ganhou por 109 x 104 (placar por quarto da ESPN; resultado também nas notas do Hornets). Trilha drumline. Gancho azul no X e no Instagram, amarelo no TikTok.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/reel-virada-azul.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "TikTok sem carrossel hoje",
+    "tipo": "Aquecimento",
+    "status": "agendado",
+    "quando": "20h no X (texto)",
+    "x": "Falta 1 hora: Hornets x 76ers, 21h de Brasília. ⏰ O 76ers (19-9) joga sem Joel Embiid, fora pelo tornozelo no relatório de lesões da NBA; o Hornets não tem Kon Knueppel. Palpite da Nação: 76ers 112 x 106. Os comentários ao vivo saem aqui.",
+    "obs": "Palpite da Nação: 76ers 112 x 106. Se o relatório de lesões mudar, o radar corrige com edit_post.",
+    "link": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-report-joel-embiid-timeline-update-return-video-nick-nurse-nba-rumors/",
+    "linkTexto": "Relatório de lesões"
+   },
+   {
+    "tipo": "Story: Maxey passa de 30 hoje?",
+    "status": "agendado",
+    "quando": "20h no Instagram",
+    "img": "img/hoje/2112-story-maxey.png",
+    "arquivo": "story-maxey.png",
+    "obs": "24,5 pontos por jogo (Hoops Nightly e Predictem). Resposta por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-21/story-maxey.png",
+    "linkTexto": "Ver o story"
+   },
+   {
+    "tipo": "Promoção paga no TikTok",
     "status": "agendado",
     "quando": "aviso",
-    "obs": "Os 3 últimos carrosséis de fotos do TikTok deram erro no Buffer (\"TikTok is currently experiencing issues with publishing photo posts\", 18 e 19/12). Hoje o TikTok sai só em vídeo (18h e 21h30); o horário das 12h ficou vazio. Quando o Buffer voltar a publicar fotos, o carrossel volta."
-   },
-   {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, entre 18h e 20h",
-    "img": "img/hoje/1812-reel-1967.png",
-    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: Você sabia? 1967, o time que parou o Celtics (18/12, 21h30) e Adivinha quem é, Allen Iverson (19/12, 21h30). Por quê: são os 2 vídeos das últimas 48 horas, ambos sem data, que apresentam o time; 1967 segurou 1,33 s em média com 80 visualizações, Iverson 1,17 s com 40. Sem vídeo de jogo nas últimas 24 horas.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-18/reel-1967.mp4",
-    "linkTexto": "Ver o vídeo"
+    "obs": "Sem pedido hoje: ontem teve item de promoção (1967 e Iverson), e o pedido é a cada 2 dias."
    },
    {
     "tipo": "Seguidores",
@@ -122,7 +118,47 @@ window.CENTRAL = {
    }
   ]
  },
- "cola": null,
+ "cola": {
+  "jogo": "Hornets x 76ers",
+  "quando": "Segunda, 21/12, 21h de Brasília, em Charlotte",
+  "onde": "NBA League Pass",
+  "pontos": [
+   "Campanha: 76ers 19-9 (8-4 fora), segundo no Leste, mas 1-4 nos últimos 5; Hornets 9-18 (7-9 em casa), 4-1 nos últimos 5, perdeu sábado para o Trail Blazers (119 x 108, prorrogação).",
+   "Desfalques (relatório de 20/12): 76ers sem Embiid (tornozelo esquerdo, reavaliado em uma semana) e Hukporti; Barlow provável (doente), Rupert improvável. Hornets sem Kon Knueppel (posterior da coxa).",
+   "Pivô: Nurse decide jogo a jogo (Noah Levick). Bona fechou o jogo do Mavericks.",
+   "Rebote de ataque: Hornets primeiro da NBA (33,3%), 76ers último (22,6%). Moussa Diabaté, do Hornets, lidera a liga com 5,6 rebotes de ataque por jogo (notas do Hornets).",
+   "Destaques: Maxey 24,5, Brown 20,5, LeBron 17,7, Edgecombe 13,4. Hornets: Brandon Miller 19,1, Coby White 18,7, Naz Reid 17,0.",
+   "Retrospecto: em 31/10, Hornets 104 x 109 76ers, com virada no último quarto (32 a 21); Grayson Allen fez 25."
+  ],
+  "roteiro": [
+   "Começo: quem é o pivô titular sem Embiid? Barlow, Bona ou time baixo?",
+   "Intervalo: compare os rebotes de ataque do Hornets com os 33,3% da temporada.",
+   "Terceiro quarto: o ataque do Hornets é o pior da liga (103,8). Ele passa do ritmo?",
+   "Fim: se vencer, o 76ers chega a 20-9 e mantém a briga pelo primeiro lugar com o Celtics."
+  ],
+  "fontes": [
+   {
+    "t": "Hoops Nightly (campanhas, lesões, médias)",
+    "u": "https://hoopsnightly.com/games/2026-12-21-phi-at-cha"
+   },
+   {
+    "t": "PhillyVoice (relatório de lesões)",
+    "u": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-report-joel-embiid-timeline-update-return-video-nick-nurse-nba-rumors/"
+   },
+   {
+    "t": "NBC Sports Philadelphia (pivô)",
+    "u": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/joel-embiid-injury-update-sixers-vs-hornets-nba-christmas/775758/"
+   },
+   {
+    "t": "Predictem (rebote e garrafão)",
+    "u": "https://www.predictem.com/nba/76ers-vs-hornets-prediction-nba-preview-dec-21-2026/"
+   },
+   {
+    "t": "ESPN (31/10, placar por quarto)",
+    "u": "https://africa.espn.com/nba/preview/_/gameId/401909897"
+   }
+  ]
+ },
  "jogos": [
   {
    "d": "SEG 21/12",
@@ -174,38 +210,38 @@ window.CENTRAL = {
   }
  ],
  "semana": {
-  "titulo": "Semana de 07/12 a 13/12",
+  "titulo": "Semana de 14/12 a 20/12",
   "itens": [
    {
-    "rotulo": "TikTok · 20 posts",
-    "valor": "2.770 visualizações · 1.900 pessoas alcançadas (1.958 e 1.536 na semana anterior)"
+    "rotulo": "TikTok · 17 posts",
+    "valor": "1.681 visualizações · 1.365 pessoas alcançadas (2.770 e 1.900 na semana anterior)"
    },
    {
-    "rotulo": "Instagram · 39 posts e stories",
-    "valor": "300 visualizações · 196 pessoas alcançadas (370 e 272)"
+    "rotulo": "Instagram · 43 posts e stories",
+    "valor": "239 visualizações · 169 pessoas alcançadas (300 e 196)"
    },
    {
-    "rotulo": "X · 47 posts",
-    "valor": "5.963 impressões (5.507 na semana anterior)"
+    "rotulo": "X · 61 posts",
+    "valor": "5.858 impressões (5.963 na semana anterior)"
    },
    {
     "rotulo": "Curtidas e comentários",
-    "valor": "TikTok 31 e 0 · Instagram 11 e 0 · X 67 e 3"
+    "valor": "TikTok 12 e 0 · Instagram 5 e 0 · X 23 e 3"
    },
    {
     "rotulo": "Tempo médio assistido no TikTok",
-    "valor": "carrossel 3,0 s · vídeo 1,4 s"
+    "valor": "carrossel 2,3 s (115 visualizações em média) · vídeo 1,5 s (79)"
    },
    {
     "rotulo": "Alcance médio no Instagram",
-    "valor": "Reel 14 contas · foto, carrossel e story 2,9"
+    "valor": "Reel 10 contas · foto, carrossel e story 2,8"
    }
   ],
   "destaques": [
-   "X, pré-jogo do 76ers x Pistons (10/12): 1.030 impressões e 22 curtidas, o melhor post da semana; o aquecimento do mesmo jogo teve 304.",
-   "TikTok, carrossel do VJ Edgecombe como o futuro do 76ers, segundo Embiid (7/12): 402 visualizações; o carrossel do Brown fora em 8 de 10 jogos (11/12) teve 312.",
-   "Instagram, Reels do Perdia por 17 e virou (12/12) e do 1 a 1 contra o Pistons (10/12): 20 contas alcançadas cada, contra 3 dos outros formatos."
+   "X, agenda da semana (20/12): 426 impressões, o melhor post; o aquecimento do Mavericks (17/12) teve 384 e o comentário ao vivo do minuto final, 331.",
+   "TikTok, carrossel do placar Magic 133 x 101 (14/12): 166 visualizações; o carrossel do Simons nas vitórias e derrotas (16/12) segurou 4,1 s em média, o melhor tempo da semana.",
+   "Instagram, Reel do Adivinha quem é, Billy Cunningham (15/12): 18 contas alcançadas; o Reel do 14-1 no clutch (18/12) segurou 3,9 s."
   ],
-  "ajuste": "TikTok e X cresceram (visualizações +41% e impressões +8%); o Instagram caiu de novo e só o Reel alcança gente nova. O pré-jogo no X segue sendo o post mais forte: vale caprichar no fato de contexto. No TikTok, o carrossel segurou mais que o dobro do vídeo outra vez (3,0 s contra 1,4 s). Nesta semana: carrossel no TikTok, Reel no Instagram sempre que houver vídeo e pré-jogo com número novo no X. Nenhum teste aberto. Seguidores: falta o print (último de 20/11). Os números vêm dos primeiros 100 posts da lista do Buffer (a semana teve 106)."
+  "ajuste": "Semana mais fraca nas três redes (TikTok -39% nas visualizações, Instagram -20%, X -2%), com 4 derrotas seguidas e o carrossel de fotos do TikTok parado por erro do Buffer desde 18/12. No TikTok, o carrossel segue à frente do vídeo (115 visualizações e 2,3 s contra 79 e 1,5 s): hoje vai um carrossel de teste; se der erro de novo, os vídeos ficam com gancho mais curto. No X, agenda, aquecimento e ao vivo puxam o alcance. Nenhum teste aberto. Seguidores: falta o print (último de 20/11). Números dos primeiros 100 posts da lista do Buffer (a semana teve 121)."
  }
 };
