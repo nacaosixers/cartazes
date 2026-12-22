@@ -145,6 +145,12 @@
       "data_jogo": "2026-12-17",
       "carrossel": "2026-12-18 12h (X 4 imagens, Instagram 6)",
       "tiktok": "2026-12-18 12h (carrossel)"
+    },
+    {
+      "jogo": "Hornets 107 x 96 76ers",
+      "data_jogo": "2026-12-21",
+      "carrossel": "2026-12-22 12h (X 4 imagens, Instagram 6)",
+      "tiktok": "2026-12-22 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -867,6 +873,18 @@
       "titulo": "Adam Aaronson (PhillyVoice): relatório de lesões; Kris Rhim (ESPN): Embiid perde pelo menos 3 jogos, incluindo o Natal",
       "data": "2026-12-21",
       "status": "usado como fonte"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-crushed-glass-lose-213341187.html",
+      "titulo": "Cole Weintraub (NBC Sports Philadelphia): Hornets fecha o terceiro quarto com 15 a 2, Maxey 12 dos 16 do quarto, rebotes 54 x 26",
+      "data": "2026-12-22",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-hornets-76ers-news-analysis-lebron-james-tyrese-maxey-jaylen-brown-vj-edgecombe-nick-nurse-nba/",
+      "titulo": "Adam Aaronson (PhillyVoice): rebote piora; Bona titular, Barlow e Walker cedo; LeBron 4 de 4 de três no começo",
+      "data": "2026-12-22",
+      "status": "usado no Raio-X (lista)"
     }
   ],
   "curiosidades": [
@@ -1005,6 +1023,14 @@
     {
       "tema": "História do confronto: virada de 31/10 em Charlotte",
       "data": "2026-12-21"
+    },
+    {
+      "tema": "Adivinha quem é: Julius Erving (vitrine)",
+      "data": "2026-12-22"
+    },
+    {
+      "tema": "Número do dia: 38 pontos na última vez contra o Rockets",
+      "data": "2026-12-22"
     }
   ],
   "reels": [
@@ -1151,6 +1177,10 @@
     {
       "tema": "Da última vez em Charlotte, deu virada (31/10, 32 a 21 no último quarto)",
       "data": "2026-12-21"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Julius Erving (MVP 1981, título 1983)",
+      "data": "2026-12-22"
     }
   ],
   "prejogos": [
@@ -1609,6 +1639,21 @@
       "formato": "Reel",
       "tema": "Da última vez em Charlotte, deu virada",
       "data": "2026-12-21"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Hornets 107 x 96 76ers (3 números)",
+      "data": "2026-12-22"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "38 pontos: revanche contra o Rockets",
+      "data": "2026-12-22"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Vitrine: Julius Erving",
+      "data": "2026-12-22"
     }
   ],
   "agendas": [
@@ -1828,6 +1873,11 @@
       "estilo": "drumline",
       "video": "reel-virada-azul.mp4 e reel-virada-amarelo.mp4",
       "data": "2026-12-21"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-drj-amarelo.mp4 e reel-drj-azul.mp4",
+      "data": "2026-12-22"
     }
   ],
   "fatos": [
@@ -2755,10 +2805,30 @@
       "fato": "Stories: sem Embiid quem decide; Maxey 24,5 passa de 30",
       "canal": "instagram story",
       "data": "2026-12-21"
+    },
+    {
+      "fato": "Raio-X Hornets 107 x 96: 15 a 2 no fim do terceiro quarto, Maxey 12 dos 16, rebotes 54 x 26 (NBC Sports Philadelphia, Liberty Ballers, Bleacher Report, PhillyVoice)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-22"
+    },
+    {
+      "fato": "Número do dia: 38 pontos, Rockets 131 x 93 em 28/11; revanche quarta 21h30",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-22"
+    },
+    {
+      "fato": "Vitrine Adivinha quem é: Julius Erving (11 temporadas, MVP 1981, título 1983)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-22"
+    },
+    {
+      "fato": "Stories: quem decide na quarta (Brown 25); o maior do 76ers",
+      "canal": "instagram story",
+      "data": "2026-12-22"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-22 07:52 em andamento",
+    "manha": "2026-12-22 08:13 feito: dia seguinte a jogo, sem jogo (Rockets quarta 21h30). Raio-X do Hornets 12h nos três canais (TikTok carrossel: o placar de 21/12 saiu em fotos, o erro de fotos parece resolvido), número do dia (38 contra o Rockets) 16h e TikTok 18h, vitrine Adivinha quem é Julius Erving 19h30 e TikTok 21h30, 2 stories; promoção indicada; canais conectados; nenhuma notícia nova além da reação ao jogo.",
     "radar": "2026-12-21 17:58 feito: sem novidade (relatório de lesões igual ao da manhã: Embiid e Hukporti fora, Barlow provável, Rupert improvável; Knueppel fora no Hornets; escalação ainda não publicada); canais conectados.",
     "posjogo": "2026-12-21 23:32 feito pelo Claude na conversa (Hornets 107 x 96 76ers)",
     "aovivo": "2026-12-21: Hornets x 76ers pela conversa. De 21h09 a 22h54 o create_post do Buffer pediu aprovação no app a cada post e nada saiu (abertura, 1º placar, fim do 1º, meio do 2º, intervalo com cartaz, meio do 3º, fim do 3º); a tarefa avulsa de relé (create_trigger) também pediu aprovação. Rodrigo avisado às 21h38 (mensagem e push); depois da aprovação dele saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32 nos três canais.",
@@ -2767,67 +2837,46 @@
   },
   "plano": [
     {
-      "canal": "x",
-      "hora": "08:30",
-      "formato": "manchete branca Notícia",
-      "gancho": "Embiid fora por pelo menos uma semana",
-      "fato": "reavaliado em uma semana, perde pelo menos 3 jogos incluindo o Natal (Kris Rhim ESPN, Chris Hine Inquirer)"
+      "canal": "instagram story",
+      "hora": "11:00",
+      "formato": "story azul",
+      "gancho": "Brown fez 25. Quem decide na quarta?",
+      "fato": "pergunta Maxey, Brown ou LeBron"
     },
     {
       "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "prejogo amarelo (Instagram carrossel com manchete, comparativo e palpite; TikTok carrossel comparativo azul, prejogo, manchete)",
-      "gancho": "Hoje tem 76ers: Hornets x 76ers",
-      "fato": "21h, League Pass, sem Embiid, 19-9 x 9-18"
+      "formato": "Raio-X: capa amarela (X e Instagram), azul (TikTok); X 4 imagens, Instagram 6, TikTok 4",
+      "gancho": "Raio-X: o jogo se perdeu no terceiro quarto",
+      "fato": "15 a 2 no fim do terceiro quarto, 10 erros seguidos; Maxey 12 dos 16 do quarto; rebotes 54 x 26"
     },
     {
-      "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story amarelo",
-      "gancho": "Sem Embiid, quem decide?",
-      "fato": "pergunta"
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "número azul (Instagram carrossel com pergunta amarela)",
+      "gancho": "38 pontos: a última vez contra o Rockets",
+      "fato": "Rockets 131 x 93 em 28/11, sem LeBron, Embiid e Brown (NBA.com, AP); quarta 21h30"
     },
     {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel lista + pergunta amarela",
-      "gancho": "O que observar: o rebote",
-      "fato": "Hornets 1º em rebote de ataque (33,3%), 76ers último (22,6%); 51,4 pontos sofridos no garrafão"
-    },
-    {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca Na Filadélfia",
-      "gancho": "Sem Embiid, quem joga de pivô?",
-      "fato": "Noah Levick (NBC Sports Philadelphia): pivô jogo a jogo, Barlow doente, Bona"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "Hornets x 76ers em números",
-      "fato": "pior ataque da NBA (103,8) e sétima defesa (108,9); 76ers 111,3 e 112,1"
+      "canal": "tiktok",
+      "hora": "18:00",
+      "formato": "carrossel número azul + pergunta amarela",
+      "gancho": "76ers x Rockets quarta: dá revanche?",
+      "fato": "derrota por 38 em 28/11"
     },
     {
       "canal": "x, instagram, tiktok",
-      "hora": "18:00",
-      "formato": "reel drumline (gancho azul no X e Instagram, amarelo no TikTok)",
-      "gancho": "Da última vez em Charlotte, deu virada",
-      "fato": "31/10: 83 x 77 depois de 3 quartos, 32 a 21 no último, 109 x 104"
-    },
-    {
-      "canal": "x",
-      "hora": "20:00",
-      "formato": "texto aquecimento",
-      "gancho": "Falta 1 hora: Hornets x 76ers",
-      "fato": "sem Embiid e Knueppel; palpite 112 x 106"
+      "hora": "19:30 (TikTok 21:30)",
+      "formato": "reel vitrine arena (gancho amarelo no X e Instagram, azul no TikTok)",
+      "gancho": "Adivinha quem é: só fã raiz acerta",
+      "fato": "Julius Erving: 11 temporadas, MVP 1981, campeão 1983 (NBA.com, duas páginas)"
     },
     {
       "canal": "instagram story",
-      "hora": "20:00",
-      "formato": "story numero azul",
-      "gancho": "24,5 pontos de Maxey",
-      "fato": "passa de 30 hoje?"
+      "hora": "20:30",
+      "formato": "story amarelo",
+      "gancho": "O maior do 76ers?",
+      "fato": "pergunta Dr. J, Iverson ou Embiid"
     }
   ],
   "fios": [
@@ -2982,6 +3031,14 @@
       "fonte": "Neil Paine (menos 28 até 15/12) e Stats Crew (3.115 x 3.140)",
       "ultimo_post": "20/12 (reel em todos os canais)",
       "proximo_marco": "voltar ao positivo"
+    },
+    {
+      "fio": "Sem Joel Embiid (lesão no tornozelo de 17/12)",
+      "valor": "0-1 (Hornets 107 x 96); cinco derrotas em seis jogos, 19-10",
+      "ate": "jogo de 21/12",
+      "fonte": "placar do registro; Yahoo Sports (Jason Owens)",
+      "ultimo_post": "22/12 (Raio-X)",
+      "proximo_marco": "volta do Embiid ou vitória sem ele"
     }
   ],
   "fila_pautas": [],
