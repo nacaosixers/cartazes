@@ -2758,7 +2758,7 @@
     }
   ],
   "rodadas": {
-    "manha": "2026-12-21 08:20 feito: dia de jogo (Hornets x 76ers 21h, sem Embiid): notícia Embiid fora por uma semana no X 8h30, pré-jogo, Na Filadélfia (pivô), comparativo, O que observar (rebote), reel da virada de 31/10, aquecimento 20h, 2 stories; TikTok carrossel de teste 12h (erro de fotos no Buffer desde 18/12) e reel 18h; números da semana na central; sem promoção (ontem teve); canais conectados.",
+    "manha": "2026-12-22 07:52 em andamento",
     "radar": "2026-12-21 17:58 feito: sem novidade (relatório de lesões igual ao da manhã: Embiid e Hukporti fora, Barlow provável, Rupert improvável; Knueppel fora no Hornets; escalação ainda não publicada); canais conectados.",
     "posjogo": "2026-12-21 23:32 feito pelo Claude na conversa (Hornets 107 x 96 76ers)",
     "aovivo": "2026-12-21: Hornets x 76ers pela conversa. De 21h09 a 22h54 o create_post do Buffer pediu aprovação no app a cada post e nada saiu (abertura, 1º placar, fim do 1º, meio do 2º, intervalo com cartaz, meio do 3º, fim do 3º); a tarefa avulsa de relé (create_trigger) também pediu aprovação. Rodrigo avisado às 21h38 (mensagem e push); depois da aprovação dele saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32 nos três canais.",
