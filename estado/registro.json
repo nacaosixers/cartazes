@@ -2829,7 +2829,7 @@
   ],
   "rodadas": {
     "manha": "2026-12-22 08:13 feito: dia seguinte a jogo, sem jogo (Rockets quarta 21h30). Raio-X do Hornets 12h nos três canais (TikTok carrossel: o placar de 21/12 saiu em fotos, o erro de fotos parece resolvido), número do dia (38 contra o Rockets) 16h e TikTok 18h, vitrine Adivinha quem é Julius Erving 19h30 e TikTok 21h30, 2 stories; promoção indicada; canais conectados; nenhuma notícia nova além da reação ao jogo.",
-    "radar": "2026-12-22 12:52 feito: sem novidade (nada novo na imprensa local desde a manhã; treino de terça sem notícia publicada); canais conectados.",
+    "radar": "2026-12-22 17:53 em andamento",
     "posjogo": "2026-12-21 23:32 feito pelo Claude na conversa (Hornets 107 x 96 76ers)",
     "aovivo": "2026-12-21: Hornets x 76ers pela conversa. De 21h09 a 22h54 o create_post do Buffer pediu aprovação no app a cada post e nada saiu (abertura, 1º placar, fim do 1º, meio do 2º, intervalo com cartaz, meio do 3º, fim do 3º); a tarefa avulsa de relé (create_trigger) também pediu aprovação. Rodrigo avisado às 21h38 (mensagem e push); depois da aprovação dele saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32 nos três canais.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
