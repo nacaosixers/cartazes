@@ -71,6 +71,12 @@
       "data_jogo": "2026-12-17",
       "publicado": "2026-12-17: X 23h31 (cartaz), Instagram feed em carrossel de 4 (placar, 31 de Maxey, campanha 19-9, pergunta) e story 23h31, TikTok em carrossel de 3 23h31, feitos pelo Claude na conversa",
       "obs": "Fim da sequência de quatro derrotas. Decidido no fim: 101 x 100 com 3:48, 105 x 102 com 1:30, 110 x 108 a 2 segundos, e LeBron fechou com 1 de 2 nos lances livres. 76ers: Maxey 31 (5 de 8 de três, 8 de 8 nos lances livres), Embiid 30 (terminou com 5 faltas), LeBron 21 (7 de 11), Edgecombe 16. Mavericks: Aldama 23, Flagg 19 pts, 13 reb, 13 ast e 10 perdas de bola (triplo-duplo), Gafford 18, Marshall 15; Kyrie Irving fora. Dallas teve 19 rebotes de ataque e 28 pontos de segunda chance, banco 54 x 7; o 76ers fez 24 pontos em bolas perdidas do Dallas contra 14. Técnicas de Brown e Caleb Martin. Comentários ao vivo no X: abertura 21h09, 21h16, 21h39, 21h55, intervalo com cartaz 22h13, 22h41, 22h54, 23h10, 23h16 e placar 23h31. Campanha 19-9; segunda (21/12) tem Hornets x 76ers, 21h."
+    },
+    {
+      "jogo": "Hornets 107 x 96 76ers",
+      "data_jogo": "2026-12-21",
+      "publicado": "2026-12-21: X 23h32 (cartaz), Instagram feed em carrossel de 4 (placar, 14 rebotes de ataque, campanha 19-10, pergunta) e story 23h32, TikTok em carrossel de 3 23h32, feitos pelo Claude na conversa",
+      "obs": "Sem Embiid (fora por uma semana) e Hukporti; Knueppel fora no Hornets. O Hornets venceu o 2º quarto (34 a 25) e o 3º (26 a 16) e abriu 16; o 76ers fez 11 a 0 no 4º quarto e encostou em 87 x 82, mas não passou. Hornets: Grayson Allen 22 (5 de 8 de três), Coby White 18, Naz Reid 17 e 16 rebotes, Miller 14; 14 rebotes de ataque e 18 pontos de segunda chance (76ers 6 e 11). 76ers: Brown 25, LeBron 21 e 9 assistências, Maxey 18 (5 de 15). Comentários ao vivo: de 21h09 a 22h54 todos os posts no X pediram aprovação no app e nenhum saiu; depois da aprovação do Rodrigo saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32. Campanha 19-10; quarta (23/12) tem 76ers x Rockets, 21h30."
     }
   ],
   "raiox": [
@@ -2754,8 +2760,8 @@
   "rodadas": {
     "manha": "2026-12-21 08:20 feito: dia de jogo (Hornets x 76ers 21h, sem Embiid): notícia Embiid fora por uma semana no X 8h30, pré-jogo, Na Filadélfia (pivô), comparativo, O que observar (rebote), reel da virada de 31/10, aquecimento 20h, 2 stories; TikTok carrossel de teste 12h (erro de fotos no Buffer desde 18/12) e reel 18h; números da semana na central; sem promoção (ontem teve); canais conectados.",
     "radar": "2026-12-21 17:58 feito: sem novidade (relatório de lesões igual ao da manhã: Embiid e Hukporti fora, Barlow provável, Rupert improvável; Knueppel fora no Hornets; escalação ainda não publicada); canais conectados.",
-    "posjogo": "2026-12-21 23:27 em andamento (Hornets x 76ers)",
-    "aovivo": "2026-12-17: 76ers x Mavericks completo pela conversa: 9 comentários ao vivo no X (21h09 a 23h16, com cartaz no intervalo) e placar 23h31 no X, Instagram (carrossel e story) e TikTok.",
+    "posjogo": "2026-12-21 23:32 feito pelo Claude na conversa (Hornets 107 x 96 76ers)",
+    "aovivo": "2026-12-21: Hornets x 76ers pela conversa. De 21h09 a 22h54 o create_post do Buffer pediu aprovação no app a cada post e nada saiu (abertura, 1º placar, fim do 1º, meio do 2º, intervalo com cartaz, meio do 3º, fim do 3º); a tarefa avulsa de relé (create_trigger) também pediu aprovação. Rodrigo avisado às 21h38 (mensagem e push); depois da aprovação dele saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32 nos três canais.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou"
   },
