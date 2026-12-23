@@ -885,6 +885,24 @@
       "titulo": "Adam Aaronson (PhillyVoice): rebote piora; Bona titular, Barlow e Walker cedo; LeBron 4 de 4 de três no começo",
       "data": "2026-12-22",
       "status": "usado no Raio-X (lista)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-lebron-james-joel-embiid-sixers-vs-rockets/776180/",
+      "titulo": "Noah Levick (NBC Sports Philadelphia): LeBron fora contra o Rockets (lombar, ciática), Embiid fora; 23 de 29 jogos",
+      "data": "2026-12-23",
+      "status": "usado no pré-jogo e no aquecimento"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/76ers-lebron-james-joel-embiid-sciatica-houston-rockets-20261222.html",
+      "titulo": "Chris Hine (Inquirer): LeBron fora, 7º jogo perdido; tema Nike e liga juvenil (descartado, fora do time)",
+      "data": "2026-12-23",
+      "status": "fonte"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/76ers-jaylen-brown-tyrese-maxey-charlotte-hornets-rebounding-20261222.html",
+      "titulo": "Chris Hine (Inquirer): rebote de defesa de 4º para 17º",
+      "data": "2026-12-23",
+      "status": "agendado (Na Filadélfia X 15h30, carrossel Instagram e TikTok 12h)"
     }
   ],
   "curiosidades": [
@@ -1031,6 +1049,10 @@
     {
       "tema": "Número do dia: 38 pontos na última vez contra o Rockets",
       "data": "2026-12-22"
+    },
+    {
+      "tema": "2001: 25 anos: 4 prêmios da NBA em 2000-01 (MVP, Defensor, Sexto Homem, Técnico)",
+      "data": "2026-12-23"
     }
   ],
   "reels": [
@@ -1181,6 +1203,10 @@
     {
       "tema": "Vitrine: Adivinha quem é, Julius Erving (MVP 1981, título 1983)",
       "data": "2026-12-22"
+    },
+    {
+      "tema": "Sem LeBron e Embiid? Já deu certo (119 x 103 Nuggets, 2/12)",
+      "data": "2026-12-23"
     }
   ],
   "prejogos": [
@@ -1241,6 +1267,11 @@
     {
       "jogo": "Hornets x 76ers",
       "data": "2026-12-21",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "76ers x Rockets",
+      "data": "2026-12-23",
       "publicado": "X, Instagram e TikTok 12h"
     }
   ],
@@ -1654,6 +1685,16 @@
       "formato": "Adivinha quem é",
       "tema": "Vitrine: Julius Erving",
       "data": "2026-12-22"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo 76ers x Rockets (prejogo, comparativo, rebote)",
+      "data": "2026-12-23"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Sem LeBron e Embiid? Já deu certo",
+      "data": "2026-12-23"
     }
   ],
   "agendas": [
@@ -1878,6 +1919,11 @@
       "estilo": "arena",
       "video": "reel-drj-amarelo.mp4 e reel-drj-azul.mp4",
       "data": "2026-12-22"
+    },
+    {
+      "estilo": "trap",
+      "video": "reel-sem2-amarelo.mp4 e reel-sem2-azul.mp4",
+      "data": "2026-12-23"
     }
   ],
   "fatos": [
@@ -2825,6 +2871,36 @@
       "fato": "Stories: quem decide na quarta (Brown 25); o maior do 76ers",
       "canal": "instagram story",
       "data": "2026-12-22"
+    },
+    {
+      "fato": "Pré-jogo 76ers x Rockets 21h30 League Pass, sem LeBron (costas) e Embiid; 19-10 x 21-8",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-23"
+    },
+    {
+      "fato": "2001: 25 anos: 4 prêmios em 2000-01 (Iverson MVP, Mutombo defensor, McKie sexto homem, Larry Brown técnico)",
+      "canal": "x, instagram",
+      "data": "2026-12-23"
+    },
+    {
+      "fato": "Na Filadélfia: rebote de defesa caiu de 4º (71,4%) para 17º (67,5%) (Chris Hine, Inquirer)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-23"
+    },
+    {
+      "fato": "Comparativo: Rockets 118 pontos e 109,4 sofridos; 76ers 110,7 e 112; 11-5 em casa x 7-6 fora",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-23"
+    },
+    {
+      "fato": "Reel: sem LeBron e Embiid já venceu, 119 x 103 Nuggets em 2/12, Maxey e Edgecombe 26",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-23"
+    },
+    {
+      "fato": "Stories: sem LeBron e Embiid quem decide; quem pega o rebote",
+      "canal": "instagram story",
+      "data": "2026-12-23"
     }
   ],
   "rodadas": {
@@ -2837,46 +2913,67 @@
   },
   "plano": [
     {
-      "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "story azul",
-      "gancho": "Brown fez 25. Quem decide na quarta?",
-      "fato": "pergunta Maxey, Brown ou LeBron"
-    },
-    {
       "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "Raio-X: capa amarela (X e Instagram), azul (TikTok); X 4 imagens, Instagram 6, TikTok 4",
-      "gancho": "Raio-X: o jogo se perdeu no terceiro quarto",
-      "fato": "15 a 2 no fim do terceiro quarto, 10 erros seguidos; Maxey 12 dos 16 do quarto; rebotes 54 x 26"
+      "formato": "pré-jogo: X cartaz amarelo; Instagram carrossel (comparativo, prejogo, Na Filadélfia, palpite); TikTok carrossel (prejogo, comparativo, manchete)",
+      "gancho": "Hoje tem 76ers: 76ers x Rockets, 21h30",
+      "fato": "sem LeBron (costas, ciática) e Embiid (tornozelo), NBC Sports Philadelphia; 19-10 x 21-8"
     },
     {
-      "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "número azul (Instagram carrossel com pergunta amarela)",
-      "gancho": "38 pontos: a última vez contra o Rockets",
-      "fato": "Rockets 131 x 93 em 28/11, sem LeBron, Embiid e Brown (NBA.com, AP); quarta 21h30"
+      "canal": "instagram story",
+      "hora": "13:30",
+      "formato": "story azul",
+      "gancho": "Sem LeBron e Embiid, quem decide?",
+      "fato": "pergunta Maxey, Brown ou Edgecombe"
     },
     {
-      "canal": "tiktok",
-      "hora": "18:00",
-      "formato": "carrossel número azul + pergunta amarela",
-      "gancho": "76ers x Rockets quarta: dá revanche?",
-      "fato": "derrota por 38 em 28/11"
+      "canal": "x",
+      "hora": "14:00",
+      "formato": "número azul",
+      "gancho": "Em 2000-01, o 76ers levou 4 prêmios da NBA",
+      "fato": "MVP Iverson, Defensor Mutombo, Sexto Homem McKie, Técnico Larry Brown (NBA.com, Wikipedia)"
+    },
+    {
+      "canal": "instagram",
+      "hora": "15:00",
+      "formato": "carrossel 2001 (número azul + pergunta amarela)",
+      "gancho": "4 prêmios numa temporada só",
+      "fato": "idem"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca (Na Filadélfia)",
+      "gancho": "O 76ers perdeu o rebote de defesa",
+      "fato": "Chris Hine, Inquirer: 4º (71,4%) em 14/11, 17º (67,5%) agora"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo branco",
+      "gancho": "76ers x Rockets em números",
+      "fato": "118 x 110,7 pontos, 109,4 x 112 sofridos, 76ers 11-5 em casa, Rockets 7-6 fora (ESPN)"
     },
     {
       "canal": "x, instagram, tiktok",
-      "hora": "19:30 (TikTok 21:30)",
-      "formato": "reel vitrine arena (gancho amarelo no X e Instagram, azul no TikTok)",
-      "gancho": "Adivinha quem é: só fã raiz acerta",
-      "fato": "Julius Erving: 11 temporadas, MVP 1981, campeão 1983 (NBA.com, duas páginas)"
+      "hora": "18:00",
+      "formato": "reel trap (gancho amarelo X e Instagram, azul TikTok)",
+      "gancho": "Sem LeBron e Embiid? Já deu certo",
+      "fato": "2/12: 76ers 119 x 103 Nuggets sem LeBron, Embiid e Brown; Maxey e Edgecombe 26 (Inquirer, theScore, TSN)"
+    },
+    {
+      "canal": "x",
+      "hora": "20:30",
+      "formato": "aquecimento (texto)",
+      "gancho": "Falta 1 hora",
+      "fato": "5 derrotas em 6; Jabari Smith Jr. fora; palpite Rockets por 6"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
-      "formato": "story amarelo",
-      "gancho": "O maior do 76ers?",
-      "fato": "pergunta Dr. J, Iverson ou Embiid"
+      "formato": "story branco",
+      "gancho": "Quem pega o rebote?",
+      "fato": "pergunta Bona, Barlow ou Edgecombe"
     }
   ],
   "fios": [
@@ -3038,7 +3135,8 @@
       "ate": "jogo de 21/12",
       "fonte": "placar do registro; Yahoo Sports (Jason Owens)",
       "ultimo_post": "22/12 (Raio-X)",
-      "proximo_marco": "volta do Embiid ou vitória sem ele"
+      "proximo_marco": "volta do Embiid ou vitória sem ele",
+      "obs": "23/12 contra o Rockets também sem LeBron (costas)"
     }
   ],
   "fila_pautas": [],
