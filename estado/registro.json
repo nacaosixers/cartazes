@@ -2905,7 +2905,7 @@
   ],
   "rodadas": {
     "manha": "2026-12-23 08:08 feito: dia de jogo (76ers x Rockets 21h30, sem LeBron e Embiid). Pré-jogo 12h nos três canais, story 13h30, 2001: 25 anos (4 prêmios de 2000-01) X 14h e Instagram 15h, Na Filadélfia (rebote de defesa, Hine) X 15h30, comparativo X 16h30, reel sem LeBron e Embiid já deu certo 18h nos três canais, aquecimento X 20h30, story 20h30; sem promoção (pedido de ontem); canais conectados; ao vivo e placar ficam com a sessão do jogo.",
-    "radar": "2026-12-23 12:52 em andamento",
+    "radar": "2026-12-23 12:58 feito: sem novidade (nada novo na imprensa local desde a manhã; relatório de lesões igual: LeBron e Embiid fora contra o Rockets, 21h30); canais conectados.",
     "posjogo": "2026-12-21 23:32 feito pelo Claude na conversa (Hornets 107 x 96 76ers)",
     "aovivo": "2026-12-21: Hornets x 76ers pela conversa. De 21h09 a 22h54 o create_post do Buffer pediu aprovação no app a cada post e nada saiu (abertura, 1º placar, fim do 1º, meio do 2º, intervalo com cartaz, meio do 3º, fim do 3º); a tarefa avulsa de relé (create_trigger) também pediu aprovação. Rodrigo avisado às 21h38 (mensagem e push); depois da aprovação dele saíram 23h14 (11 a 0), 23h16 (reta) e o placar 23h32 nos três canais.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
