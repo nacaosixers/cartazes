@@ -157,6 +157,12 @@
       "data_jogo": "2026-12-21",
       "carrossel": "2026-12-22 12h (X 4 imagens, Instagram 6)",
       "tiktok": "2026-12-22 12h (carrossel)"
+    },
+    {
+      "jogo": "76ers 97 x 124 Rockets",
+      "data_jogo": "2026-12-23",
+      "carrossel": "2026-12-24 12h (X 4 imagens, Instagram 5)",
+      "tiktok": "2026-12-24 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -913,22 +919,6 @@
   ],
   "curiosidades": [
     {
-      "tema": "2001: Iverson 44 no jogo 7 da final do Leste contra o Bucks",
-      "data": "2026-11-21"
-    },
-    {
-      "tema": "Número do dia: LeBron 24 temporadas",
-      "data": "2026-11-22"
-    },
-    {
-      "tema": "Você sabia? 46-4 do 76ers de 1966-67",
-      "data": "2026-11-22"
-    },
-    {
-      "tema": "História: final de 1977 contra o Portland (2 a 0 e 4 derrotas seguidas)",
-      "data": "2026-11-23"
-    },
-    {
       "tema": "Número do dia: 6 viradas de 10+ em 14 vitórias",
       "data": "2026-11-24"
     },
@@ -1059,29 +1049,17 @@
     {
       "tema": "2001: 25 anos: 4 prêmios da NBA em 2000-01 (MVP, Defensor, Sexto Homem, Técnico)",
       "data": "2026-12-23"
+    },
+    {
+      "tema": "Natal de 2001: Lakers 88 x 82 76ers, Iverson 31",
+      "data": "2026-12-24"
+    },
+    {
+      "tema": "Número do dia: LeBron 525 pontos no Natal",
+      "data": "2026-12-24"
     }
   ],
   "reels": [
-    {
-      "tema": "História 76ers x Bucks: 2001, Iverson 44 no jogo 7 (108 x 91)",
-      "data": "2026-11-21"
-    },
-    {
-      "tema": "Raio-X Bucks (TikTok): Herro 50, 38 no terceiro quarto",
-      "data": "2026-11-22"
-    },
-    {
-      "tema": "Na Filadélfia: 14-3 e o 76ers saiu cobrando (Nurse e Maxey)",
-      "data": "2026-11-22"
-    },
-    {
-      "tema": "Você sabia? 46-4 em 1966-67",
-      "data": "2026-11-22"
-    },
-    {
-      "tema": "História 76ers x Trail Blazers: final de 1977, 2 a 0 e Portland 4-2, Walton MVP",
-      "data": "2026-11-23"
-    },
     {
       "tema": "Vitrine: Adivinha quem é, Charles Barkley (7.079 rebotes)",
       "data": "2026-11-24"
@@ -1213,6 +1191,10 @@
     {
       "tema": "Sem LeBron e Embiid? Já deu certo (119 x 103 Nuggets, 2/12)",
       "data": "2026-12-23"
+    },
+    {
+      "tema": "Lembra de 2001? 76ers x Lakers no Natal (Iverson 31, Lakers 88 x 82)",
+      "data": "2026-12-24"
     }
   ],
   "prejogos": [
@@ -1292,41 +1274,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo 76ers x Bucks: prejogo, comparativo, relatório",
-      "data": "2026-11-21"
-    },
-    {
-      "formato": "História do confronto",
-      "tema": "2001: Iverson 44 no jogo 7 contra o Bucks",
-      "data": "2026-11-21"
-    },
-    {
-      "formato": "Reel",
-      "tema": "Raio-X Bucks: Herro 50, 38 no terceiro quarto, pergunta quem decidiu",
-      "data": "2026-11-22"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "LeBron 24 temporadas, 21 pontos aos 41",
-      "data": "2026-11-22"
-    },
-    {
-      "formato": "Você sabia?",
-      "tema": "1966-67: 46-4, 68-13 e o fim dos 8 títulos do Celtics",
-      "data": "2026-11-22"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo 76ers x Blazers: capa, comparativo, prejogo, Brown provável, palpite",
-      "data": "2026-11-23"
-    },
-    {
-      "formato": "História do confronto",
-      "tema": "1977: 2 a 0 e o título escapou",
-      "data": "2026-11-23"
-    },
     {
       "formato": "Carrossel",
       "tema": "Raio-X Blazers: 59 a 42, LeBron 23, defesa 122,6",
@@ -1701,6 +1648,21 @@
       "formato": "Reel",
       "tema": "Sem LeBron e Embiid? Já deu certo",
       "data": "2026-12-23"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X 76ers 97 x 124 Rockets (3 números)",
+      "data": "2026-12-24"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "LeBron 525 pontos no Natal",
+      "data": "2026-12-24"
+    },
+    {
+      "formato": "Você sabia?",
+      "tema": "Natal de 2001 contra o Lakers",
+      "data": "2026-12-24"
     }
   ],
   "agendas": [
@@ -1726,36 +1688,6 @@
     }
   ],
   "trilhas": [
-    {
-      "estilo": "drumline",
-      "video": "reel-historia-bucks.mp4",
-      "data": "2026-11-21"
-    },
-    {
-      "estilo": "arena",
-      "video": "tiktok-posjogo-bucks.mp4",
-      "data": "2026-11-21"
-    },
-    {
-      "estilo": "trap",
-      "video": "tiktok-raiox-bucks.mp4",
-      "data": "2026-11-22"
-    },
-    {
-      "estilo": "house",
-      "video": "reel-nurse-cobra.mp4",
-      "data": "2026-11-22"
-    },
-    {
-      "estilo": "lofi",
-      "video": "reel-vocesabia-1967.mp4",
-      "data": "2026-11-22"
-    },
-    {
-      "estilo": "arena",
-      "video": "reel-historia-blazers.mp4",
-      "data": "2026-11-23"
-    },
     {
       "estilo": "pop",
       "video": "reel-vitrine-barkley.mp4",
@@ -1930,84 +1862,14 @@
       "estilo": "trap",
       "video": "reel-sem2-amarelo.mp4 e reel-sem2-azul.mp4",
       "data": "2026-12-23"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-natal2001.mp4",
+      "data": "2026-12-24"
     }
   ],
   "fatos": [
-    {
-      "fato": "Relatório 76ers x Bucks (20/11): Maxey dúvida (pé direito), Brown e Wade fora, Barlow provável (pode estrear), Bona fora (PhillyVoice, Heavy)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-21"
-    },
-    {
-      "fato": "Barlow pode estrear: perdeu os 16 primeiros jogos (costas); Nurse: deve jogar mais de pivô (PhillyVoice)",
-      "canal": "x",
-      "data": "2026-11-21"
-    },
-    {
-      "fato": "Comparativo 76ers x Bucks: 13-3 x 1-15; 114,5/111,6 x 108,1/121,1; Bucks 15 bolas de três por jogo (Fox Sports)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-21"
-    },
-    {
-      "fato": "Último duelo 24/10: 76ers 127 x 116 Bucks, Embiid 28/11/10 (10º triplo-duplo na carreira), Brown 27, Maxey 26 (NBC Philadelphia)",
-      "canal": "instagram",
-      "data": "2026-11-21"
-    },
-    {
-      "fato": "2001, final do Leste, jogo 7 (3/6/2001): 76ers 108 x 91 Bucks, Iverson 44 (17 de 33), Mutombo 23 e 19 (NBA.com, UPI, KYW)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-21"
-    },
-    {
-      "fato": "Agenda 23 a 28/11: Blazers 21h, Heat 19h, Pacers x 76ers 21h30, Rockets x 76ers 22h30 (ESPN)",
-      "canal": "x, instagram",
-      "data": "2026-11-22"
-    },
-    {
-      "fato": "Raio-X Bucks: 38 no terceiro quarto (60-59 para 98-92), 30 de Simons 18 e Barlow 12, 37 do Bucks no último quarto; vencia por 10 a 2 min do fim; 12-0 no clutch (ESPN Kris Rhim, SB Nation, B/R)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-22"
-    },
-    {
-      "fato": "LeBron 24 temporadas, primeiro da história; 41 anos; 21/6/6/3 contra o Bucks (NBA.com, Reuters, B/R)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-22"
-    },
-    {
-      "fato": "Nurse 'temos que fechar um pouco melhor', LeBron 'queríamos fechar muito melhor', Maxey 'temos que jogar 48 minutos' (ESPN, Kris Rhim)",
-      "canal": "x, instagram",
-      "data": "2026-11-22"
-    },
-    {
-      "fato": "1966-67: começo 46-4, 68-13, campeão (4-1 no Celtics octacampeão, 4-2 no Warriors), Chamberlain MVP (NBA.com, Inquirer)",
-      "canal": "tiktok, instagram story",
-      "data": "2026-11-22"
-    },
-    {
-      "fato": "Pré-jogo Blazers: 76ers 14-3, 5 seguidas; Blazers 10-6 (Yahoo/Heavy, Sports Mole, Rip City Radio)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-23"
-    },
-    {
-      "fato": "Relatório: Brown, Wade e Bona prováveis; Morant fora no Blazers (PhillyVoice, Adam Aaronson)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-23"
-    },
-    {
-      "fato": "Comparativo Blazers: 115,5/112,6 x 116,1/110,3; três por jogo 12,1 x 15,4 (Rip City Radio)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-23"
-    },
-    {
-      "fato": "Simons: 7 temporadas no Portland, troca de 2025 com o Boston por Jrue Holiday (Sports Mole, NBA.com, CBS)",
-      "canal": "instagram",
-      "data": "2026-11-23"
-    },
-    {
-      "fato": "Final de 1977: 76ers 2-0, Portland ganhou 4 seguidas, 4-2, Walton MVP (Basketball-Reference, NBA.com, Inquirer)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-23"
-    },
     {
       "fato": "Raio-X Blazers: 69 x 69 no intervalo, 59 a 42 no segundo tempo; LeBron 23 (máximo pelo 76ers), 4 de 5 de três (AP, NBC)",
       "canal": "x, instagram, tiktok",
@@ -2907,10 +2769,30 @@
       "fato": "Stories: sem LeBron e Embiid quem decide; quem pega o rebote",
       "canal": "instagram story",
       "data": "2026-12-23"
+    },
+    {
+      "fato": "Raio-X 76ers 97 x 124 Rockets: rebotes 49 x 33, trio Brown-Maxey-Edgecombe 15 de 49, lances livres 31 x 21 (Yahoo Sports, Wire Report)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-24"
+    },
+    {
+      "fato": "Número do dia: LeBron 525 pontos no Natal, recorde, 20 jogos e 11 vitórias; jogo 21 contra o Lakers (NBA.com, Stacker)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-24"
+    },
+    {
+      "fato": "Natal de 2001: Lakers 88 x 82 76ers, Iverson 31, Kobe decidiu (NBA.com, FanDuel, 97.3 ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-24"
+    },
+    {
+      "fato": "Stories: o que mais preocupa (rebote, pontaria, defesa); seu Natal tem NBA",
+      "canal": "instagram story",
+      "data": "2026-12-24"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-24 07:52 em andamento",
+    "manha": "2026-12-24 08:08 feito: dia seguinte a jogo, sem jogo hoje (Lakers x 76ers no Natal, sexta 19h). Story 11h; Raio-X 12h nos três canais; 525 de LeBron no Natal X e Instagram 16h, TikTok 18h; reel Natal de 2001 X e Instagram 19h30, TikTok 21h30; story 20h30; item de promoção na central; canais conectados.",
     "radar": "2026-12-23 17:58 feito: sem novidade (imprensa sem nada novo desde as 12h58; relatório de lesões igual: LeBron, Embiid e Hukporti fora; Rockets: Jabari Smith Jr. fora, Eason e Smart em dúvida; sem escalação oficial; cola mantida); canais conectados.",
     "posjogo": "2026-12-24 00:11 feito pelo Claude na conversa (76ers 97 x 124 Rockets)",
     "aovivo": "2026-12-23: 76ers x Rockets completo pela conversa: 7 comentários ao vivo no X (21h39 a 23h40, com cartaz no intervalo; reta sem post, jogo resolvido) e placar 0h11 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2919,67 +2801,53 @@
   },
   "plano": [
     {
+      "canal": "instagram story",
+      "hora": "11:00",
+      "formato": "story branco",
+      "gancho": "O que mais preocupa?",
+      "fato": "pergunta rebote, pontaria ou defesa"
+    },
+    {
       "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "pré-jogo: X cartaz amarelo; Instagram carrossel (comparativo, prejogo, Na Filadélfia, palpite); TikTok carrossel (prejogo, comparativo, manchete)",
-      "gancho": "Hoje tem 76ers: 76ers x Rockets, 21h30",
-      "fato": "sem LeBron (costas, ciática) e Embiid (tornozelo), NBC Sports Philadelphia; 19-10 x 21-8"
+      "formato": "carrossel Raio-X (capa azul X e Instagram, amarela TikTok)",
+      "gancho": "Raio-X de 76ers 97 x 124 Rockets",
+      "fato": "rebotes 49 x 33; Brown, Maxey e Edgecombe 15 de 49; Rockets 31 lances livres x 21 (Yahoo Sports, Wire Report)"
     },
     {
-      "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story azul",
-      "gancho": "Sem LeBron e Embiid, quem decide?",
-      "fato": "pergunta Maxey, Brown ou Edgecombe"
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "número azul (Instagram com pergunta amarela)",
+      "gancho": "525 pontos: LeBron é o maior cestinha da NBA no Natal",
+      "fato": "20 jogos, 11 vitórias, Kobe 395 (NBA.com, Stacker)"
     },
     {
-      "canal": "x",
-      "hora": "14:00",
-      "formato": "número azul",
-      "gancho": "Em 2000-01, o 76ers levou 4 prêmios da NBA",
-      "fato": "MVP Iverson, Defensor Mutombo, Sexto Homem McKie, Técnico Larry Brown (NBA.com, Wikipedia)"
-    },
-    {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel 2001 (número azul + pergunta amarela)",
-      "gancho": "4 prêmios numa temporada só",
+      "canal": "tiktok",
+      "hora": "18:00",
+      "formato": "carrossel (número azul + pergunta)",
+      "gancho": "LeBron é o maior cestinha da NBA no Natal",
       "fato": "idem"
     },
     {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca (Na Filadélfia)",
-      "gancho": "O 76ers perdeu o rebote de defesa",
-      "fato": "Chris Hine, Inquirer: 4º (71,4%) em 14/11, 17º (67,5%) agora"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "76ers x Rockets em números",
-      "fato": "118 x 110,7 pontos, 109,4 x 112 sofridos, 76ers 11-5 em casa, Rockets 7-6 fora (ESPN)"
-    },
-    {
-      "canal": "x, instagram, tiktok",
-      "hora": "18:00",
-      "formato": "reel trap (gancho amarelo X e Instagram, azul TikTok)",
-      "gancho": "Sem LeBron e Embiid? Já deu certo",
-      "fato": "2/12: 76ers 119 x 103 Nuggets sem LeBron, Embiid e Brown; Maxey e Edgecombe 26 (Inquirer, theScore, TSN)"
-    },
-    {
-      "canal": "x",
-      "hora": "20:30",
-      "formato": "aquecimento (texto)",
-      "gancho": "Falta 1 hora",
-      "fato": "5 derrotas em 6; Jabari Smith Jr. fora; palpite Rockets por 6"
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel drumline (gancho amarelo)",
+      "gancho": "Lembra de 2001?",
+      "fato": "25/12/2001 Lakers 88 x 82 76ers, Iverson 31, Kobe 4 de 5 no último quarto (NBA.com, Curtis Harris; FanDuel e 97.3 ESPN)"
     },
     {
       "canal": "instagram story",
       "hora": "20:30",
-      "formato": "story branco",
-      "gancho": "Quem pega o rebote?",
-      "fato": "pergunta Bona, Barlow ou Edgecombe"
+      "formato": "story azul",
+      "gancho": "Seu Natal tem NBA?",
+      "fato": "pergunta leve de véspera de Natal"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "Você sabia? (mesmo reel)",
+      "gancho": "Lembra de 2001?",
+      "fato": "idem"
     }
   ],
   "fios": [
@@ -3137,12 +3005,20 @@
     },
     {
       "fio": "Sem Joel Embiid (lesão no tornozelo de 17/12)",
-      "valor": "0-1 (Hornets 107 x 96); cinco derrotas em seis jogos, 19-10",
-      "ate": "jogo de 21/12",
-      "fonte": "placar do registro; Yahoo Sports (Jason Owens)",
-      "ultimo_post": "22/12 (Raio-X)",
+      "valor": "0-2 (Hornets 107 x 96, Rockets 124 x 97); 19-11, seis derrotas em sete jogos",
+      "ate": "jogo de 23/12",
+      "fonte": "placares do registro; box score (Yahoo Sports)",
+      "ultimo_post": "24/12 (Raio-X)",
       "proximo_marco": "volta do Embiid ou vitória sem ele",
       "obs": "23/12 contra o Rockets também sem LeBron (costas)"
+    },
+    {
+      "fio": "Rebotes nos jogos sem Embiid",
+      "valor": "perdeu a briga por 54 x 26 (Hornets) e 49 x 33 (Rockets)",
+      "ate": "jogo de 23/12",
+      "fonte": "box score (Yahoo Sports, Wire Report) e Raio-X de 22/12",
+      "ultimo_post": "24/12 (Raio-X)",
+      "proximo_marco": "ganhar o rebote de novo"
     }
   ],
   "fila_pautas": [],
