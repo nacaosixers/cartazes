@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 24/12, às 13h00",
+ "atualizado": "quinta, 24/12, às 18h00",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: radar, 17h51."
  },
  "campanha": "19 vitórias e 11 derrotas, seis derrotas nos últimos sete jogos; sexta tem Lakers x 76ers no Natal",
  "hoje": {
@@ -42,6 +42,17 @@ window.CENTRAL = {
     "ig": "Carrossel: capa amarela, Carlisle, Nurse e a pergunta (Maxey, Edgecombe ou Brown). Legenda com o passe no peito de Maxey em 15/11.",
     "obs": "Pauta do radar: Gina Mizell, Inquirer, 24/12. Relatório de lesões do Natal ainda sem novidade.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/pas1-capa.png",
+    "linkTexto": "Ver o cartaz"
+   },
+   {
+    "tipo": "Direto: Maxey, só nós saímos desse buraco",
+    "status": "agendado",
+    "quando": "18h15 no X (2 imagens)",
+    "img": "img/hoje/2412-maxey-direto.png",
+    "arquivo": "maxey-direto.png",
+    "x": "Tyrese Maxey depois da sexta derrota em sete jogos: \"Só nós podemos nos tirar desse buraco.\" À ESPN (Kris Rhim), disse que não lembra de o time apanhar assim, de novo e de novo, e que precisa jogar melhor. Em dezembro, acerta 20% de três. Ele reage no Natal?",
+    "obs": "Pauta do radar das 17h51: Kris Rhim, ESPN, 24/12 (6 derrotas em 7; Maxey 20% de três em dezembro). Instagram sem espaço hoje (feed com 4 e 2 stories). Relatório de lesões do Natal ainda não saiu.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/maxey-direto.png",
     "linkTexto": "Ver o cartaz"
    },
    {

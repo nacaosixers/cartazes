@@ -921,6 +921,12 @@
       "titulo": "Gina Mizell (Inquirer, 24/12): o passe de LeBron; Carlisle \"máquina ambulante de IA do basquete\", Nurse, Maxey e o passe no peito; 6,5 assistências",
       "data": "2026-12-24",
       "status": "agendado (X 13h15, carrossel Instagram 14h)"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
+      "titulo": "Kris Rhim (ESPN, 24/12): Maxey 'só nós podemos sair do buraco', 6 derrotas em 7, 20% de três em dezembro, Nurse 'precisamos achar uma faísca'",
+      "data": "2026-12-24",
+      "status": "agendado (radar 17h51, X 18h15)"
     }
   ],
   "curiosidades": [
@@ -2800,11 +2806,16 @@
       "fato": "passe de LeBron: Carlisle máquina de IA do basquete, Nurse, 6,5 assistências (Inquirer)",
       "canal": "x, instagram",
       "data": "2026-12-24"
+    },
+    {
+      "fato": "Maxey: só nós podemos nos tirar desse buraco; 6 derrotas em 7 (18-5 para 19-11); 20% de três em dezembro (ESPN, Kris Rhim)",
+      "canal": "x",
+      "data": "2026-12-24"
     }
   ],
   "rodadas": {
     "manha": "2026-12-24 08:08 feito: dia seguinte a jogo, sem jogo hoje (Lakers x 76ers no Natal, sexta 19h). Story 11h; Raio-X 12h nos três canais; 525 de LeBron no Natal X e Instagram 16h, TikTok 18h; reel Natal de 2001 X e Instagram 19h30, TikTok 21h30; story 20h30; item de promoção na central; canais conectados.",
-    "radar": "2026-12-24 17:52 em andamento",
+    "radar": "2026-12-24 18:00 feito: 1 pauta (Maxey à ESPN, Kris Rhim) no X 18h15; Instagram sem espaço (feed com 4 e 2 stories); relatório de lesões do Natal ainda não saiu (LeBron sem status, Embiid fora); sem jogo hoje, cola do Natal sem mudança; canais conectados.",
     "posjogo": "2026-12-24 00:11 feito pelo Claude na conversa (76ers 97 x 124 Rockets)",
     "aovivo": "2026-12-23: 76ers x Rockets completo pela conversa: 7 comentários ao vivo no X (21h39 a 23h40, com cartaz no intervalo; reta sem post, jogo resolvido) e placar 0h11 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2866,6 +2877,13 @@
       "formato": "Na Filadélfia: capa amarela + direto Carlisle (X); carrossel de 4 com Nurse e pergunta azul (Instagram)",
       "gancho": "LeBron lê o jogo antes de todos",
       "fato": "Gina Mizell, Inquirer: Carlisle, Nurse, Maxey; 6,5 assistências"
+    },
+    {
+      "canal": "x",
+      "hora": "18:15",
+      "formato": "direto branco + número branco",
+      "gancho": "Tyrese Maxey depois da sexta derrota em sete jogos",
+      "fato": "citação de Maxey à ESPN; 6 de 7; 20% de três em dezembro"
     }
   ],
   "fios": [
