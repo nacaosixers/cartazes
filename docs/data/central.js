@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 24/12, às 8h15",
+ "atualizado": "quinta, 24/12, às 13h00",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "19 vitórias e 11 derrotas, seis derrotas nos últimos sete jogos; sexta tem Lakers x 76ers no Natal",
  "hoje": {
@@ -31,6 +31,18 @@ window.CENTRAL = {
     "obs": "Rebotes 49 x 33; Brown 6 de 17, Maxey 6 de 18, Edgecombe 3 de 14 (15 de 49); lances livres tentados 31 x 21. Box score no Yahoo Sports e no Wire Report.",
     "link": "https://sports.yahoo.com/nba/articles/rockets-show-off-best-selves-071045169.html",
     "linkTexto": "Ver o box score"
+   },
+   {
+    "tipo": "Na Filadélfia: o passe de LeBron",
+    "status": "agendado",
+    "quando": "13h15 no X (2 imagens) e 14h no Instagram (carrossel de 4)",
+    "img": "img/hoje/2412-pas1-capa.png",
+    "arquivo": "pas1-capa.png",
+    "x": "LeBron James lê o jogo antes de todo mundo. Rick Carlisle, técnico do Pacers, ao Inquirer (Gina Mizell): \"uma máquina ambulante de inteligência artificial do basquete\". Aos quase 42 anos, 6,5 assistências por jogo. Qual passe dele você não esquece?",
+    "ig": "Carrossel: capa amarela, Carlisle, Nurse e a pergunta (Maxey, Edgecombe ou Brown). Legenda com o passe no peito de Maxey em 15/11.",
+    "obs": "Pauta do radar: Gina Mizell, Inquirer, 24/12. Relatório de lesões do Natal ainda sem novidade.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/pas1-capa.png",
+    "linkTexto": "Ver o cartaz"
    },
    {
     "tipo": "Número do dia: 525 pontos de LeBron no Natal",

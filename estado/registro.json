@@ -915,6 +915,12 @@
       "titulo": "Chris Hine (Inquirer): rebote de defesa de 4º para 17º",
       "data": "2026-12-23",
       "status": "agendado (Na Filadélfia X 15h30, carrossel Instagram e TikTok 12h)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-lebron-james-christmas-day-lakers-assists-record-20261224.html",
+      "titulo": "Gina Mizell (Inquirer, 24/12): o passe de LeBron; Carlisle \"máquina ambulante de IA do basquete\", Nurse, Maxey e o passe no peito; 6,5 assistências",
+      "data": "2026-12-24",
+      "status": "agendado (X 13h15, carrossel Instagram 14h)"
     }
   ],
   "curiosidades": [
@@ -2789,11 +2795,16 @@
       "fato": "Stories: o que mais preocupa (rebote, pontaria, defesa); seu Natal tem NBA",
       "canal": "instagram story",
       "data": "2026-12-24"
+    },
+    {
+      "fato": "passe de LeBron: Carlisle máquina de IA do basquete, Nurse, 6,5 assistências (Inquirer)",
+      "canal": "x, instagram",
+      "data": "2026-12-24"
     }
   ],
   "rodadas": {
     "manha": "2026-12-24 08:08 feito: dia seguinte a jogo, sem jogo hoje (Lakers x 76ers no Natal, sexta 19h). Story 11h; Raio-X 12h nos três canais; 525 de LeBron no Natal X e Instagram 16h, TikTok 18h; reel Natal de 2001 X e Instagram 19h30, TikTok 21h30; story 20h30; item de promoção na central; canais conectados.",
-    "radar": "2026-12-24 12:53 em andamento",
+    "radar": "2026-12-24 13:00 feito: 1 pauta (Na Filadélfia, o passe de LeBron, Gina Mizell/Inquirer) no X 13h15 e carrossel no Instagram 14h; relatório de lesões do Natal ainda sem novidade (LeBron sem status, Embiid reavaliado depois do Natal); canais conectados.",
     "posjogo": "2026-12-24 00:11 feito pelo Claude na conversa (76ers 97 x 124 Rockets)",
     "aovivo": "2026-12-23: 76ers x Rockets completo pela conversa: 7 comentários ao vivo no X (21h39 a 23h40, com cartaz no intervalo; reta sem post, jogo resolvido) e placar 0h11 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2848,6 +2859,13 @@
       "formato": "Você sabia? (mesmo reel)",
       "gancho": "Lembra de 2001?",
       "fato": "idem"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "13:15 / 14:00",
+      "formato": "Na Filadélfia: capa amarela + direto Carlisle (X); carrossel de 4 com Nurse e pergunta azul (Instagram)",
+      "gancho": "LeBron lê o jogo antes de todos",
+      "fato": "Gina Mizell, Inquirer: Carlisle, Nurse, Maxey; 6,5 assistências"
     }
   ],
   "fios": [
