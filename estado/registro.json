@@ -927,6 +927,36 @@
       "titulo": "Kris Rhim (ESPN, 24/12): Maxey 'só nós podemos sair do buraco', 6 derrotas em 7, 20% de três em dezembro, Nurse 'precisamos achar uma faísca'",
       "data": "2026-12-24",
       "status": "agendado (radar 17h51, X 18h15)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/full-injury-report-lebron-james-010558826.html",
+      "titulo": "Ky Carlin (Sixers Wire): Embiid fora, Bona provável, Hukporti fora; 17h ET",
+      "data": "2026-12-25",
+      "status": "usado no pré-jogo e no aquecimento"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/lebron-james-receives-crucial-injury-023409171.html",
+      "titulo": "ClutchPoints: LeBron provável para o Natal",
+      "data": "2026-12-25",
+      "status": "usado no pré-jogo"
+    },
+    {
+      "url": "https://lakersdaily.com/lakers-get-encouraging-news-on-luka-despite-ruling-him-out-for-christmas-day/",
+      "titulo": "Lakers Daily: Luka fora (contusão na coxa direita)",
+      "data": "2026-12-25",
+      "status": "usado no pré-jogo"
+    },
+    {
+      "url": "https://www.espn.co.uk/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+      "titulo": "Dave McMenamin e Kris Rhim (ESPN, 23/12): por que a Filadélfia abraçou LeBron",
+      "data": "2026-12-25",
+      "status": "agendado (Na Filadélfia X 15h30, carrossel Instagram e TikTok 12h)"
+    },
+    {
+      "url": "https://wire.report/article/76ers-visit-lakers-on-christmas-day-as-lebron-james-returns-2026-12-24",
+      "titulo": "Wire Report: prévia; Embiid listado como doença (diverge do Sixers Wire), médias divergentes da ESPN (não usadas)",
+      "data": "2026-12-25",
+      "status": "fonte da cola"
     }
   ],
   "curiosidades": [
@@ -1069,6 +1099,10 @@
     {
       "tema": "Número do dia: LeBron 525 pontos no Natal",
       "data": "2026-12-24"
+    },
+    {
+      "tema": "História do confronto: 5/2/2026 Lakers 119 x 115 sem Luka, Reaves 35",
+      "data": "2026-12-25"
     }
   ],
   "reels": [
@@ -1207,6 +1241,10 @@
     {
       "tema": "Lembra de 2001? 76ers x Lakers no Natal (Iverson 31, Lakers 88 x 82)",
       "data": "2026-12-24"
+    },
+    {
+      "tema": "Lakers sem Luka? Já doeu uma vez (5/2/2026, 119 x 115, Reaves 35)",
+      "data": "2026-12-25"
     }
   ],
   "prejogos": [
@@ -1272,6 +1310,11 @@
     {
       "jogo": "76ers x Rockets",
       "data": "2026-12-23",
+      "publicado": "X, Instagram e TikTok 12h"
+    },
+    {
+      "jogo": "Lakers x 76ers",
+      "data": "2026-12-25",
       "publicado": "X, Instagram e TikTok 12h"
     }
   ],
@@ -1675,6 +1718,16 @@
       "formato": "Você sabia?",
       "tema": "Natal de 2001 contra o Lakers",
       "data": "2026-12-24"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Lakers x 76ers (comparativo, prejogo, Na Filadélfia)",
+      "data": "2026-12-25"
+    },
+    {
+      "formato": "Reel",
+      "tema": "Lakers sem Luka? Já doeu uma vez",
+      "data": "2026-12-25"
     }
   ],
   "agendas": [
@@ -1879,6 +1932,11 @@
       "estilo": "drumline",
       "video": "reel-natal2001.mp4",
       "data": "2026-12-24"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-semluka-amarelo.mp4 e reel-semluka-azul.mp4",
+      "data": "2026-12-25"
     }
   ],
   "fatos": [
@@ -2811,10 +2869,40 @@
       "fato": "Maxey: só nós podemos nos tirar desse buraco; 6 derrotas em 7 (18-5 para 19-11); 20% de três em dezembro (ESPN, Kris Rhim)",
       "canal": "x",
       "data": "2026-12-24"
+    },
+    {
+      "fato": "Pré-jogo Lakers x 76ers no Natal 19h ESPN 2 e Disney+; LeBron provável, Embiid fora, Lakers sem Luka; 23-7 x 19-11",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-25"
+    },
+    {
+      "fato": "Na Filadélfia: por que a cidade abraçou LeBron (ESPN, McMenamin e Rhim; Dawn Staley 'LeBron nos escolheu'; 43 anos sem título)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-25"
+    },
+    {
+      "fato": "From Brazil: Merry Christmas, Philly; 6 derrotas em 7",
+      "canal": "x, instagram",
+      "data": "2026-12-25"
+    },
+    {
+      "fato": "Comparativo Lakers x 76ers: 117,1 x 110,3, 112,4 sofridos, últimos 10 7 x 3 (ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-25"
+    },
+    {
+      "fato": "Reel: sem Luka o Lakers já venceu, 119 x 115 em 5/2/2026, 76ers abriu 14, Reaves 35",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-25"
+    },
+    {
+      "fato": "Stories: 0-2 sem Embiid, quem segura o garrafão; quem vence o Natal",
+      "canal": "instagram story",
+      "data": "2026-12-25"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-25 07:52 em andamento",
+    "manha": "2026-12-25 07:52 feito: dia de jogo no Natal (Lakers x 76ers, 19h). Pré-jogo 12h nos três canais; story 13h30; Na Filadélfia X 15h30; From Brazil X e Instagram 16h; comparativo X 16h30; reel 'Lakers sem Luka' X e Instagram 17h30, TikTok 18h; aquecimento X 18h; story 18h; cola na central; sem item de promoção (houve ontem); canais conectados. Fim 08:07.",
     "radar": "2026-12-24 18:00 feito: 1 pauta (Maxey à ESPN, Kris Rhim) no X 18h15; Instagram sem espaço (feed com 4 e 2 stories); relatório de lesões do Natal ainda não saiu (LeBron sem status, Embiid fora); sem jogo hoje, cola do Natal sem mudança; canais conectados.",
     "posjogo": "2026-12-24 00:11 feito pelo Claude na conversa (76ers 97 x 124 Rockets)",
     "aovivo": "2026-12-23: 76ers x Rockets completo pela conversa: 7 comentários ao vivo no X (21h39 a 23h40, com cartaz no intervalo; reta sem post, jogo resolvido) e placar 0h11 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2823,67 +2911,60 @@
   },
   "plano": [
     {
-      "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "story branco",
-      "gancho": "O que mais preocupa?",
-      "fato": "pergunta rebote, pontaria ou defesa"
-    },
-    {
       "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "carrossel Raio-X (capa azul X e Instagram, amarela TikTok)",
-      "gancho": "Raio-X de 76ers 97 x 124 Rockets",
-      "fato": "rebotes 49 x 33; Brown, Maxey e Edgecombe 15 de 49; Rockets 31 lances livres x 21 (Yahoo Sports, Wire Report)"
+      "formato": "pré-jogo (X cartaz amarelo; Instagram carrossel de 4 abrindo com comparativo azul; TikTok carrossel de 3)",
+      "gancho": "Hoje tem 76ers: Lakers x 76ers no Natal",
+      "fato": "19h, ESPN 2 e Disney+; LeBron provável, Embiid fora, Lakers sem Luka (Sixers Wire, Lakers Daily); 23-7 x 19-11"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "13:30",
+      "formato": "story número branco",
+      "gancho": "0-2 sem Embiid",
+      "fato": "quem segura o garrafão"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "Na Filadélfia, manchete branca",
+      "gancho": "Por que a Filadélfia abraçou LeBron?",
+      "fato": "ESPN (McMenamin e Rhim): 43 anos sem título, Dawn Staley 'LeBron nos escolheu', Worthy e a sombra de Kobe"
     },
     {
       "canal": "x, instagram",
       "hora": "16:00",
-      "formato": "número azul (Instagram com pergunta amarela)",
-      "gancho": "525 pontos: LeBron é o maior cestinha da NBA no Natal",
-      "fato": "20 jogos, 11 vitórias, Kobe 395 (NBA.com, Stacker)"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "18:00",
-      "formato": "carrossel (número azul + pergunta)",
-      "gancho": "LeBron é o maior cestinha da NBA no Natal",
-      "fato": "idem"
-    },
-    {
-      "canal": "x, instagram",
-      "hora": "19:30",
-      "formato": "reel drumline (gancho amarelo)",
-      "gancho": "Lembra de 2001?",
-      "fato": "25/12/2001 Lakers 88 x 82 76ers, Iverson 31, Kobe 4 de 5 no último quarto (NBA.com, Curtis Harris; FanDuel e 97.3 ESPN)"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "20:30",
-      "formato": "story azul",
-      "gancho": "Seu Natal tem NBA?",
-      "fato": "pergunta leve de véspera de Natal"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "Você sabia? (mesmo reel)",
-      "gancho": "Lembra de 2001?",
-      "fato": "idem"
-    },
-    {
-      "canal": "x, instagram",
-      "hora": "13:15 / 14:00",
-      "formato": "Na Filadélfia: capa amarela + direto Carlisle (X); carrossel de 4 com Nurse e pergunta azul (Instagram)",
-      "gancho": "LeBron lê o jogo antes de todos",
-      "fato": "Gina Mizell, Inquirer: Carlisle, Nurse, Maxey; 6,5 assistências"
+      "formato": "From Brazil, cartaz amarelo em inglês, @sixers",
+      "gancho": "From Brazil: Merry Christmas, Philly!",
+      "fato": "6 derrotas em 7, Natal às 19h no Brasil"
     },
     {
       "canal": "x",
-      "hora": "18:15",
-      "formato": "direto branco + número branco",
-      "gancho": "Tyrese Maxey depois da sexta derrota em sete jogos",
-      "fato": "citação de Maxey à ESPN; 6 de 7; 20% de três em dezembro"
+      "hora": "16:30",
+      "formato": "comparativo branco",
+      "gancho": "Lakers x 76ers em números",
+      "fato": "117,1 x 110,3 pontos, 112,4 sofridos os dois, últimos 10 7 x 3 (ESPN)"
+    },
+    {
+      "canal": "x, instagram, tiktok",
+      "hora": "17:30 (TikTok 18:00)",
+      "formato": "reel arena (gancho amarelo X e TikTok, azul Instagram)",
+      "gancho": "Lakers sem Luka? Já doeu uma vez",
+      "fato": "5/2/2026 Lakers 119 x 115: Luka saiu no 2º quarto, 76ers abriu 14, Reaves 35 do banco (AP, Al Jazeera)"
+    },
+    {
+      "canal": "x",
+      "hora": "18:00",
+      "formato": "aquecimento, texto",
+      "gancho": "Falta 1 hora: Lakers x 76ers",
+      "fato": "6 derrotas em 7; palpite Lakers por 5"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "18:00",
+      "formato": "story amarelo",
+      "gancho": "Quem vence o Natal?",
+      "fato": "A) 76ers B) Lakers"
     }
   ],
   "fios": [
@@ -3009,9 +3090,9 @@
     },
     {
       "fio": "Lugar no Leste",
-      "valor": "segundo, 19-9, a 1 jogo do Celtics (20-8, 8 vitórias seguidas); Heat 18-9",
-      "ate": "jogos de 18/12",
-      "fonte": "classificação da ESPN, 19/12",
+      "valor": "terceiro, 19-11; Celtics 22-8 (10 seguidas), Heat 20-10",
+      "ate": "jogos de 23/12",
+      "fonte": "classificação da ESPN, 25/12",
       "ultimo_post": "19/12 (story do Instagram)",
       "proximo_marco": "voltar ao primeiro lugar"
     },
@@ -3246,6 +3327,10 @@
     {
       "tema": "the streak is over (Mavericks 111-108, quinteto completo)",
       "data": "2026-12-18"
+    },
+    {
+      "tema": "Merry Christmas, Philly (Natal contra o Lakers, 6 derrotas em 7)",
+      "data": "2026-12-25"
     }
   ],
   "seguidores": [

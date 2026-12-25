@@ -1,118 +1,134 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 24/12, às 18h00",
+ "atualizado": "sexta, 25/12, às 08h20",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h51."
+  "texto": "Ligado. Última rodada: manhã, 7h51."
  },
- "campanha": "19 vitórias e 11 derrotas, seis derrotas nos últimos sete jogos; sexta tem Lakers x 76ers no Natal",
+ "campanha": "19 vitórias e 11 derrotas, terceiro no Leste, 3 vitórias nos últimos 10; hoje tem Lakers x 76ers no Natal, 19h",
  "hoje": {
-  "data": "Quinta, 24/12",
-  "resumo": "Dia seguinte à derrota para o Rockets (97 x 124), sem jogo hoje: Raio-X ao meio-dia, os 525 pontos de LeBron no Natal e o reel do Natal de 2001 contra o Lakers, de olho na sexta.",
+  "data": "Sexta, 25/12",
+  "resumo": "Dia de jogo no Natal: Lakers x 76ers às 19h de Brasília, com LeBron provável, Embiid fora e o Lakers sem Luka. Pré-jogo ao meio-dia, Na Filadélfia, From Brazil, comparativo, reel e aquecimento.",
   "itens": [
    {
-    "tipo": "Story: o que mais preocupa?",
+    "tipo": "Pré-jogo: Lakers x 76ers no Natal",
     "status": "agendado",
-    "quando": "11h no Instagram",
-    "img": "img/hoje/2412-story-preocupa.png",
-    "arquivo": "story-preocupa.png",
-    "obs": "Rebote, pontaria ou defesa. Resposta por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/story-preocupa.png",
+    "quando": "12h no X, no Instagram (carrossel de 4: comparativo, pré-jogo, Na Filadélfia, palpite) e no TikTok (carrossel de 3)",
+    "img": "img/hoje/2512-prejogo-lakers.png",
+    "arquivo": "prejogo-lakers.png",
+    "x": "Hoje tem 76ers: Lakers x 76ers, 19h de Brasília, na ESPN 2 e no Disney+. 🎄\n\nLeBron James (costas) é provável e Joel Embiid (tornozelo) está fora, segundo o Sixers Wire. O Lakers não terá Luka Doncic (coxa). São 23-7 contra 19-11.\n\nQuem decide no Natal?",
+    "ig": "Hoje tem 76ers no Natal: Lakers x 76ers, 19h de Brasília, na ESPN 2 e no Disney+. 🎄\n\nLeBron James, que ficou fora contra o Rockets com dores nas costas, aparece como provável no relatório de lesões. Joel Embiid, com o tornozelo torcido, está fora (Sixers Wire). Do outro lado, o Lakers não terá Luka Doncic, que machucou a coxa na derrota para o Nuggets (Lakers Daily).\n\nO momento pesa: o Lakers tem 23-7, e o 76ers tem 19-11, com só 3 vitórias nos últimos 10 jogos (classificação da ESPN). Na Filadélfia, a ESPN contou por que a cidade abraçou LeBron. Dawn Staley, técnica de basquete nascida lá, resumiu: \"LeBron nos escolheu.\"\n\nArrasta para ver os números.\n\nSeu palpite: quanto termina? Comenta o placar, e depois do jogo a gente vê quem chegou mais perto.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "Relatório de lesões (Sixers Wire, Ky Carlin): LeBron provável (costas), Embiid fora (tornozelo), Bona provável, Hukporti fora. Luka Doncic fora (coxa, Lakers Daily). Onde assistir: ESPN 2 e Disney+ (Band).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/prejogo-lakers.png",
+    "linkTexto": "Ver o cartaz"
+   },
+   {
+    "tipo": "Story: sem Embiid, 0-2",
+    "status": "agendado",
+    "quando": "13h30 no Instagram",
+    "img": "img/hoje/2512-story1-base.png",
+    "arquivo": "story1.png",
+    "obs": "Quem segura o garrafão? A) Bona B) LeBron C) todos. Resposta por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/story1.png",
     "linkTexto": "Ver o story"
    },
    {
-    "tipo": "Raio-X: 76ers 97 x 124 Rockets",
+    "tipo": "Na Filadélfia: por que a cidade abraçou LeBron",
     "status": "agendado",
-    "quando": "12h no X (4 imagens), no Instagram (carrossel de 5) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/2412-capa-raiox.png",
-    "arquivo": "capa-raiox-azul.png",
-    "x": "Raio-X de 76ers 97 x 124 Rockets: sem LeBron e Embiid, o 76ers perdeu no rebote e na pontaria. 📊\n\nRebotes: 49 x 33. Brown, Maxey e Edgecombe acertaram 15 de 49 arremessos. E o Rockets tentou 31 lances livres, contra 21.\n\nQuem precisa responder no Natal?",
-    "ig": "Raio-X de 76ers 97 x 124 Rockets: sem LeBron e Embiid, o 76ers perdeu no rebote e na pontaria. 📊\n\nO Rockets pegou 49 rebotes contra 33. É o segundo jogo seguido em que o time apanha embaixo da cesta: contra o Hornets, tinha sido 54 x 26. Na frente, Jaylen Brown (6 de 17), Tyrese Maxey (6 de 18) e VJ Edgecombe (3 de 14) acertaram juntos 15 de 49 arremessos, uns 30%. E o Rockets tentou 31 lances livres, contra 21 do 76ers (box score no Yahoo Sports).\n\nArrasta para ver os números e o que fica do jogo.\n\nQuem precisa responder no Natal: A) Maxey, B) Brown ou C) Edgecombe? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "Rebotes 49 x 33; Brown 6 de 17, Maxey 6 de 18, Edgecombe 3 de 14 (15 de 49); lances livres tentados 31 x 21. Box score no Yahoo Sports e no Wire Report.",
-    "link": "https://sports.yahoo.com/nba/articles/rockets-show-off-best-selves-071045169.html",
-    "linkTexto": "Ver o box score"
+    "quando": "15h30 no X",
+    "img": "img/hoje/2512-manchete-lebron-philly.png",
+    "arquivo": "manchete-lebron-philly.png",
+    "x": "Por que a Filadélfia abraçou LeBron?\n\nDave McMenamin e Kris Rhim, da ESPN: uma cidade há 43 anos sem título viu um astro escolher o 76ers. Dawn Staley, técnica nascida lá: \"LeBron nos escolheu.\" Em LA, pesou a sombra de Kobe, diz James Worthy.\n\nEle está mais em casa aqui?",
+    "obs": "Dave McMenamin e Kris Rhim, ESPN, 23/12. No Instagram e no TikTok, a mesma arte entra no carrossel do pré-jogo.",
+    "link": "https://www.espn.co.uk/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+    "linkTexto": "Ler na ESPN"
    },
    {
-    "tipo": "Na Filadélfia: o passe de LeBron",
+    "tipo": "From Brazil: Merry Christmas, Philly",
     "status": "agendado",
-    "quando": "13h15 no X (2 imagens) e 14h no Instagram (carrossel de 4)",
-    "img": "img/hoje/2412-pas1-capa.png",
-    "arquivo": "pas1-capa.png",
-    "x": "LeBron James lê o jogo antes de todo mundo. Rick Carlisle, técnico do Pacers, ao Inquirer (Gina Mizell): \"uma máquina ambulante de inteligência artificial do basquete\". Aos quase 42 anos, 6,5 assistências por jogo. Qual passe dele você não esquece?",
-    "ig": "Carrossel: capa amarela, Carlisle, Nurse e a pergunta (Maxey, Edgecombe ou Brown). Legenda com o passe no peito de Maxey em 15/11.",
-    "obs": "Pauta do radar: Gina Mizell, Inquirer, 24/12. Relatório de lesões do Natal ainda sem novidade.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/pas1-capa.png",
+    "quando": "16h no X e no Instagram, marcando @sixers",
+    "img": "img/hoje/2512-fb-natal.png",
+    "arquivo": "fb-natal.png",
+    "x": "From Brazil: Merry Christmas, Philly! 🎄🇧🇷\n\nSix losses in seven games hurt, but we'll be up at 7pm in Brazil for Lakers vs Sixers. LeBron faces his old team, Embiid is out and LA has no Luka.\n\nLet's turn it around, @sixers.",
+    "ig": "From Brazil: Merry Christmas, Philly! 🎄🇧🇷\n\nSix losses in seven games hurt, but the Nação Sixers will be up at 7pm Brazil time for Lakers vs Sixers. LeBron faces his old team on his 21st Christmas Day game, Embiid is out and the Lakers play without Luka Doncic.\n\nLet's turn it around, @sixers.\n\nFeliz Natal, Nação! Em inglês, para a Filadélfia ver. Manda para o amigo que vai assistir com você hoje.\n\nQuem vence: A) 76ers ou B) Lakers? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #FromBrazil",
+    "obs": "Post de sexta em inglês, no lugar do reel extra do Instagram.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/fb-natal.png",
     "linkTexto": "Ver o cartaz"
    },
    {
-    "tipo": "Direto: Maxey, só nós saímos desse buraco",
+    "tipo": "O confronto em números",
     "status": "agendado",
-    "quando": "18h15 no X (2 imagens)",
-    "img": "img/hoje/2412-maxey-direto.png",
-    "arquivo": "maxey-direto.png",
-    "x": "Tyrese Maxey depois da sexta derrota em sete jogos: \"Só nós podemos nos tirar desse buraco.\" À ESPN (Kris Rhim), disse que não lembra de o time apanhar assim, de novo e de novo, e que precisa jogar melhor. Em dezembro, acerta 20% de três. Ele reage no Natal?",
-    "obs": "Pauta do radar das 17h51: Kris Rhim, ESPN, 24/12 (6 derrotas em 7; Maxey 20% de três em dezembro). Instagram sem espaço hoje (feed com 4 e 2 stories). Relatório de lesões do Natal ainda não saiu.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/maxey-direto.png",
+    "quando": "16h30 no X",
+    "img": "img/hoje/2512-comparativo-lakers-branco.png",
+    "arquivo": "comparativo-lakers-branco.png",
+    "x": "Lakers x 76ers em números: o Lakers tem 23-7 e faz 117,1 pontos por jogo; o 76ers faz 110,3. Os dois sofrem 112,4. 📊\n\nNos últimos 10 jogos, o Lakers venceu 7 e o 76ers, 3 (classificação da ESPN).\n\nDá para virar a fase no Natal?",
+    "obs": "Classificação da ESPN em 25/12: Lakers 23-7 (117,1 e 112,4), 76ers 19-11 (110,3 e 112,4); últimos 10: 7-3 e 3-7.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/comparativo-lakers-branco.png",
     "linkTexto": "Ver o cartaz"
    },
    {
-    "tipo": "Número do dia: 525 pontos de LeBron no Natal",
+    "tipo": "Reel: Lakers sem Luka? Já doeu uma vez",
     "status": "agendado",
-    "quando": "16h no X e no Instagram (carrossel com a pergunta); 18h no TikTok (carrossel)",
-    "img": "img/hoje/2412-numero-lebron.png",
-    "arquivo": "numero-lebron.png",
-    "x": "525 pontos: LeBron James é o maior cestinha da história da NBA no Natal. 🎄\n\nSão 20 jogos em 25 de dezembro, recorde da liga, com 11 vitórias (NBA.com). Sexta, 19h de Brasília, o 21º pode ser contra o Lakers, o ex-time. Se as costas deixarem.\n\nEle joga?",
-    "ig": "525 pontos: LeBron James é o maior cestinha da história da NBA no Natal. 🎄\n\nNinguém jogou tanto em 25 de dezembro: são 20 jogos, com 11 vitórias, desde a estreia pelo Cavaliers em 2003. Kobe Bryant, o segundo da lista, fez 395 (NBA.com e Stacker). Sexta, às 19h de Brasília, o jogo 21 pode ser justamente contra o Lakers, que ele deixou em junho. Mas LeBron ficou fora contra o Rockets com dores nas costas, e o 76ers ainda não disse se ele joga no Natal.\n\nLeBron joga no Natal: A) joga e decide, B) joga pouco ou C) fica fora? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "LeBron: 525 pontos em 20 jogos de Natal, 11 vitórias, recorde da NBA; Kobe 395 (NBA.com, Brian Martin, 22/12; Stacker). Status para o Natal ainda em aberto (costas, ciática).",
-    "link": "https://www.nba.com/news/visualizing-the-game-lebron-christmas-stats",
-    "linkTexto": "Ler na NBA.com"
-   },
-   {
-    "tipo": "Reel: lembra de 2001? 76ers x Lakers no Natal",
-    "status": "agendado",
-    "quando": "19h30 no X e no Instagram (reel); 21h30 no TikTok",
-    "img": "img/hoje/2412-reel-natal2001.png",
-    "arquivo": "reel-natal2001.mp4",
-    "x": "Lembra de 2001? Foi a última vez do 76ers contra o Lakers no Natal. 🎄\n\nAllen Iverson fez 31 pontos, mas deu Lakers, 88 x 82, com Kobe Bryant decidindo no último quarto (NBA.com).\n\nSexta, 19h de Brasília, tem de novo. Quem vence?",
-    "ig": "Lembra de 2001? Foi a última vez do 76ers contra o Lakers no Natal. 🎄\n\nEm 25 de dezembro de 2001, meses depois daquela final entre os dois, Allen Iverson fez 31 pontos em Los Angeles. Não bastou: Kobe Bryant acertou 4 de 5 arremessos no último quarto, a defesa do Lakers forçou 7 erros do 76ers no período e deu 88 x 82 (NBA.com).\n\nSexta, às 19h de Brasília, tem Lakers x 76ers de novo.\n\nManda para o amigo que viu a final de 2001.\n\nQuem vence agora: A) 76ers ou B) Lakers? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "25/12/2001: Lakers 88 x 82 76ers, Iverson 31, Kobe 4 de 5 no último quarto (NBA.com, Curtis Harris; FanDuel Research e 97.3 ESPN). Trilha drumline, 13,5 s. Fica no lugar do reel extra no Instagram: o vídeo do TikTok de ontem já tinha saído lá.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/reel-natal2001.mp4",
+    "quando": "17h30 no X (gancho amarelo) e no Instagram (gancho azul); 18h no TikTok",
+    "img": "img/hoje/2512-reel-semluka.png",
+    "arquivo": "reel-semluka-amarelo.mp4",
+    "x": "Lakers sem Luka? Já doeu uma vez. 😬\n\nEm 5/2/2026, Luka Doncic saiu machucado no 2º quarto e o 76ers abriu 14 no 3º. Não bastou: Austin Reaves fez 35 saindo do banco e deu Lakers 119 x 115 (AP).\n\nHoje, de novo sem Luka, 19h de Brasília. Quem vence?",
+    "ig": "Lakers sem Luka? Já doeu uma vez. 😬\n\nEm 5 de fevereiro de 2026, em Los Angeles, Luka Doncic saiu machucado no segundo quarto, e o 76ers chegou a abrir 14 pontos no terceiro. Não bastou: Austin Reaves, que saía do banco, fez 35 pontos, o Lakers virou no último quarto e venceu por 119 x 115. Joel Embiid também fez 35 naquela noite (AP e Al Jazeera).\n\nHoje, de novo sem Luka, às 19h de Brasília.\n\nQuem vence: A) 76ers ou B) Lakers? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "5/2/2026: Luka saiu no 2º quarto, 76ers abriu 14 no 3º, Reaves 35 saindo do banco, Lakers 119 x 115 (AP via 6abc; Al Jazeera). Trilha arena, 13,1 s, capa_ms 500.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/reel-semluka-amarelo.mp4",
     "linkTexto": "Ver o vídeo"
    },
    {
-    "tipo": "Story: seu Natal tem NBA?",
+    "tipo": "Aquecimento no X",
     "status": "agendado",
-    "quando": "20h30 no Instagram",
-    "img": "img/hoje/2412-story-natal.png",
-    "arquivo": "story-natal.png",
-    "obs": "O dia todo, só o 76ers ou ceia primeiro. Resposta por direct.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/story-natal.png",
+    "quando": "18h no X",
+    "img": "img/hoje/2512-story2-base.png",
+    "arquivo": "",
+    "x": "Falta 1 hora: Lakers x 76ers, 19h de Brasília. ⏰\n\nO 76ers (19-11) perdeu 6 dos últimos 7 e joga sem Embiid; LeBron é provável, segundo o Sixers Wire. O Lakers (23-7) não tem Luka Doncic.\n\nPalpite da Nação (opinião): Lakers por 5. Comentários ao vivo aqui.",
+    "obs": "Texto sem imagem. Se o relatório de lesões mudar à tarde (LeBron), o radar corrige com edit_post.",
+    "link": "https://sports.yahoo.com/nba/articles/full-injury-report-lebron-james-010558826.html",
+    "linkTexto": "Ver o relatório"
+   },
+   {
+    "tipo": "Story: quem vence o Natal?",
+    "status": "agendado",
+    "quando": "18h no Instagram",
+    "img": "img/hoje/2512-story2-base.png",
+    "arquivo": "story2.png",
+    "obs": "A) 76ers B) Lakers. Resposta por direct.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-25/story2.png",
     "linkTexto": "Ver o story"
-   },
-   {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, depois das 18h",
-    "img": "img/hoje/2412-numero-lebron.png",
-    "obs": "Os posts já estão agendados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: 1) o carrossel dos 525 pontos de LeBron no Natal (18h), que vale até o jogo de sexta; 2) o carrossel do Raio-X do Rockets (12h), o único post de jogo das últimas 24 horas. Por quê: no TikTok o carrossel segura mais que o vídeo (Raio-X do Hornets 2,4 s; vídeo do Dr. J, indicado em 22/12, 1,1 s).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-24/st-numero-lebron.png",
-    "linkTexto": "Ver o carrossel"
-   },
-   {
-    "tipo": "Seguidores",
-    "status": "manual",
-    "quando": "quando der",
-    "obs": "Manda os prints dos 3 perfis para eu medir a semana (o último registro é de 20/11)."
    }
   ]
  },
- "cola": null,
+ "cola": {
+  "jogo": "Lakers x 76ers, sexta 25/12, 19h de Brasília (Crypto.com Arena, Los Angeles)",
+  "pontos": [
+   "Campanha: 76ers 19-11, terceiro no Leste, 3 vitórias nos últimos 10, 2 derrotas seguidas, 8-5 fora de casa. Lakers 23-7, segundo no Oeste, 10-4 em casa, perdeu a última (132 x 110 para o Nuggets). Fonte: classificação da ESPN.",
+   "Desfalques: Embiid fora (tornozelo, 3º jogo seguido), LeBron provável (lombar e ciática), Bona provável (posterior da coxa), Hukporti fora. Lakers sem Luka Doncic (coxa). Fontes: Sixers Wire (Ky Carlin), Lakers Daily.",
+   "Médias: 76ers 110,3 pontos e 112,4 sofridos; Lakers 117,1 e 112,4 (ESPN). Sem Embiid, o 76ers está 0-2 e perdeu o rebote por 54 x 26 e 49 x 33.",
+   "Retrospecto recente: na temporada passada o Lakers venceu os dois jogos, nos dois de virada depois de o 76ers abrir dois dígitos (Wire Report); em 5/2/2026, 119 x 115 com 35 de Reaves saindo do banco (AP).",
+   "Contexto: LeBron contra o ex-time, 21º jogo de Natal da carreira; Quentin Grimes, do Lakers, enfrenta o ex-time (Wire Report)."
+  ],
+  "roteiro": [
+   "Bola ao alto: LeBron joga? Primeiro jogo contra o Lakers.",
+   "Fim do 1º quarto: rebote sem Embiid.",
+   "Intervalo: cartaz com o placar e quem decide.",
+   "Último quarto: o 76ers segura a vantagem desta vez?"
+  ],
+  "fontes": [
+   "https://www.espn.com/nba/table",
+   "https://sports.yahoo.com/nba/articles/full-injury-report-lebron-james-010558826.html",
+   "https://lakersdaily.com/lakers-get-encouraging-news-on-luka-despite-ruling-him-out-for-christmas-day/",
+   "https://wire.report/article/76ers-visit-lakers-on-christmas-day-as-lebron-james-returns-2026-12-24"
+  ]
+ },
  "jogos": [
   {
    "d": "SEX 25/12",
    "j": "Lakers x 76ers",
    "h": "19h",
-   "o": "Natal, NBA League Pass"
+   "o": "Natal, ESPN 2 e Disney+"
   },
   {
    "d": "DOM 27/12",
