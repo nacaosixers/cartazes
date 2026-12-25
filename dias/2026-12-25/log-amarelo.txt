@@ -1,0 +1,3 @@
+trilha: arena
+reel-semluka-amarelo.mp4 13.1s 2.4 + 3.9 + 4.4 + 2.4
+capa_ms=500  (use este numero como thumbnailOffset no Instagram e no TikTok)
