@@ -169,57 +169,15 @@
       "data_jogo": "2026-12-23",
       "carrossel": "2026-12-24 12h (X 4 imagens, Instagram 5)",
       "tiktok": "2026-12-24 12h (carrossel)"
+    },
+    {
+      "jogo": "Lakers 104 x 126 76ers",
+      "data_jogo": "2026-12-25",
+      "carrossel": "2026-12-26 12h (X 4 imagens, Instagram 5)",
+      "tiktok": "2026-12-26 12h (carrossel)"
     }
   ],
   "noticias": [
-    {
-      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-bucks-jaylen-brown-tyrese-maxey-dominick-barlow-dean-wade-adem-bona/",
-      "titulo": "Relatório 76ers x Bucks: Maxey dúvida, Brown e Wade fora, Barlow provável",
-      "data": "2026-11-21",
-      "status": "agendado"
-    },
-    {
-      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-update-trail-blazers-jaylen-brown-dean-wade-adem-bona-ja-morant-nba/",
-      "titulo": "Relatório 76ers x Blazers: Brown, Wade e Bona prováveis; Morant fora",
-      "data": "2026-11-23",
-      "status": "agendado"
-    },
-    {
-      "url": "https://phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-downgraded-questionable-sixers-vs-trail-blazers-nba-rumors",
-      "titulo": "Embiid vira dúvida contra o Blazers (entrou no relatório depois do treino da manhã)",
-      "data": "2026-11-23",
-      "status": "usado no aviso de 1 hora (X) e na cola"
-    },
-    {
-      "url": "https://www.inquirer.com/sixers/sixers-blazers-score-lebron-james-jaylen-brown-deni-avdija-20261123.html",
-      "titulo": "Inquirer: defesa em 29º nos últimos 6 jogos; Blazers 128 x 111",
-      "data": "2026-11-24",
-      "status": "usado no Raio-X"
-    },
-    {
-      "url": "https://www.phillyvoice.com/sixers-vs-heat-76ers-injury-report-news-analysis-lebron-james-update-joel-embiid-status-nba-giannis-antetokounmpo/",
-      "titulo": "Relatório 76ers x Heat: Embiid improvável (doença); Giannis dúvida",
-      "data": "2026-11-25",
-      "status": "agendado (pré-jogo e aquecimento)"
-    },
-    {
-      "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html",
-      "titulo": "David Murphy: o 76ers precisa de um pivô reserva",
-      "data": "2026-11-25",
-      "status": "agendado (Na Filadélfia)"
-    },
-    {
-      "url": "https://keithpompey1.substack.com/p/sixers-vs-heat-which-version-of-the",
-      "titulo": "Keith Pompey: defesa 105,1 nos 9 primeiros jogos, 122,8 nos últimos 9; Heat 6 dos últimos 7 duelos",
-      "data": "2026-11-25",
-      "status": "usado no comparativo"
-    },
-    {
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/joel-embiid-playing-tonight-heat-injury/",
-      "titulo": "Embiid fora contra o Heat (doença), segundo Aaronson e Neubeck; Giannis provável",
-      "data": "2026-11-25",
-      "status": "usado na correção do aquecimento e na cola"
-    },
     {
       "url": "https://www.nba.com/news/lebron-james-nets-first-triple-double-with-76ers-in-win-over-heat",
       "titulo": "AP: LeBron 126º triplo-duplo, primeiro pelo 76ers, mais velho da história",
@@ -967,14 +925,6 @@
   ],
   "curiosidades": [
     {
-      "tema": "Número do dia: 6 viradas de 10+ em 14 vitórias",
-      "data": "2026-11-24"
-    },
-    {
-      "tema": "2001: 25 anos: All-Star de 2001, virada de 21 e Iverson MVP",
-      "data": "2026-11-25"
-    },
-    {
       "tema": "Número do dia: LeBron 126 triplos-duplos, primeiro pelo 76ers",
       "data": "2026-11-26"
     },
@@ -1109,21 +1059,17 @@
     {
       "tema": "História do confronto: 5/2/2026 Lakers 119 x 115 sem Luka, Reaves 35",
       "data": "2026-12-25"
+    },
+    {
+      "tema": "Número do dia: 162 x 100 no Natal de 1960, maior vitória da franquia",
+      "data": "2026-12-26"
+    },
+    {
+      "tema": "Adivinha quem é: Hal Greer",
+      "data": "2026-12-26"
     }
   ],
   "reels": [
-    {
-      "tema": "Vitrine: Adivinha quem é, Charles Barkley (7.079 rebotes)",
-      "data": "2026-11-24"
-    },
-    {
-      "tema": "2001: 25 anos, Iverson e a virada do All-Star de 2001",
-      "data": "2026-11-25"
-    },
-    {
-      "tema": "História 76ers x Heat nos playoffs: 2011, 2018, 2022",
-      "data": "2026-11-25"
-    },
     {
       "tema": "Copa NBA: o 76ers se decide na sexta (2-1 no Grupo B)",
       "data": "2026-11-26"
@@ -1251,6 +1197,10 @@
     {
       "tema": "Lakers sem Luka? Já doeu uma vez (5/2/2026, 119 x 115, Reaves 35)",
       "data": "2026-12-25"
+    },
+    {
+      "tema": "Adivinha quem é: Hal Greer (21.586 pontos, título de 1967)",
+      "data": "2026-12-26"
     }
   ],
   "prejogos": [
@@ -1335,31 +1285,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Carrossel",
-      "tema": "Raio-X Blazers: 59 a 42, LeBron 23, defesa 122,6",
-      "data": "2026-11-24"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "6 das 14 vitórias foram viradas",
-      "data": "2026-11-24"
-    },
-    {
-      "formato": "Adivinha quem é",
-      "tema": "Charles Barkley (vitrine)",
-      "data": "2026-11-24"
-    },
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo 76ers x Heat: capa, comparativo, prejogo, pivô reserva, palpite",
-      "data": "2026-11-25"
-    },
-    {
-      "formato": "História do confronto",
-      "tema": "Playoffs: Heat 2 de 3 séries (2011, 2018, 2022)",
-      "data": "2026-11-25"
-    },
     {
       "formato": "Carrossel",
       "tema": "Raio-X Heat: 1 de 7, 4 de 6, 29 assistências",
@@ -1734,6 +1659,21 @@
       "formato": "Reel",
       "tema": "Lakers sem Luka? Já doeu uma vez",
       "data": "2026-12-25"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Lakers 104 x 126 76ers (3 números)",
+      "data": "2026-12-26"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Você sabia? 162 x 100 no Natal de 1960",
+      "data": "2026-12-26"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Hal Greer",
+      "data": "2026-12-26"
     }
   ],
   "agendas": [
@@ -1759,21 +1699,6 @@
     }
   ],
   "trilhas": [
-    {
-      "estilo": "pop",
-      "video": "reel-vitrine-barkley.mp4",
-      "data": "2026-11-24"
-    },
-    {
-      "estilo": "lofi",
-      "video": "reel-2001-allstar.mp4",
-      "data": "2026-11-25"
-    },
-    {
-      "estilo": "drumline",
-      "video": "reel-historia-heat.mp4",
-      "data": "2026-11-25"
-    },
     {
       "estilo": "house",
       "video": "reel-copa.mp4",
@@ -1943,54 +1868,14 @@
       "estilo": "arena",
       "video": "reel-semluka-amarelo.mp4 e reel-semluka-azul.mp4",
       "data": "2026-12-25"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-greer.mp4",
+      "data": "2026-12-26"
     }
   ],
   "fatos": [
-    {
-      "fato": "Raio-X Blazers: 69 x 69 no intervalo, 59 a 42 no segundo tempo; LeBron 23 (máximo pelo 76ers), 4 de 5 de três (AP, NBC)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-24"
-    },
-    {
-      "fato": "Defesa 29ª nos últimos 6 jogos, 122,6 pontos por 100 posses (Inquirer, Gina Mizell)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-24"
-    },
-    {
-      "fato": "6 das 14 vitórias foram viradas de 10 pontos ou mais (NBC Sports Philadelphia, Cole Weintraub)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-24"
-    },
-    {
-      "fato": "Barkley: 7.079 rebotes pelo 76ers, terceiro do time; 1984-1992; Sir Charles (NBA.com, Land of Basketball)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-24"
-    },
-    {
-      "fato": "Pré-jogo Heat: Copa NBA, 19h; Embiid improvável (doença), Giannis dúvida (PhillyVoice, Adam Aaronson); 14-4 x 10-6, Heat 10 de 12 (Keith Pompey)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-25"
-    },
-    {
-      "fato": "Heat ganhou 6 dos últimos 7 duelos; 77-68 Heat na temporada regular (Keith Pompey, Champs or Chumps)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-25"
-    },
-    {
-      "fato": "Murphy (Inquirer): precisa de pivô reserva; sem Embiid, 2 derrotas em 4, por 30 somados",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-25"
-    },
-    {
-      "fato": "2001: All-Star, Leste 21 atrás a 9 min, Iverson 15 dos 25, 111 x 110, MVP; técnico Larry Brown",
-      "canal": "x, instagram",
-      "data": "2026-11-25"
-    },
-    {
-      "fato": "Playoffs 76ers x Heat: 2011 Heat 4-1, 2018 76ers 4-1, 2022 Heat 4-2",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-25"
-    },
     {
       "fato": "Raio-X Heat: Heat 1 de 7 de três no 2º quarto, 62 x 53 no intervalo; LeBron 4 de 6 de três; 29 assistências; Maxey 30 (maior desde 38 em 31/10); Brown saiu no intervalo (coxa)",
       "canal": "x, instagram, tiktok",
@@ -2905,10 +2790,30 @@
       "fato": "Stories: 0-2 sem Embiid, quem segura o garrafão; quem vence o Natal",
       "canal": "instagram story",
       "data": "2026-12-25"
+    },
+    {
+      "fato": "Raio-X Lakers 104 x 126: contra-ataque 34 x 6, 12 a 0 no 3º quarto, 27 assistências em 46 cestas; Maxey e Edgecombe 50 (NBC Sports Philadelphia, Sportando, Metro Philadelphia)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-26"
+    },
+    {
+      "fato": "Número do dia: 62 pontos, Natal de 1960, Syracuse 162 x 100 Knicks, maior vitória da franquia (NBA.com, FanDuel)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-26"
+    },
+    {
+      "fato": "Adivinha quem é: Hal Greer, 21.586 pontos, título de 1967, 10 All-Star (NBA.com)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-26"
+    },
+    {
+      "fato": "Stories: Embiid volta domingo; palpite Clippers x 76ers",
+      "canal": "instagram story",
+      "data": "2026-12-26"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-26 07:52 em andamento",
+    "manha": "2026-12-26 07:52 feito: dia seguinte a jogo, sem jogo hoje (Clippers domingo 23h). Placar já saíra na conversa. Raio-X 12h nos três canais; story 11h; número 62 (Natal de 1960) X e Instagram 16h, TikTok 18h; reel Adivinha quem é (Hal Greer) X e Instagram 19h30, TikTok 21h30; story 20h30; item de promoção na central; canais conectados. Fim 08:20.",
     "radar": "2026-12-25 17:51 feito: sem novidade (relatório de lesões igual ao da manhã: LeBron e Bona prováveis, Embiid e Hukporti fora, Lakers sem Luka; escalação ainda não publicada; nada novo na imprensa local desde 12h51); cola e aquecimento sem mudança; canais conectados. Fim 17:56.",
     "posjogo": "2026-12-25 21:46 feito pelo Claude na conversa (Lakers 104 x 126 76ers)",
     "aovivo": "2026-12-25: Lakers x 76ers completo pela conversa: 8 comentários ao vivo no X (19h08 a 21h28, com cartaz no intervalo; reta com jogo encaminhado, sem clutch) e placar 21h46 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2920,58 +2825,51 @@
     {
       "canal": "x, instagram, tiktok",
       "hora": "12:00",
-      "formato": "pré-jogo (X cartaz amarelo; Instagram carrossel de 4 abrindo com comparativo azul; TikTok carrossel de 3)",
-      "gancho": "Hoje tem 76ers: Lakers x 76ers no Natal",
-      "fato": "19h, ESPN 2 e Disney+; LeBron provável, Embiid fora, Lakers sem Luka (Sixers Wire, Lakers Daily); 23-7 x 19-11"
+      "formato": "Raio-X (X 4 imagens, Instagram carrossel de 5, TikTok carrossel de 4), capa amarela",
+      "gancho": "Raio-X: a virada do Natal saiu do contra-ataque",
+      "fato": "34 x 6 contra-ataque, 12 a 0 no 3º quarto após 79 x 72, 27 assistências em 46 cestas (Levick, Sportando)"
     },
     {
       "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story número branco",
-      "gancho": "0-2 sem Embiid",
-      "fato": "quem segura o garrafão"
-    },
-    {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "Na Filadélfia, manchete branca",
-      "gancho": "Por que a Filadélfia abraçou LeBron?",
-      "fato": "ESPN (McMenamin e Rhim): 43 anos sem título, Dawn Staley 'LeBron nos escolheu', Worthy e a sombra de Kobe"
+      "hora": "11:00",
+      "formato": "story azul com pergunta",
+      "gancho": "Embiid volta domingo?",
+      "fato": "reavaliado antes do Clippers (Kris Rhim via HoopsHype, Metro Philadelphia)"
     },
     {
       "canal": "x, instagram",
       "hora": "16:00",
-      "formato": "From Brazil, cartaz amarelo em inglês, @sixers",
-      "gancho": "From Brazil: Merry Christmas, Philly!",
-      "fato": "6 derrotas em 7, Natal às 19h no Brasil"
+      "formato": "número do dia azul (Instagram carrossel com pergunta)",
+      "gancho": "62 pontos: a maior vitória da história do 76ers foi num Natal",
+      "fato": "25/12/1960 Syracuse 162 x 100 Knicks (NBA.com, FanDuel)"
     },
     {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "Lakers x 76ers em números",
-      "fato": "117,1 x 110,3 pontos, 112,4 sofridos os dois, últimos 10 7 x 3 (ESPN)"
-    },
-    {
-      "canal": "x, instagram, tiktok",
-      "hora": "17:30 (TikTok 18:00)",
-      "formato": "reel arena (gancho amarelo X e TikTok, azul Instagram)",
-      "gancho": "Lakers sem Luka? Já doeu uma vez",
-      "fato": "5/2/2026 Lakers 119 x 115: Luka saiu no 2º quarto, 76ers abriu 14, Reaves 35 do banco (AP, Al Jazeera)"
-    },
-    {
-      "canal": "x",
+      "canal": "tiktok",
       "hora": "18:00",
-      "formato": "aquecimento, texto",
-      "gancho": "Falta 1 hora: Lakers x 76ers",
-      "fato": "6 derrotas em 7; palpite Lakers por 5"
+      "formato": "carrossel Você sabia?",
+      "gancho": "A maior vitória da história do 76ers foi num Natal",
+      "fato": "162 x 100 em 1960"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel Adivinha quem é, trilha pop, gancho amarelo",
+      "gancho": "Só fã raiz acerta: quem é?",
+      "fato": "Hal Greer, 21.586 pontos, título de 1967 (NBA.com)"
     },
     {
       "canal": "instagram story",
-      "hora": "18:00",
+      "hora": "20:30",
       "formato": "story amarelo",
-      "gancho": "Quem vence o Natal?",
-      "fato": "A) 76ers B) Lakers"
+      "gancho": "Clippers x 76ers: seu palpite?",
+      "fato": "domingo 23h"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "Adivinha quem é (mesmo vídeo)",
+      "gancho": "Só fã raiz acerta: quem é?",
+      "fato": "Hal Greer"
     }
   ],
   "fios": [
@@ -3081,8 +2979,8 @@
     },
     {
       "fio": "Sequência de derrotas",
-      "valor": "acabou em 4 (vitória sobre o Mavericks, 17/12)",
-      "ate": "jogo de 17/12",
+      "valor": "acabou em 2 (vitória sobre o Lakers no Natal, 25/12)",
+      "ate": "jogo de 25/12",
       "fonte": "Inquirer (Gina Mizell)",
       "ultimo_post": "17/12 (placar) e 18/12 (From Brazil)",
       "proximo_marco": "nova sequência de vitórias"
@@ -3129,12 +3027,12 @@
     },
     {
       "fio": "Sem Joel Embiid (lesão no tornozelo de 17/12)",
-      "valor": "0-2 (Hornets 107 x 96, Rockets 124 x 97); 19-11, seis derrotas em sete jogos",
-      "ate": "jogo de 23/12",
+      "valor": "1-2 (Hornets 107 x 96, Rockets 124 x 97, Lakers 104 x 126); 20-11",
+      "ate": "jogo de 25/12",
       "fonte": "placares do registro; box score (Yahoo Sports)",
       "ultimo_post": "24/12 (Raio-X)",
       "proximo_marco": "volta do Embiid ou vitória sem ele",
-      "obs": "23/12 contra o Rockets também sem LeBron (costas)"
+      "obs": "reavaliação antes do Clippers, 27/12 (Kris Rhim via HoopsHype; Metro Philadelphia)"
     },
     {
       "fio": "Rebotes nos jogos sem Embiid",
