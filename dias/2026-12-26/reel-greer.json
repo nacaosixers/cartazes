@@ -1,0 +1,5 @@
+{"cenas": [
+ {"papel": "amarelo", "linhas": [["Só fã raiz", "as", "vermelho", 300], ["acerta: quem é?", "an", "azul", 190]]},
+ {"papel": "branco", "kicker": "A pista", "numero": "21586", "rotulo": "pontos, o maior cestinha da história do 76ers"},
+ {"papel": "azul", "kicker": "Resposta", "linhas": [["Hal Greer", "as", "amarelo", 300]], "texto": "Campeão em 1967 ao lado de Wilt Chamberlain."}
+], "cta": true, "trilha": true, "estilo": "pop", "semente": 26}
