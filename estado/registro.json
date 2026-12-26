@@ -921,6 +921,12 @@
       "titulo": "Wire Report: prévia; Embiid listado como doença (diverge do Sixers Wire), médias divergentes da ESPN (não usadas)",
       "data": "2026-12-25",
       "status": "fonte da cola"
+    },
+    {
+      "url": "https://inquirer.com/sixers/sixers-lakers-lebron-james-tyrese-maxey-christmas-day-20261226.html",
+      "titulo": "Chris Hine (Inquirer, 26/12): vitória do Natal pode tirar o time da crise; transição 147,6 x meia quadra 76,6 por 100 posses; Maxey cansado de perder; Brown hábitos de vencedor; Embiid fora (tornozelo). Hine diz 32 pontos de contra-ataque, LeBron 34",
+      "data": "2026-12-26",
+      "status": "agendado (radar 12h51: X 13h10, carrossel Instagram 14h)"
     }
   ],
   "curiosidades": [
@@ -2810,11 +2816,16 @@
       "fato": "Stories: Embiid volta domingo; palpite Clippers x 76ers",
       "canal": "instagram story",
       "data": "2026-12-26"
+    },
+    {
+      "fato": "Na Filadélfia: Hine (Inquirer) contra-ataque 147,6 x ataque armado 76,6 por 100 posses; Maxey cansado de perder; Brown hábitos de vencedor",
+      "canal": "x, instagram",
+      "data": "2026-12-26"
     }
   ],
   "rodadas": {
     "manha": "2026-12-26 07:52 feito: dia seguinte a jogo, sem jogo hoje (Clippers domingo 23h). Placar já saíra na conversa. Raio-X 12h nos três canais; story 11h; número 62 (Natal de 1960) X e Instagram 16h, TikTok 18h; reel Adivinha quem é (Hal Greer) X e Instagram 19h30, TikTok 21h30; story 20h30; item de promoção na central; canais conectados. Fim 08:20.",
-    "radar": "2026-12-26 12:53 em andamento",
+    "radar": "2026-12-26 12:53 feito: Na Filadélfia (Chris Hine, Inquirer: correria 147,6 x ataque armado 76,6) no X 13h10 e carrossel no Instagram 14h; Instagram fecha o dia com 4 no feed; canais conectados. Fim 12:58.",
     "posjogo": "2026-12-25 21:46 feito pelo Claude na conversa (Lakers 104 x 126 76ers)",
     "aovivo": "2026-12-25: Lakers x 76ers completo pela conversa: 8 comentários ao vivo no X (19h08 a 21h28, com cartaz no intervalo; reta com jogo encaminhado, sem clutch) e placar 21h46 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
@@ -2871,6 +2882,13 @@
       "formato": "Adivinha quem é (mesmo vídeo)",
       "gancho": "Só fã raiz acerta: quem é?",
       "fato": "Hal Greer"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "13:10 / 14:00",
+      "formato": "manchete Opinião branca + pergunta azul (Instagram carrossel)",
+      "gancho": "76ers venceu o Natal correndo, mas o alerta ficou",
+      "fato": "147,6 x 76,6 por 100 posses (Chris Hine, Inquirer)"
     }
   ],
   "fios": [
