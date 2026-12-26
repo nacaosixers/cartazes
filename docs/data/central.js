@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 26/12, às 08h20",
+ "atualizado": "sábado, 26/12, às 12h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 7h51."
+  "texto": "Ligado. Última rodada: radar, 12h51."
  },
  "campanha": "20 vitórias e 11 derrotas; venceu o Lakers no Natal por 126 x 104; domingo tem Clippers x 76ers, 23h",
  "hoje": {
@@ -20,6 +20,17 @@ window.CENTRAL = {
     "ig": "Raio-X em carrossel de 5 (capa, 34 x 6, 12 a 0, 27 assistências, O que fica) com convite para mandar ao amigo.",
     "obs": "Fontes: Noah Levick (NBC Sports Philadelphia, via Yahoo), Sportando, Metro Philadelphia, Kyle Neubeck (PHLY).",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/raiox-capa.png"
+   },
+   {
+    "tipo": "Na Filadélfia: o alerta do ataque armado (Chris Hine, Inquirer)",
+    "status": "agendado",
+    "quando": "13h10 no X; 14h no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/2612-filadelfia-hine.png",
+    "arquivo": "filadelfia-hine.png",
+    "x": "76ers venceu o Natal correndo, mas o alerta ficou. Segundo Chris Hine, do Inquirer (análise): no contra-ataque o time fez 147,6 pontos a cada 100 posses; contra a defesa já arrumada, só 76,6. Contra o Clippers, domingo, dá para viver só de correria?",
+    "ig": "Carrossel: cartaz Opinião e pergunta (O que falta ao 76ers? A) jogada ensaiada B) arremesso de três C) Embiid de volta).",
+    "obs": "Radar 12h51. Fonte: Chris Hine, Philadelphia Inquirer, 26/12. Instagram fecha o dia com 4 posts no feed.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/filadelfia-hine.png"
    },
    {
     "tipo": "Número do dia: 62 pontos, a maior vitória da franquia (Natal de 1960)",
