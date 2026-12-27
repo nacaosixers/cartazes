@@ -46,11 +46,11 @@ T['x_comparativo']="""Clippers x 76ers em números: o 76ers tem 20-11 e é o 2º
 O Clippers faz 108,3 pontos por jogo e sofre 115,8. O 76ers faz 110,8 e sofre 112,1 (classificação da ESPN).
 
 Vitória com folga hoje?"""
-T['ig_1976']="""Você sabia? O 76ers e o Clippers só se enfrentaram uma vez nos playoffs, e a série acabou por 1 ponto. 🏀
+T['ig_1976']="""Você sabia? O 76ers e o Clippers só se enfrentaram uma vez nos playoffs, e o jogo decisivo acabou por 1 ponto. 🏀
 
 Foi em 1976, quando o Clippers ainda se chamava Buffalo Braves (o time só virou Clippers em 1978, ao se mudar para San Diego). Na primeira rodada, a série melhor de 3 foi para o jogo decisivo, na Filadélfia: Braves 124 x 123. Bob McAdoo fez 34 pontos; pelo 76ers, Fred Carter fez 32 e Doug Collins, 25 (Basketball-Reference e StatMuse).
 
-Hoje tem Clippers x 76ers, às 23h de Brasília.
+O reencontro é hoje, às 23h de Brasília.
 
 E hoje, quem vence: A) 76ers fácil, B) 76ers no sufoco ou C) Clippers? Comenta a letra.
 
@@ -71,7 +71,7 @@ Manda para o amigo que acha que o Maxey perdeu a mira.
 Quantas de três ele acerta hoje: A) poucas, B) 3 a 5 ou C) 6 ou mais? Comenta a letra.
 
 """+H_IG
-T['tt_reel']="""Da última vez no ginásio do Clippers, Maxey fez 29 pontos com 7 bolas de três: 76ers 128 x 113, em fevereiro (AP e ESPN). Hoje tem de novo, 23h de Brasília. Quantas de três ele acerta? Comenta a letra: A) poucas B) 3 a 5 C) 6 ou mais """+H_TT
+T['tt_reel']="""Da última vez no ginásio do Clippers, Maxey fez 29 pontos com 7 bolas de três: 76ers 128 x 113, em fevereiro (AP e ESPN). O reencontro é hoje, 23h de Brasília. Quantas de três ele acerta? Comenta a letra: A) poucas B) 3 a 5 C) 6 ou mais """+H_TT
 T['x_aquecimento']="""Falta 1 hora: Clippers x 76ers, 23h de Brasília. ⏰
 
 O 76ers (20-11) vem da vitória no Natal e deve jogar de novo sem Embiid, segundo o PhillyVoice. O Clippers (6-24) jogou ontem e perdeu por 22.

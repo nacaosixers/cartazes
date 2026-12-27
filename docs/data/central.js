@@ -1,80 +1,106 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "sábado, 26/12, às 12h58",
+ "atualizado": "domingo, 27/12, às 08h18",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h51."
+  "texto": "Ligado. Última rodada: manhã, 08h18."
  },
- "campanha": "20 vitórias e 11 derrotas; venceu o Lakers no Natal por 126 x 104; domingo tem Clippers x 76ers, 23h",
+ "campanha": "20 vitórias e 11 derrotas, segundo no Leste; hoje tem Clippers x 76ers, 23h de Brasília",
  "hoje": {
-  "data": "Sábado, 26/12",
-  "resumo": "Dia seguinte à virada no Natal: Raio-X ao meio-dia, os 62 pontos do Natal de 1960 à tarde e o Adivinha quem é (Hal Greer) à noite.",
+  "data": "Domingo, 27/12",
+  "resumo": "Dia de jogo em Los Angeles: agenda às 11h, pré-jogo ao meio-dia com Embiid improvável, a série de 1976 à tarde e o reel do Maxey às 18h.",
   "itens": [
    {
-    "tipo": "Raio-X: Lakers 104 x 126 76ers",
+    "tipo": "Agenda: 27/12 a 10/1",
     "status": "agendado",
-    "quando": "12h no X (4 imagens), no Instagram (carrossel de 5) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/2612-raiox-capa.png",
-    "arquivo": "raiox-capa.png",
-    "x": "Raio-X de Lakers 104 x 126 76ers: a virada do Natal saiu do contra-ataque. 34 x 6 em pontos de contra-ataque, 12 a 0 no 3º quarto quando o Lakers vencia por 79 a 72 e 27 assistências em 46 cestas.\n\nO que mais pesou: a correria ou a bola rodando?",
-    "ig": "Raio-X em carrossel de 5 (capa, 34 x 6, 12 a 0, 27 assistências, O que fica) com convite para mandar ao amigo.",
-    "obs": "Fontes: Noah Levick (NBC Sports Philadelphia, via Yahoo), Sportando, Metro Philadelphia, Kyle Neubeck (PHLY).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/raiox-capa.png"
+    "quando": "11h no X e no Instagram",
+    "img": "img/hoje/2712-agenda.png",
+    "arquivo": "agenda.png",
+    "x": "Agenda do 76ers: 3 dos próximos 4 jogos são contra as 3 piores campanhas da NBA. 🗓️\n\nHoje, 23h de Brasília: Clippers x 76ers. Depois, Kings na madrugada de quarta e Bucks no dia 1º, com o Suns no meio (classificação da ESPN).\n\nHora de embalar?",
+    "ig": "Mesma agenda, com os 4 jogos da viagem e a pergunta: quantas vitórias nesses 4?",
+    "obs": "Kings 4-25, Bucks 5-27 e Clippers 6-24: as 3 piores campanhas (classificação da ESPN; CBS Sports para o Clippers).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/agenda.png"
    },
    {
-    "tipo": "Na Filadélfia: o alerta do ataque armado (Chris Hine, Inquirer)",
+    "tipo": "Pré-jogo: Clippers x 76ers, 23h",
     "status": "agendado",
-    "quando": "13h10 no X; 14h no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/2612-filadelfia-hine.png",
-    "arquivo": "filadelfia-hine.png",
-    "x": "76ers venceu o Natal correndo, mas o alerta ficou. Segundo Chris Hine, do Inquirer (análise): no contra-ataque o time fez 147,6 pontos a cada 100 posses; contra a defesa já arrumada, só 76,6. Contra o Clippers, domingo, dá para viver só de correria?",
-    "ig": "Carrossel: cartaz Opinião e pergunta (O que falta ao 76ers? A) jogada ensaiada B) arremesso de três C) Embiid de volta).",
-    "obs": "Radar 12h51. Fonte: Chris Hine, Philadelphia Inquirer, 26/12. Instagram fecha o dia com 4 posts no feed.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/filadelfia-hine.png"
-   },
-   {
-    "tipo": "Número do dia: 62 pontos, a maior vitória da franquia (Natal de 1960)",
-    "status": "agendado",
-    "quando": "16h no X e no Instagram (carrossel com pergunta); 18h no TikTok (carrossel)",
-    "img": "img/hoje/2612-numero-62.png",
-    "arquivo": "numero-62.png",
-    "x": "62 pontos: a maior vitória da história do 76ers foi num Natal. 🎄\n\nEm 25/12/1960, o Syracuse Nationals, o time que virou o 76ers, fez 162 x 100 no Knicks. Hal Greer e Dave Gambee marcaram 24 cada, segundo o NBA.com.\n\nAlguém aí lembrava dessa?",
-    "ig": "Mesmo fato, com a pergunta: qual Natal foi mais bonito, 1960 ou a virada de ontem?",
-    "obs": "Duas fontes: NBA.com (Sixers History) e FanDuel Research.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/numero-62.png"
-   },
-   {
-    "tipo": "Reel Adivinha quem é: Hal Greer",
-    "status": "agendado",
-    "quando": "19h30 no X e no Instagram (Reel); 21h30 no TikTok",
-    "img": "img/hoje/2612-reel-greer.capa.png",
-    "arquivo": "reel-greer.mp4",
-    "x": "Só fã raiz acerta: quem é o maior cestinha da história do 76ers? 🏀",
-    "ig": "21.586 pontos, título de 1967 com Wilt, 10 jogos das estrelas seguidos.",
-    "obs": "Trilha pop, 12,8 s, capa_ms 500. Fonte: NBA.com (perfil e ranking de cestinhas).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/reel-greer.mp4"
+    "quando": "12h no X; 12h30 no Instagram (carrossel de 4 com Na Filadélfia, comparativo e palpite); 12h no TikTok (carrossel de 3)",
+    "img": "img/hoje/2712-prejogo-clippers.png",
+    "arquivo": "prejogo-clippers.png",
+    "x": "Hoje tem 76ers: Clippers x 76ers, 23h de Brasília, no NBA League Pass. 🏀\n\nJoel Embiid (tornozelo) é improvável, segundo o PhillyVoice. O Clippers tem 6-24 e perdeu ontem para o Grizzlies por 122 x 100 (CBS Sports). O 76ers tem 20-11.\n\nQuem decide hoje?",
+    "ig": "Carrossel com o palpite na última foto; legenda pede o placar.",
+    "obs": "Sem TV no Brasil confirmada: NBA League Pass. Embiid improvável (relatório da NBA, PhillyVoice); Clippers sem Garland, Beal, Jordan Miller e Isaiah Jackson (Hoops Nightly).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/prejogo-clippers.png"
    },
    {
     "tipo": "Stories do Instagram",
     "status": "agendado",
-    "quando": "11h (Embiid volta domingo?) e 20h30 (palpite para Clippers x 76ers)",
-    "img": "img/hoje/2612-story-embiid.png",
-    "arquivo": "story-embiid.story.png",
-    "obs": "Reavaliação do Embiid antes do Clippers: Kris Rhim (via HoopsHype) e Metro Philadelphia.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-26/story-embiid.story.png"
+    "quando": "13h30 (segundo no Leste) e 22h (o Clippers jogou ontem)",
+    "img": "img/hoje/2712-story-leste.png",
+    "arquivo": "story-leste.png",
+    "obs": "20-11 com 4-6 nos últimos 10 (ESPN); Clippers perdeu por 22 para o Grizzlies na véspera (CBS Sports).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/story-leste.png"
    },
    {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, entre 18h e 20h",
-    "img": "img/hoje/2612-raiox-capa.png",
-    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: o vitrine Adivinha quem é (Julius Erving, 22/12), o placar do Natal em carrossel (25/12, 21h46), o carrossel LeBron 525 pontos no Natal (24/12) e o carrossel do pré-jogo do Natal (25/12). Por quê: os três carrosséis tiveram 2,8 a 2,9 segundos assistidos em média, o dobro dos vídeos do período (1,3 a 1,7 s); o do LeBron teve 254 visualizações, o maior número da semana.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-22/reel-drj-amarelo.mp4",
-    "linkTexto": "Ver o vídeo"
+    "tipo": "Você sabia? 1976, o único duelo de playoffs com o Clippers",
+    "status": "agendado",
+    "quando": "15h no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/2712-numero-1976.png",
+    "arquivo": "numero-1976.png",
+    "ig": "Buffalo Braves (hoje Clippers) 2-1; jogo 3 na Filadélfia, 124 x 123. McAdoo 34, Fred Carter 32, Doug Collins 25.",
+    "obs": "Duas fontes: Basketball-Reference e StatMuse.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/numero-1976.png"
+   },
+   {
+    "tipo": "Na Filadélfia: Embiid sem bota e na viagem inteira",
+    "status": "agendado",
+    "quando": "15h30 no X (também nos carrosséis do Instagram e do TikTok)",
+    "img": "img/hoje/2712-manchete-embiid-viagem.png",
+    "arquivo": "manchete-embiid-viagem.png",
+    "x": "Joel Embiid deve perder o 4º jogo seguido, mas há um sinal bom. 🩹\n\nAdam Aaronson, do PhillyVoice: ele aparece como improvável contra o Clippers, mas já não usa a bota ortopédica e deve seguir com o time pelos 5 jogos da viagem.\n\nVolta contra o Kings ou o Suns?",
+    "obs": "Fonte: Adam Aaronson, PhillyVoice, 26/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/manchete-embiid-viagem.png"
+   },
+   {
+    "tipo": "O confronto em números",
+    "status": "agendado",
+    "quando": "16h30 no X",
+    "img": "img/hoje/2712-comparativo-clippers-branco.png",
+    "arquivo": "comparativo-clippers-branco.png",
+    "x": "Clippers x 76ers em números: o 76ers tem 20-11 e é o 2º do Leste; o Clippers tem 6-24 e é o 14º do Oeste. 📊\n\nO Clippers faz 108,3 pontos por jogo e sofre 115,8. O 76ers faz 110,8 e sofre 112,1 (classificação da ESPN).\n\nVitória com folga hoje?",
+    "obs": "Classificação da ESPN (26/12) e CBS Sports.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/comparativo-clippers-branco.png"
+   },
+   {
+    "tipo": "Reel: Maxey em LA? Lembra dessa noite",
+    "status": "agendado",
+    "quando": "18h no X (gancho azul), no Instagram (Reel) e no TikTok (gancho amarelo)",
+    "img": "img/hoje/2712-reel-maxey.png",
+    "arquivo": "reel-maxey-amarelo.mp4",
+    "x": "Maxey em LA? Lembra dessa noite. 🎯\n\nEm 2/2/2026, no ginásio do Clippers, Tyrese Maxey fez 29 pontos com 7 bolas de três, e o 76ers venceu por 128 x 113 (AP e ESPN).\n\nHoje, 23h de Brasília. Quantas de três ele acerta?",
+    "ig": "Com Barlow 26 e 16 naquela noite, o aperto de dezembro (20% de três, Kris Rhim, ESPN) e o convite para mandar ao amigo.",
+    "obs": "Trilha trap, 12,8 s, capa_ms 500. Fontes: AP (Fox Sports) e ESPN, 2/2/2026.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-27/reel-maxey-amarelo.mp4"
+   },
+   {
+    "tipo": "Aquecimento (1 hora antes)",
+    "status": "agendado",
+    "quando": "22h no X",
+    "x": "Falta 1 hora: Clippers x 76ers, 23h de Brasília. ⏰\n\nO 76ers (20-11) vem da vitória no Natal e deve jogar de novo sem Embiid, segundo o PhillyVoice. O Clippers (6-24) jogou ontem e perdeu por 22.\n\nPalpite da Nação (opinião): 76ers por 12. Comentários ao vivo aqui.",
+    "obs": "Se o relatório de lesões mudar, o radar corrige com edit_post."
    }
   ]
  },
- "cola": null,
+ "cola": {
+  "jogo": "Clippers x 76ers, 23h de Brasília, Intuit Dome",
+  "pontos": [
+   "76ers 20-11, segundo do Leste, 4-6 nos últimos 10; venceu o Lakers no Natal por 126 x 104 (Maxey 29; LeBron 24, 12 rebotes e 6 assistências; Edgecombe 21). Fontes: NBA.com e ESPN.",
+   "Clippers 6-24, 14º do Oeste; perdeu ontem para o Grizzlies por 122 x 100 e joga a segunda noite seguida. Faz 108,3 pontos por jogo e sofre 115,8 (ESPN, CBS).",
+   "Desfalques: Embiid improvável (tornozelo, seria o 4º jogo seguido fora), Hukporti fora. Clippers: Garland, Beal, Jordan Miller e Isaiah Jackson fora (Hoops Nightly, PhillyVoice). Bona segue titular e Barlow ganha minutos (NBC Sports).",
+   "Confronto: o 76ers venceu os 2 últimos (110 x 108 em 17/11/2025; 128 x 113 em 2/2/2026, Maxey 29 com 7 de três, Barlow 26 e 16). Única série de playoffs: 1976, Braves 2-1.",
+   "Roteiro: 1) começo: o 76ers corre como no Natal? 2) intervalo: rebote sem Embiid; 3) terceiro quarto: Maxey de três; 4) fim: vantagem contra um time na segunda noite seguida."
+  ]
+ },
  "jogos": [
   {
    "d": "DOM 27/12",
@@ -110,6 +136,18 @@ window.CENTRAL = {
    "d": "QUA 06/01",
    "j": "76ers x Thunder",
    "h": "21h30",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "SEX 08/01",
+   "j": "76ers x Heat",
+   "h": "21h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "DOM 10/01",
+   "j": "Raptors x 76ers",
+   "h": "20h",
    "o": "NBA League Pass"
   }
  ],
