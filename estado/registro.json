@@ -1,12 +1,6 @@
 {
   "placares": [
     {
-      "jogo": "Pacers 87 x 111 76ers",
-      "data_jogo": "2026-11-27",
-      "publicado": "2026-11-28: X 00h03 (cartaz), Instagram feed em carrossel de 4 (placar, 5 de 37 de três do Pacers, campanha, pergunta) e story 00h03, TikTok em carrossel de 3 00h03, feitos pelo Claude na conversa",
-      "obs": "Copa NBA: vitória dá as quartas pela primeira vez (Noah Levick, NBC Sports Philadelphia). 8 comentários ao vivo no X e o placar (clutch pulado, maior vantagem 32). LeBron 21, Simons 19, Embiid 14 e 11. 76ers 16-4."
-    },
-    {
       "jogo": "Rockets 131 x 93 76ers",
       "data_jogo": "2026-11-28",
       "publicado": "2026-11-29: X 12h24 (cartaz), Instagram feed em carrossel de 4 (placar, 32 pontos de contra-ataque, campanha, pergunta) e story 12h25, TikTok em carrossel de 3 12h25, feitos pelo Claude na conversa, com 12 horas de atraso",
@@ -81,12 +75,6 @@
   ],
   "raiox": [
     {
-      "jogo": "Pacers 87 x 111 76ers",
-      "data_jogo": "2026-11-27",
-      "tiktok": "2026-11-28 11h30 (carrossel)",
-      "carrossel": "2026-11-28 11h30"
-    },
-    {
       "jogo": "Rockets 131 x 93 76ers",
       "data_jogo": "2026-11-28",
       "tiktok": "2026-11-29 13h45 (carrossel)",
@@ -145,21 +133,15 @@
       "data_jogo": "2026-12-25",
       "carrossel": "2026-12-26 12h (X 4 imagens, Instagram 5)",
       "tiktok": "2026-12-26 12h (carrossel)"
+    },
+    {
+      "jogo": "Clippers 117 x 119 76ers",
+      "data_jogo": "2026-12-27",
+      "carrossel": "2026-12-28 12h (X 4 imagens, Instagram 5)",
+      "tiktok": "2026-12-28 12h (carrossel)"
     }
   ],
   "noticias": [
-    {
-      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injury-update-jaylen-brown-joel-embiid-nba-cup/769769/",
-      "titulo": "Noah Levick: Brown fora contra o Pacers; vitória dá as quartas inéditas, derrota elimina",
-      "data": "2026-11-27",
-      "status": "usado (pré-jogo e Na Filadélfia)"
-    },
-    {
-      "url": "https://www.nba.com/pacers/news/preview-pacers-76ers-261127",
-      "titulo": "Prévia do Pacers (Madie Chandler-Donahue): 6-12, Siakam 23, Haliburton fora, 3-2 do 76ers sem Embiid",
-      "data": "2026-11-27",
-      "status": "usado (comparativo, reel, story, cola)"
-    },
     {
       "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-lebron-james-wont-play-saturday-541264/",
       "titulo": "LeBron, Embiid e Brown fora contra o Rockets (Kris Rhim, ESPN; CBS Sports, Heavy, NBC Sports)",
@@ -885,6 +867,24 @@
       "titulo": "Hoops Nightly: prévia, 21h ET, desfalques do Clippers (Garland, Beal, Miller, Jackson), sem TV nacional",
       "data": "2026-12-27",
       "status": "fonte da cola"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-clippers-analysis-tyrese-maxey-joel-embiid/777074/",
+      "titulo": "Noah Levick (NBC Sports Philadelphia, 27/12): observações; 15-1 no clutch, Brown 3 de 18 de três em 5 jogos, 4 de 14 no 2º quarto, Bona 3 tocos",
+      "data": "2026-12-28",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
+      "titulo": "Kris Rhim (ESPN, 28/12): desafio de Embiid (12 bolas de três, Hanlen 15), 19,4% em dezembro, 18 erros seguidos; Embiid não 100%; Kings 4-26",
+      "data": "2026-12-28",
+      "status": "usado no reel 19h30 e no Raio-X"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/lebron-james-nba-los-angeles-clippers-lakers-christmas-joel-embiid-20261227.html",
+      "titulo": "Gina Mizell (Inquirer, 27/12): LeBron fora (lombar e ciático), também fora em 23/12; não jogou as duas noites de back-to-back nesta temporada; Kings e Suns em noites seguidas",
+      "data": "2026-12-28",
+      "status": "usado no story e no Raio-X"
     }
   ],
   "curiosidades": [
@@ -1031,13 +1031,17 @@
     {
       "tema": "Você sabia? Único duelo de playoffs com o Clippers: 1976, Braves 124 x 123 no jogo 3",
       "data": "2026-12-27"
+    },
+    {
+      "tema": "Número do dia: 16-6 com Embiid, 5-5 sem",
+      "data": "2026-12-28"
+    },
+    {
+      "tema": "Adivinha quem é: Charles Barkley",
+      "data": "2026-12-28"
     }
   ],
   "reels": [
-    {
-      "tema": "Duelo da noite: Maxey x Siakam (Pacers)",
-      "data": "2026-11-27"
-    },
     {
       "tema": "Quartas da Copa: Hawks x 76ers, 4/12, 21h em Atlanta",
       "data": "2026-11-28"
@@ -1165,14 +1169,13 @@
     {
       "tema": "Maxey em LA? Lembra dessa noite (2/2/2026, 29 pontos, 7 de três, 128 x 113)",
       "data": "2026-12-27"
+    },
+    {
+      "tema": "O desafio de Embiid a Maxey (12 bolas de três; 7 de 14 e 39)",
+      "data": "2026-12-28"
     }
   ],
   "prejogos": [
-    {
-      "jogo": "Pacers x 76ers",
-      "data": "2026-11-27",
-      "publicado": "X, Instagram e TikTok 12h"
-    },
     {
       "jogo": "Rockets x 76ers",
       "data": "2026-11-28",
@@ -1245,16 +1248,6 @@
     }
   ],
   "tiktok": [
-    {
-      "formato": "Carrossel",
-      "tema": "Pré-jogo Pacers x 76ers: capa, comparativo, prejogo, Na Filadélfia, palpite",
-      "data": "2026-11-27"
-    },
-    {
-      "formato": "Reel",
-      "tema": "Duelo Maxey x Siakam",
-      "data": "2026-11-27"
-    },
     {
       "formato": "Carrossel",
       "tema": "Raio-X Pacers: 30 a 14, Barlow 6 de 7, LeBron 11 de 17",
@@ -1629,6 +1622,21 @@
       "formato": "Reel",
       "tema": "Maxey em LA? 7 de três em 2/2/2026",
       "data": "2026-12-27"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Clippers 117 x 119 76ers (3 números)",
+      "data": "2026-12-28"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "16-6 com Embiid, 5-5 sem",
+      "data": "2026-12-28"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Charles Barkley",
+      "data": "2026-12-28"
     }
   ],
   "agendas": [
@@ -1654,11 +1662,6 @@
     }
   ],
   "trilhas": [
-    {
-      "estilo": "trap",
-      "video": "reel-duelo-pacers.mp4",
-      "data": "2026-11-27"
-    },
     {
       "estilo": "arena",
       "video": "reel-quartas.mp4",
@@ -1828,34 +1831,19 @@
       "estilo": "trap",
       "video": "reel-maxey-amarelo.mp4 e reel-maxey-azul.mp4",
       "data": "2026-12-27"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-desafio-amarelo.mp4 e reel-desafio-azul.mp4",
+      "data": "2026-12-28"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-barkley.mp4",
+      "data": "2026-12-28"
     }
   ],
   "fatos": [
-    {
-      "fato": "Copa NBA: vitória sobre o Pacers dá as quartas pela primeira vez, derrota elimina (Noah Levick, NBC Sports Philadelphia); Brown fora, Embiid dúvida",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-27"
-    },
-    {
-      "fato": "Comparativo Pacers x 76ers: 15-4 x 6-12, 7 x 4 nos últimos 10, 76ers 2-0 na temporada (114 x 109 e 131 x 124) (NBA.com)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-27"
-    },
-    {
-      "fato": "Duelo Maxey x Siakam: Maxey 27 nos dois jogos contra o Pacers, Siakam 23 por jogo e cestinha há 9 jogos (NBA.com)",
-      "canal": "x, instagram, tiktok",
-      "data": "2026-11-27"
-    },
-    {
-      "fato": "From Brazil: Maxey 30 e primeiro triplo-duplo de LeBron pelo 76ers (111 x 104 Heat)",
-      "canal": "x, instagram",
-      "data": "2026-11-27"
-    },
-    {
-      "fato": "3-2 sem Embiid nesta temporada (NBA.com)",
-      "canal": "instagram story",
-      "data": "2026-11-27"
-    },
     {
       "fato": "LeBron (lombar), Embiid (pé direito) e Brown (coxa) fora contra o Rockets, segunda noite seguida (Kris Rhim, ESPN)",
       "canal": "x, instagram, tiktok",
@@ -2785,10 +2773,35 @@
       "fato": "Stories: segundo no Leste com 4-6 nos últimos 10; Clippers jogou ontem",
       "canal": "instagram story",
       "data": "2026-12-27"
+    },
+    {
+      "fato": "Raio-X Clippers 117 x 119: 15-1 no clutch, 4 de 14 no apagão do 2º quarto, Brown 3 de 18 de três desde a volta (NBC Sports Philadelphia, Levick); Maxey 19,4% em dezembro, Embiid não 100% (ESPN Rhim)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-28"
+    },
+    {
+      "fato": "Número do dia: 16-6 com Embiid, 5-5 sem (NBC Sports Philadelphia, Zach Carey, mais o jogo de 27/12)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-28"
+    },
+    {
+      "fato": "Reel: desafio de Embiid, 12 bolas de três, Hanlen subiu para 15; Maxey 7 de 14 e 39 pontos (ESPN, Kris Rhim)",
+      "canal": "x, instagram",
+      "data": "2026-12-28"
+    },
+    {
+      "fato": "Adivinha quem é: Charles Barkley (escolha 5 de 1984, 14,6 rebotes em 1986-87, trocado para o Suns em 1992, MVP 1993)",
+      "canal": "tiktok",
+      "data": "2026-12-28"
+    },
+    {
+      "fato": "Stories: Kings 4-26 vitória fácil; LeBron fora de 2 dos 3 últimos (lombar)",
+      "canal": "instagram story",
+      "data": "2026-12-28"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-28 07:52 em andamento",
+    "manha": "2026-12-28 07:51 feito: dia seguinte a jogo, sem jogo hoje (Kings x 76ers quarta 0h). Placar já tinha saído 1h28. Story 11h e 20h30; Raio-X 12h nos três; número do dia (16-6 com Embiid) X e Instagram 16h, TikTok 18h; reel do desafio de Embiid a Maxey X e Instagram 19h30; Adivinha quem é Barkley TikTok 21h30. Instagram sem reel extra (o vídeo de ontem já saiu lá): carrossel do número às 16h. Balanço da semana 21 a 27/12 na central; promoção indicada. Rebotes e segunda chance fora do Raio-X: o box score da ESPN não abriu. Canais conectados. Fim 08:22.",
     "radar": "2026-12-27 17:51 feito: sem novidade desde as 12h51 (Embiid segue duvidoso; PhillyVoice e Inquirer sem matéria nova; Gameday Penn/Yahoo fala em ruptura de Aquiles do Hukporti, fonte única e contra o que o registro tem, não usado). Cola sem mudança. Canais conectados. Nada agendado. Fim 18:00.",
     "posjogo": "2026-12-28 01:28 feito pelo Claude na conversa (Clippers 117 x 119 76ers)",
     "aovivo": "2026-12-27: Clippers x 76ers completo pela conversa: 8 comentários ao vivo no X (23h09 a 1h11, com cartaz no intervalo; o do meio do 2º quarto não saiu porque o momento passou) e placar 1h28 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2799,90 +2812,62 @@
   },
   "plano": [
     {
-      "canal": "x, instagram",
-      "hora": "11:00",
-      "formato": "agenda azul",
-      "gancho": "3 dos próximos 4 jogos contra as 3 piores campanhas da NBA",
-      "fato": "Kings 4-25, Bucks 5-27, Clippers 6-24 (ESPN, CBS)"
-    },
-    {
-      "canal": "x",
-      "hora": "12:00",
-      "formato": "prejogo amarelo",
-      "gancho": "Hoje tem 76ers: Clippers x 76ers, 23h",
-      "fato": "Embiid improvável (PhillyVoice); Clippers 6-24, perdeu ontem 122 x 100 (CBS)"
-    },
-    {
-      "canal": "instagram",
-      "hora": "12:30",
-      "formato": "carrossel prejogo, manchete, comparativo, palpite",
-      "gancho": "Hoje tem 76ers",
-      "fato": "idem"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "12:00",
-      "formato": "carrossel comparativo azul, prejogo, manchete",
-      "gancho": "Onde assistir 76ers hoje",
-      "fato": "20-11 x 6-24"
-    },
-    {
       "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "story azul",
-      "gancho": "Segundo no Leste",
-      "fato": "20-11, 4-6 nos últimos 10 (ESPN)"
-    },
-    {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "carrossel Você sabia? azul + pergunta",
-      "gancho": "Único duelo de playoffs com o Clippers acabou por 1 ponto",
-      "fato": "1976, Braves 124 x 123 no jogo 3 (Basketball-Reference, StatMuse)"
-    },
-    {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete Notícia branca",
-      "gancho": "Embiid deve perder o 4º jogo, mas há sinal bom",
-      "fato": "sem bota, viaja os 5 jogos (Adam Aaronson, PhillyVoice)"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "Clippers x 76ers em números",
-      "fato": "20-11 x 6-24; 110,8/112,1 x 108,3/115,8 (ESPN)"
+      "hora": "11:00",
+      "formato": "story amarelo",
+      "gancho": "Kings 4-26, vitória fácil?",
+      "fato": "Kings 4-26 (ESPN)"
     },
     {
       "canal": "x, instagram, tiktok",
-      "hora": "18:00",
-      "formato": "reel trap (X azul, Instagram e TikTok amarelo)",
-      "gancho": "Maxey em LA? Lembra dessa noite",
-      "fato": "2/2/2026 76ers 128 x 113, Maxey 29 com 7 de três (AP, ESPN)"
+      "hora": "12:00",
+      "formato": "Raio-X (capa azul, 3 numero, lista)",
+      "gancho": "Raio-X Clippers 117 x 119 76ers",
+      "fato": "15-1 no clutch; 4 de 14 no 2º quarto; Brown 3 de 18 de três (NBC)"
     },
     {
-      "canal": "x",
-      "hora": "22:00",
-      "formato": "aquecimento texto",
-      "gancho": "Falta 1 hora",
-      "fato": "palpite 76ers por 12"
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "numero azul (Instagram carrossel com capa amarela e pergunta)",
+      "gancho": "16-6 com Embiid",
+      "fato": "16-6 com Embiid, 5-5 sem (NBC Zach Carey + jogo)"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "18:00",
+      "formato": "carrossel amarelo",
+      "gancho": "76ers com Embiid: 16-6",
+      "fato": "idem"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel house (X amarelo, Instagram azul)",
+      "gancho": "O desafio de Embiid a Maxey",
+      "fato": "desafio de 12 bolas de três, Hanlen 15; Maxey 7 de 14 e 39 (ESPN Rhim)"
     },
     {
       "canal": "instagram story",
-      "hora": "22:00",
-      "formato": "story amarelo",
-      "gancho": "O Clippers jogou ontem",
-      "fato": "perdeu por 22 para o Grizzlies, back-to-back (CBS, PhillyVoice)"
+      "hora": "20:30",
+      "formato": "story azul",
+      "gancho": "LeBron fora de 2 dos 3 últimos",
+      "fato": "lombar e ciático (Inquirer)"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "Adivinha quem é, lofi, gancho azul",
+      "gancho": "Quem é essa lenda do 76ers?",
+      "fato": "Charles Barkley: escolha 5 em 1984, 14,6 rebotes em 1986-87, Suns 1992, MVP 1993 (NBA.com, Wikipedia)"
     }
   ],
   "fios": [
     {
       "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-      "valor": "14-1",
-      "ate": "jogo de 17/12 (Mavericks)",
-      "fonte": "Inquirer (Chris Hine) e NBC Sports Philadelphia, 17/12",
-      "ultimo_post": "14-1 em 18/12 (reel no X e no Instagram, carrossel no TikTok)",
+      "valor": "15-1",
+      "ate": "jogo de 27/12 (Clippers)",
+      "fonte": "NBC Sports Philadelphia (Noah Levick), 27/12",
+      "ultimo_post": "15-1 em 28/12 (Raio-X)",
       "proximo_marco": "20 vitórias ou melhor campanha da liga com fonte"
     },
     {
@@ -2991,16 +2976,16 @@
     },
     {
       "fio": "Maxey nas bolas de três",
-      "valor": "voltou a acertar em 14/12 (1 de 5), a primeira desde 2/12",
-      "ate": "jogo de 14/12 (Magic)",
-      "fonte": "box score da ESPN e NBC Sports Philadelphia",
-      "ultimo_post": "15/12 (apoio no Raio-X)",
-      "proximo_marco": "um jogo bom de três"
+      "valor": "7 de 14 em 27/12 (recorde de tentativas e de pontos na temporada, 39), depois de 19,4% em dezembro e 18 erros seguidos",
+      "ate": "jogo de 27/12",
+      "fonte": "ESPN (Kris Rhim)",
+      "ultimo_post": "28/12 (reel e Raio-X)",
+      "proximo_marco": "sequência de jogos bons de três"
     },
     {
       "fio": "Lugar no Leste",
-      "valor": "segundo, 20-11 (empatado com o Heat); Celtics 23-8 (10 seguidas)",
-      "ate": "jogos de 25/12",
+      "valor": "21-11 depois de 27/12 (posição não conferida nesta rodada)",
+      "ate": "jogo de 27/12",
       "fonte": "classificação da ESPN, 26/12",
       "ultimo_post": "27/12 (story e comparativo)",
       "proximo_marco": "voltar ao primeiro lugar"
@@ -3031,11 +3016,11 @@
     },
     {
       "fio": "Sem Joel Embiid (lesão no tornozelo de 17/12)",
-      "valor": "1-2 (Hornets 107 x 96, Rockets 124 x 97, Lakers 104 x 126); 20-11",
-      "ate": "jogo de 25/12",
-      "fonte": "placares do registro; box score (Yahoo Sports)",
-      "ultimo_post": "24/12 (Raio-X)",
-      "proximo_marco": "volta do Embiid ou vitória sem ele",
+      "valor": "acabou em 1-2; Embiid voltou em 27/12 (16 pontos, 10 rebotes); 16-6 com ele e 5-5 sem na temporada",
+      "ate": "jogo de 27/12",
+      "fonte": "NBC Sports Philadelphia (Zach Carey) mais o placar",
+      "ultimo_post": "28/12 (número do dia)",
+      "proximo_marco": "só volta se ele se machucar de novo",
       "obs": "improvável contra o Clippers (relatório da NBA, PhillyVoice 26/12); sem bota, viaja os 5 jogos"
     },
     {
@@ -3045,100 +3030,19 @@
       "fonte": "box score (Yahoo Sports, Wire Report) e Raio-X de 22/12",
       "ultimo_post": "24/12 (Raio-X)",
       "proximo_marco": "ganhar o rebote de novo"
+    },
+    {
+      "fio": "Jaylen Brown nas bolas de três desde a volta da lesão na coxa",
+      "valor": "3 de 18 em 5 jogos",
+      "ate": "jogo de 27/12",
+      "fonte": "NBC Sports Philadelphia (Noah Levick)",
+      "ultimo_post": "28/12 (Raio-X)",
+      "proximo_marco": "voltar a acertar ou 0 de 20+"
     }
   ],
   "fila_pautas": [],
-  "promovidos": [
-    {
-      "canal": "tiktok",
-      "video": "tiktok-adivinha-iverson.mp4",
-      "data": "2026-11-13"
-    },
-    {
-      "canal": "tiktok",
-      "video": "reel-raiox-raptors-v3.mp4",
-      "data": "2026-11-13"
-    },
-    {
-      "canal": "tiktok",
-      "video": "tiktok-explicando-76ers (Quem é quem no 76ers)",
-      "data": "2026-11-14"
-    },
-    {
-      "canal": "tiktok",
-      "video": "reel-comeco-3-numeros (O começo do 76ers em 3 números)",
-      "data": "2026-11-14"
-    },
-    {
-      "canal": "tiktok",
-      "video": "tiktok-posjogo-pacers.mp4",
-      "data": "2026-11-15"
-    },
-    {
-      "canal": "instagram",
-      "video": "Raio-X 76ers 123 x 112 Raptors (capa)",
-      "data": "2026-11-13"
-    },
-    {
-      "canal": "tiktok",
-      "video": "mais 1 post no pedido de 14/11, não identificado no print",
-      "data": "2026-11-14"
-    },
-    {
-      "canal": "tiktok",
-      "video": "carrossel 8-0 nos jogos apertados",
-      "data": "2026-11-14"
-    },
-    {
-      "canal": "tiktok",
-      "video": "tiktok-posjogo-nets (placar em vídeo Nets 123 x 135 76ers)",
-      "data": "2026-11-17"
-    },
-    {
-      "canal": "tiktok",
-      "video": "Raio-X de Nets 123 x 135 76ers",
-      "data": "2026-11-17"
-    },
-    {
-      "canal": "tiktok",
-      "video": "carrossel 10-0 nos jogos apertados",
-      "data": "2026-11-17"
-    },
-    {
-      "canal": "tiktok",
-      "video": "Adivinha quem é: só fã raiz acerta (vitrine)",
-      "data": "2026-11-17"
-    },
-    {
-      "canal": "tiktok",
-      "video": "carrossel 7-1 fora de casa",
-      "data": "2026-11-19"
-    },
-    {
-      "canal": "tiktok",
-      "video": "Você sabia? A previsão de Moses Malone (fo, fo, fo)",
-      "data": "2026-11-19"
-    },
-    {
-      "canal": "tiktok",
-      "video": "mais 3 posts no pedido de 19/11, ainda ativo em 20/11, não identificados no print",
-      "data": "2026-11-19"
-    }
-  ],
+  "promovidos": [],
   "aovivo_agenda": [
-    {
-      "jogo": "Pacers x 76ers",
-      "data": "2026-11-27",
-      "inicio": "21:30",
-      "game_id": "09cee659-3d67-45f7-b644-cee1ea6e372a",
-      "comentarios": true,
-      "ids": {
-        "inicio": "trig_01NtYRzB7kQ3fFFqAx3gpHZX",
-        "rede1": "trig_013rtxVR2MxNCCGywDqFwYUU",
-        "rede2": "trig_01UnuZfyTfgGivt5H28p374a",
-        "rede3": "trig_01Vn8dvsKq68W7BbicAhRNTu"
-      }
-    },
     {
       "jogo": "Rockets x 76ers",
       "data": "2026-11-28",
@@ -3179,10 +3083,6 @@
   ],
   "from_brazil": [
     {
-      "tema": "Maxey 30 e o primeiro triplo-duplo de LeBron pelo 76ers (Heat)",
-      "data": "2026-11-27"
-    },
-    {
       "tema": "no LeBron, no Embiid, no problem (Nuggets 119 x 103)",
       "data": "2026-12-04"
     },
@@ -3199,15 +3099,7 @@
       "data": "2026-12-25"
     }
   ],
-  "seguidores": [
-    {
-      "data": "2026-11-20",
-      "tiktok": 511,
-      "x": 134,
-      "instagram": 32,
-      "fonte": "prints dos perfis enviados pelo Rodrigo"
-    }
-  ],
+  "seguidores": [],
   "testes": [
     {
       "desde": "2026-11-23",
