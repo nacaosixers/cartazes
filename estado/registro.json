@@ -3099,7 +3099,15 @@
       "data": "2026-12-25"
     }
   ],
-  "seguidores": [],
+  "seguidores": [
+    {
+      "data": "2026-11-20",
+      "tiktok": 511,
+      "x": 134,
+      "instagram": 32,
+      "fonte": "prints dos perfis enviados pelo Rodrigo"
+    }
+  ],
   "testes": [
     {
       "desde": "2026-11-23",
