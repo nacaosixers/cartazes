@@ -1,78 +1,119 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "segunda, 28/12, às 08h20",
+ "atualizado": "terça, 29/12, às 08h15",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h20."
+  "texto": "Ligado. Última rodada: manhã, 08h15."
  },
- "campanha": "21 vitórias e 11 derrotas; quarta tem Kings x 76ers, 0h de Brasília, e Suns x 76ers, 23h",
+ "campanha": "21 vitórias e 11 derrotas, segundo do Leste; hoje, à meia-noite, Kings x 76ers, e quarta, 23h, Suns x 76ers",
  "hoje": {
-  "data": "Segunda, 28/12",
-  "resumo": "Dia seguinte à vitória em Los Angeles: Raio-X ao meio-dia, o 16-6 com Embiid às 16h, o desafio de Embiid a Maxey às 19h30 e Charles Barkley no TikTok às 21h30.",
+  "data": "Terça, 29/12",
+  "resumo": "Dia de jogo em Sacramento (meia-noite) e terça de vitrine: pré-jogo ao meio-dia, Edgecombe e os 38 às 18h, Moses Malone às 19h30 e o aquecimento às 23h.",
   "itens": [
    {
-    "tipo": "Raio-X: Clippers 117 x 119 76ers",
+    "tipo": "Pré-jogo: Kings x 76ers",
     "status": "agendado",
-    "quando": "12h no X (4 imagens), no Instagram (carrossel de 5) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/2812-raiox-capa.png",
-    "arquivo": "raiox-capa.png",
-    "x": "Raio-X de Clippers 117 x 119 76ers: além dos 39 de Maxey, o 76ers chegou a 15-1 nos jogos decididos no fim (NBC Sports Philadelphia). 🔎\n\nMas teve apagão: 4 de 14 num trecho do 2º quarto. E Jaylen Brown tem 3 de 18 de três desde que voltou.\n\nPreocupa?",
-    "ig": "Carrossel de 5: capa, 15-1 no clutch, 4 de 14 no apagão do 2º quarto, Brown 3 de 18 de três e O que fica; pergunta o que mais preocupa.",
-    "obs": "15-1 no clutch, 4 de 14 e Brown 3 de 18 desde a volta: Noah Levick (NBC Sports Philadelphia). Maxey 19,4% de três em dezembro e Embiid não 100%: Kris Rhim (ESPN). LeBron fora (lombar e ciático): Gina Mizell (Inquirer). Rebotes e segunda chance não usados: o box score completo não abriu nesta rodada.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/raiox-capa.png"
+    "quando": "12h no X (cartaz), no Instagram (carrossel de 4 com palpite) e no TikTok (carrossel de 3)",
+    "img": "img/hoje/2912-prejogo-kings.png",
+    "arquivo": "prejogo-kings.png",
+    "x": "Hoje tem 76ers: Kings x 76ers, à meia-noite de Brasília (virada para quarta), no NBA League Pass. 🏀\n\nEmbiid (tornozelo) e LeBron (lombar) são dúvida no relatório da NBA. O Kings tem 4-26 e só 2 vitórias em 17 jogos em casa (AP). O 76ers tem 21-11.\n\nQuem decide?",
+    "ig": "Carrossel: pré-jogo, Embiid e LeBron dúvida (Aaronson), comparativo e Seu palpite; legenda pede o placar.",
+    "obs": "Embiid e LeBron dúvida e Kings sem Murray: PhillyVoice (Aaronson, 28/12). Kings 4-26, 2-15 em casa, AP. Transmissão: NBA League Pass (ESPN).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/prejogo-kings.png"
    },
    {
     "tipo": "Stories do Instagram",
     "status": "agendado",
-    "quando": "11h (Kings 4-26, vitória fácil?) e 20h30 (LeBron fora de 2 dos 3 últimos)",
-    "img": "img/hoje/2812-story-kings.png",
-    "arquivo": "story-kings.png",
-    "obs": "Kings 4-26 (ESPN, Kris Rhim); LeBron fora contra Rockets e Clippers por lombar e ciático (Inquirer).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/story-kings.png"
+    "quando": "13h30 (Kings 2-15 em casa) e 23h (quem descansa: Embiid ou LeBron)",
+    "img": "img/hoje/2912-story-descanso.png",
+    "arquivo": "story-descanso.png",
+    "obs": "Kings 2-15 em casa (AP).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/story-descanso.png"
    },
    {
-    "tipo": "Número do dia: 16-6 com Embiid, 5-5 sem",
+    "tipo": "Reel extra no Instagram: Adivinha quem é (Barkley)",
     "status": "agendado",
-    "quando": "16h no X e no Instagram (carrossel de 3 com pergunta); 18h no TikTok (carrossel de 3)",
-    "img": "img/hoje/2812-numero-embiid.png",
-    "arquivo": "numero-embiid.png",
-    "x": "16-6: a campanha do 76ers quando Joel Embiid joga. Sem ele, 5-5. 📊\n\nAntes do jogo em Los Angeles, a NBC Sports Philadelphia contava 15-6 com Embiid; ele voltou de 3 jogos fora pelo tornozelo e o 76ers venceu.\n\nO 76ers sem Embiid é time de playoff?",
-    "ig": "Carrossel com capa amarela, o 16-6 e a pergunta: sem Embiid, playoff, play-in ou depende do LeBron? Convite para mandar ao amigo.",
-    "obs": "15-6 com Embiid e 5-5 sem antes do jogo (Zach Carey, NBC Sports Philadelphia), mais a vitória com ele em LA.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/numero-embiid.png"
-   },
-   {
-    "tipo": "Reel: o desafio de Embiid a Maxey",
-    "status": "agendado",
-    "quando": "19h30 no X (gancho amarelo) e no Instagram (gancho azul)",
-    "img": "img/hoje/2812-reel-desafio.png",
-    "arquivo": "reel-desafio-azul.mp4",
-    "x": "Embiid desafiou Maxey a tentar 12 bolas de três contra o Clippers; o treinador de Maxey, Drew Hanlen, subiu para 15. 🎯\n\nMaxey tentou 14, acertou 7 e fez 39 pontos, o recorde dele na temporada. Em dezembro, vinha com 19,4% de três (ESPN, Kris Rhim).",
-    "ig": "Legenda com o desafio de 12 bolas, a meta de 15 de Drew Hanlen, os 19,4% de dezembro e a pergunta sobre o jogo do Kings.",
-    "obs": "ESPN (Kris Rhim, 28/12). Trilha house. capa_ms 500.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/reel-desafio-azul.mp4"
-   },
-   {
-    "tipo": "TikTok: Adivinha quem é (Charles Barkley)",
-    "status": "agendado",
-    "quando": "21h30 no TikTok",
-    "img": "img/hoje/2812-reel-barkley.png",
+    "quando": "15h no Instagram",
+    "img": "img/hoje/2912-reel-barkley.png",
     "arquivo": "reel-barkley.mp4",
-    "obs": "Escolha 5 do draft de 1984, líder da NBA em rebotes em 1986-87 (14,6), trocado para o Suns em 1992 e MVP em 1993 (NBA.com e Wikipedia). Gancho para Suns x 76ers de quarta. Trilha lofi.",
+    "ig": "Adivinha quem é: escolha 5 do draft de 1984 e líder da NBA em rebotes em 1986-87, com 14,6 por jogo. 🤔\n\nAssiste até o fim para ver a resposta, e comenta antes se você acertou.\n\nQual lenda do 76ers você quer ver aqui depois: A) Wilt Chamberlain, B) Maurice Cheeks ou C) Andrew Toney? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
+    "obs": "Vídeo do TikTok de 28/12, com legenda nova.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/reel-barkley.mp4"
    },
    {
-    "tipo": "Promoção paga no TikTok (opcional)",
-    "status": "promover",
-    "quando": "hoje, entre 18h e 20h",
-    "img": "img/hoje/2812-raiox-capa.png",
-    "obs": "Os posts já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: carrossel do Raio-X Clippers 117 x 119 76ers (12h de hoje), carrossel do placar Clippers 117 x 119 76ers (1h28 de hoje) e Você sabia? 162 x 100 no Natal de 1960 (26/12, 1,88 s assistidos). Por quê: carrossel segurou 2,6 s em média na semana contra 1,1 s dos vídeos; o vitrine mais novo (Erving, 22/12) passou das 48 horas.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/raiox-capa.png",
-    "linkTexto": "Ver a capa"
+    "tipo": "Na Filadélfia: quem descansa no back-to-back",
+    "status": "agendado",
+    "quando": "15h30 no X",
+    "img": "img/hoje/2912-manchete-duvida.png",
+    "arquivo": "manchete-duvida.png",
+    "x": "Embiid ou LeBron: um dos dois deve descansar nesta viagem. 🩹\n\nAdam Aaronson, do PhillyVoice, espera folga de Embiid hoje ou quarta, contra o Suns. São os únicos jogos em noites seguidas até a 2ª metade de janeiro. Os dois aparecem como dúvida para hoje.\n\nQuem você poupa?",
+    "obs": "Adam Aaronson, PhillyVoice, 28/12 (5 pensamentos e relatório de lesões).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/manchete-duvida.png"
+   },
+   {
+    "tipo": "O confronto em números",
+    "status": "agendado",
+    "quando": "16h30 no X",
+    "img": "img/hoje/2912-comparativo-kings.png",
+    "arquivo": "comparativo-kings.png",
+    "x": "Kings x 76ers em números: 21-11 contra 4-26. 📊\n\nNos últimos 10 jogos, o 76ers ganhou 4 e o Kings, 2. O 76ers acerta 46,1% dos arremessos; o Kings, 44,9%, e deixa o adversário acertar 48,3% (ESPN e AP).\n\nVitória com folga?",
+    "obs": "Campanhas e acerto de arremessos: prévia da AP e ESPN, 28/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/comparativo-kings.png"
+   },
+   {
+    "tipo": "Reel: Edgecombe em Sacramento, os 38",
+    "status": "agendado",
+    "quando": "18h no X e no Instagram (gancho amarelo)",
+    "img": "img/hoje/2912-reel-edgecombe.png",
+    "arquivo": "reel-edgecombe.mp4",
+    "x": "Edgecombe em Sacramento? Lembra dos 38. 🔥\n\nEm 19/3/2026, VJ Edgecombe fez 38 pontos e 11 assistências, e o 76ers venceu o Kings por 139 x 118 (AP e Deadspin).\n\nHoje, à meia-noite de Brasília. Quem decide desta vez?",
+    "ig": "Edgecombe 38 e 11 assistências, Edwards 32, 139 x 118 em 19/3/2026; convite para mandar ao amigo; pergunta quem decide.",
+    "obs": "AP (6abc) e Deadspin. Trilha drumline.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-edgecombe.mp4"
+   },
+   {
+    "tipo": "Vitrine da semana: Adivinha quem é (Moses Malone)",
+    "status": "agendado",
+    "quando": "19h30 no X, no Instagram e no TikTok (gancho azul)",
+    "img": "img/hoje/2912-reel-moses.png",
+    "arquivo": "reel-moses.mp4",
+    "x": "Adivinha quem é: ele previu o título do 76ers e acertou. 🏆\n\nAntes dos playoffs de 1983, disse \"fo, fo, fo\": três varridas. O 76ers foi 12-1 e campeão. Na temporada, 15,3 rebotes por jogo e MVP (NBA.com e Wikipedia).\n\nAcertou? Responde antes do fim do vídeo.",
+    "ig": "Fo, fo, fo, 12-1 em 1983, 24,5 pontos e 15,3 rebotes, MVP e MVP das finais; pergunta o maior pivô da história.",
+    "obs": "NBA.com (ex-jogadores do 76ers) e Wikipedia. Trilha arena. Primeiro da lista de promoção da próxima indicação (quinta).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-moses.mp4"
+   },
+   {
+    "tipo": "Aquecimento",
+    "status": "agendado",
+    "quando": "23h no X",
+    "x": "Falta 1 hora: Kings x 76ers, meia-noite de Brasília. ⏰\n\nO 76ers (21-11) vem de vitória em Los Angeles. Embiid e LeBron são dúvida no relatório da NBA. O Kings (4-26) ganhou 2 dos últimos 10 (AP).\n\nPalpite da Nação (opinião): 76ers por 14. Comentários ao vivo aqui.",
+    "obs": "Se o relatório de lesões mudar, o radar corrige com edit_post."
    }
   ]
  },
- "cola": null,
+ "cola": {
+  "jogo": "Kings x 76ers",
+  "quando": "Meia-noite de Brasília, na virada de terça para quarta (22h ET), no Golden 1 Center",
+  "pontos": [
+   "Campanha: 76ers 21-11, segundo do Leste; Kings 4-26, 15º do Oeste, 2-15 em casa (AP).",
+   "Últimos 10: 76ers 4-6 (106,0 pontos, sofre 113,1); Kings 2-8 (108,5, sofre 117,8) (AP).",
+   "Desfalques: Embiid (tornozelo) e LeBron (lombar) dúvida; Hukporti fora da temporada. Kings: Keegan Murray fora, Ben Simmons fora da temporada (Aquiles), Leaky Black dúvida (PhillyVoice, ESPN).",
+   "Destaques: Maxey 23,8 nos últimos 10; Edgecombe 13,4, 5,6 rebotes, 4,5 assistências. Kings: Darius Acuff Jr. 25 pontos e 7,2 assistências (AP).",
+   "Última vez em Sacramento: 76ers 139 x 118 em 19/3/2026, Edgecombe 38 e 11 assistências, Edwards 32 (AP)."
+  ],
+  "roteiro": [
+   "Bola ao alto: quem jogou entre Embiid e LeBron",
+   "1º quarto: o 76ers abre vantagem cedo contra o pior do Oeste?",
+   "Intervalo: cartaz com placar e o número do tempo",
+   "Fim: placar, Maxey e Edgecombe, e o Suns em 23 horas"
+  ],
+  "fontes": [
+   "PhillyVoice (Adam Aaronson, 28/12)",
+   "AP via Yahoo Sports (prévia)",
+   "ESPN (prévia, gameId 401910218)"
+  ],
+  "onde": "NBA League Pass"
+ },
  "jogos": [
   {
    "d": "QUA 30/12",

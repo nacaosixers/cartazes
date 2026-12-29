@@ -891,6 +891,24 @@
       "titulo": "Gina Mizell (Inquirer, 28/12): comemoração nova de Maxey nas bolas de três (7 vezes contra o Clippers); 7 de 40 de três no 1-6; Nurse: chutes de longe 'contagiosos'",
       "data": "2026-12-28",
       "status": "descartada no radar (repete o reel do desafio; pode servir de apoio depois)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-joel-embiid-jared-mccain-nba-trade-rumors-miles-deuce-mcbride-labaron-philon-jr/",
+      "titulo": "Adam Aaronson (PhillyVoice, 28/12): 5 pensamentos; Embiid deve descansar contra Kings ou Suns; único back-to-back até a 2ª metade de janeiro; varrer a viagem de 5 jogos possível",
+      "data": "2026-12-29",
+      "status": "usado (Na Filadélfia X 15h30, carrossel)"
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-kings-status-joel-embiid-lebron-james-nba-rumors/",
+      "titulo": "Aaronson (PhillyVoice, 28/12): Embiid (tornozelo) e LeBron (lombar) dúvida; Kings sem Murray e Leaky Black",
+      "data": "2026-12-29",
+      "status": "usado no pré-jogo"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/sacramento-plays-philadelphia-home-skid-070355261.html",
+      "titulo": "AP: prévia; Kings 4-26, 2-15 em casa; últimos 10 76ers 4-6, Kings 2-8; Acuff 25 pts",
+      "data": "2026-12-29",
+      "status": "usado no pré-jogo e comparativo"
     }
   ],
   "curiosidades": [
@@ -1045,6 +1063,14 @@
     {
       "tema": "Adivinha quem é: Charles Barkley",
       "data": "2026-12-28"
+    },
+    {
+      "tema": "Adivinha quem é: Moses Malone (vitrine)",
+      "data": "2026-12-29"
+    },
+    {
+      "tema": "História do confronto: Edgecombe 38 em Sacramento, 19/3/2026",
+      "data": "2026-12-29"
     }
   ],
   "reels": [
@@ -1179,6 +1205,14 @@
     {
       "tema": "O desafio de Embiid a Maxey (12 bolas de três; 7 de 14 e 39)",
       "data": "2026-12-28"
+    },
+    {
+      "tema": "Edgecombe em Sacramento? Lembra dos 38 (19/3/2026, 139 x 118)",
+      "data": "2026-12-29"
+    },
+    {
+      "tema": "Vitrine: Adivinha quem é, Moses Malone (fo, fo, fo, 1983)",
+      "data": "2026-12-29"
     }
   ],
   "prejogos": [
@@ -1241,6 +1275,11 @@
       "jogo": "Clippers x 76ers",
       "data": "2026-12-27",
       "publicado": "X 12h, Instagram 12h30, TikTok 12h"
+    },
+    {
+      "jogo": "Kings x 76ers",
+      "data": "2026-12-29",
+      "publicado": "X, Instagram e TikTok 12h (jogo 0h de 30/12)"
     }
   ],
   "posjogo": [
@@ -1643,6 +1682,16 @@
       "formato": "Adivinha quem é",
       "tema": "Charles Barkley",
       "data": "2026-12-28"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Kings x 76ers (prejogo, comparativo, Na Filadélfia)",
+      "data": "2026-12-29"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Moses Malone (vitrine)",
+      "data": "2026-12-29"
     }
   ],
   "agendas": [
@@ -1847,6 +1896,16 @@
       "estilo": "lofi",
       "video": "reel-barkley.mp4",
       "data": "2026-12-28"
+    },
+    {
+      "estilo": "drumline",
+      "video": "reel-edgecombe.mp4",
+      "data": "2026-12-29"
+    },
+    {
+      "estilo": "arena",
+      "video": "reel-moses.mp4",
+      "data": "2026-12-29"
     }
   ],
   "fatos": [
@@ -2804,10 +2863,45 @@
       "fato": "Stories: Kings 4-26 vitória fácil; LeBron fora de 2 dos 3 últimos (lombar)",
       "canal": "instagram story",
       "data": "2026-12-28"
+    },
+    {
+      "fato": "Pré-jogo Kings x 76ers meia-noite League Pass; Embiid e LeBron dúvida; Kings 4-26, 2-15 em casa (AP); Murray fora",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Na Filadélfia: Aaronson (PhillyVoice) espera folga de Embiid hoje ou quarta; único back-to-back até a 2ª metade de janeiro",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Comparativo Kings x 76ers: 21-11 x 4-26; últimos 10 4 x 2; FG 46,1 x 44,9; adversário 47 x 48,3 (ESPN e AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Reel: Edgecombe 38 e 11 ast em Sacramento, 19/3/2026, 139 x 118; Edwards 32 (AP, Deadspin)",
+      "canal": "x, instagram",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Vitrine Adivinha quem é: Moses Malone (fo, fo, fo; 12-1 em 1983; 15,3 rebotes; MVP e MVP das finais)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Stories: Kings 2-15 em casa; quem descansa, Embiid ou LeBron",
+      "canal": "instagram story",
+      "data": "2026-12-29"
+    },
+    {
+      "fato": "Reel extra Instagram: Adivinha quem é Barkley (vídeo do TikTok de 28/12)",
+      "canal": "instagram",
+      "data": "2026-12-29"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-29 07:52 em andamento",
+    "manha": "2026-12-29 08:12 feito: dia de jogo (Kings x 76ers 0h de 30/12) e terça de vitrine. Pré-jogo 12h nos três (X cartaz, Instagram carrossel de 4, TikTok carrossel de 3); stories 13h30 (Kings 2-15 em casa) e 23h (quem descansa); Instagram reel extra Barkley 15h; X Na Filadélfia 15h30 (Aaronson: folga de Embiid hoje ou quarta) e comparativo 16h30; reel Edgecombe 38 em Sacramento X e Instagram 18h; vitrine Adivinha quem é Moses Malone X, Instagram e TikTok 19h30; aquecimento X 23h. Sem item de promoção (indicado ontem). TikTok sem reel do jogo: o vídeo do dia é a vitrine. Canais conectados. Fim 08:15.",
     "radar": "2026-12-28 17:51 feito: sem pauta nova que valha post hoje. Hoops Rumors (28/12) cita Aaronson (PhillyVoice): Embiid e LeBron devem revezar folga no back-to-back Kings/Suns; original não abriu, foi para fila_pautas da manhã de 29/12. Sem jogo hoje, sem relatório novo de lesões. Canais conectados. Nada agendado. Fim 18:00.",
     "posjogo": "2026-12-28 01:28 feito pelo Claude na conversa (Clippers 117 x 119 76ers)",
     "aovivo": "2026-12-27: Clippers x 76ers completo pela conversa: 8 comentários ao vivo no X (23h09 a 1h11, com cartaz no intervalo; o do meio do 2º quarto não saiu porque o momento passou) e placar 1h28 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2818,53 +2912,67 @@
   },
   "plano": [
     {
+      "canal": "x, instagram, tiktok",
+      "hora": "12:00",
+      "formato": "pré-jogo (X cartaz; Instagram carrossel prejogo, manchete, comparativo, palpite; TikTok carrossel)",
+      "gancho": "Hoje tem 76ers: Kings x 76ers, meia-noite",
+      "fato": "Embiid e LeBron dúvida; Kings 4-26, 2-15 em casa (AP)"
+    },
+    {
       "canal": "instagram story",
-      "hora": "11:00",
-      "formato": "story amarelo",
-      "gancho": "Kings 4-26, vitória fácil?",
-      "fato": "Kings 4-26 (ESPN)"
+      "hora": "13:30",
+      "formato": "numero azul",
+      "gancho": "2-15, o Kings em casa",
+      "fato": "Kings 2-15 em casa (AP)"
+    },
+    {
+      "canal": "instagram",
+      "hora": "15:00",
+      "formato": "reel extra (Adivinha quem é Barkley, do TikTok de 28/12)",
+      "gancho": "Adivinha quem é",
+      "fato": "Barkley"
+    },
+    {
+      "canal": "x",
+      "hora": "15:30",
+      "formato": "manchete branca (Na Filadélfia)",
+      "gancho": "Embiid ou LeBron: um dos dois deve descansar",
+      "fato": "Aaronson (PhillyVoice, 28/12): folga de Embiid hoje ou quarta; único back-to-back até a 2ª metade de janeiro"
+    },
+    {
+      "canal": "x",
+      "hora": "16:30",
+      "formato": "comparativo azul",
+      "gancho": "Kings x 76ers em números: 21-11 contra 4-26",
+      "fato": "últimos 10 4 x 2; FG 46,1 x 44,9; adversário 47 x 48,3 (ESPN e AP)"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "18:00",
+      "formato": "reel drumline, gancho amarelo",
+      "gancho": "Edgecombe em Sacramento? Lembra dos 38",
+      "fato": "19/3/2026, 76ers 139 x 118, Edgecombe 38 e 11 ast, Edwards 32 (AP/6abc e Deadspin)"
     },
     {
       "canal": "x, instagram, tiktok",
-      "hora": "12:00",
-      "formato": "Raio-X (capa azul, 3 numero, lista)",
-      "gancho": "Raio-X Clippers 117 x 119 76ers",
-      "fato": "15-1 no clutch; 4 de 14 no 2º quarto; Brown 3 de 18 de três (NBC)"
-    },
-    {
-      "canal": "x, instagram",
-      "hora": "16:00",
-      "formato": "numero azul (Instagram carrossel com capa amarela e pergunta)",
-      "gancho": "16-6 com Embiid",
-      "fato": "16-6 com Embiid, 5-5 sem (NBC Zach Carey + jogo)"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "18:00",
-      "formato": "carrossel amarelo",
-      "gancho": "76ers com Embiid: 16-6",
-      "fato": "idem"
-    },
-    {
-      "canal": "x, instagram",
       "hora": "19:30",
-      "formato": "reel house (X amarelo, Instagram azul)",
-      "gancho": "O desafio de Embiid a Maxey",
-      "fato": "desafio de 12 bolas de três, Hanlen 15; Maxey 7 de 14 e 39 (ESPN Rhim)"
+      "formato": "vitrine Adivinha quem é, arena, gancho azul",
+      "gancho": "Ele previu o título. Quem é?",
+      "fato": "Moses Malone: fo, fo, fo, 12-1 em 1983, 15,3 rebotes, MVP e MVP das finais (NBA.com e Wikipedia)"
+    },
+    {
+      "canal": "x",
+      "hora": "23:00",
+      "formato": "aquecimento (texto)",
+      "gancho": "Falta 1 hora: Kings x 76ers",
+      "fato": "palpite 76ers por 14"
     },
     {
       "canal": "instagram story",
-      "hora": "20:30",
-      "formato": "story azul",
-      "gancho": "LeBron fora de 2 dos 3 últimos",
-      "fato": "lombar e ciático (Inquirer)"
-    },
-    {
-      "canal": "tiktok",
-      "hora": "21:30",
-      "formato": "Adivinha quem é, lofi, gancho azul",
-      "gancho": "Quem é essa lenda do 76ers?",
-      "fato": "Charles Barkley: escolha 5 em 1984, 14,6 rebotes em 1986-87, Suns 1992, MVP 1993 (NBA.com, Wikipedia)"
+      "hora": "23:00",
+      "formato": "cartaz amarelo",
+      "gancho": "Quem descansa? Embiid ou LeBron",
+      "fato": "os dois dúvida"
     }
   ],
   "fios": [
@@ -2990,8 +3098,8 @@
     },
     {
       "fio": "Lugar no Leste",
-      "valor": "21-11 depois de 27/12 (posição não conferida nesta rodada)",
-      "ate": "jogo de 27/12",
+      "valor": "21-11, segundo do Leste (AP, 28/12)",
+      "ate": "prévia de 29/12",
       "fonte": "classificação da ESPN, 26/12",
       "ultimo_post": "27/12 (story e comparativo)",
       "proximo_marco": "voltar ao primeiro lugar"
@@ -3046,14 +3154,7 @@
       "proximo_marco": "voltar a acertar ou 0 de 20+"
     }
   ],
-  "fila_pautas": [
-    {
-      "pauta": "Embiid e LeBron devem revezar folga no back-to-back Kings (30/12 0h) e Suns (30/12 23h); depois disso o time pode ter o elenco completo pela primeira vez na temporada. Abrir a matéria original de Adam Aaronson (PhillyVoice) e conferir no relatório oficial de lesões antes de usar.",
-      "quando": "2026-12-29 (manhã, pré-jogo do Kings)",
-      "fonte": "Hoops Rumors (Arthur Hill, 28/12) citando Adam Aaronson, PhillyVoice; original não abriu no radar",
-      "sugerida_por": "radar 28/12 17h51"
-    }
-  ],
+  "fila_pautas": [],
   "promovidos": [],
   "aovivo_agenda": [
     {
