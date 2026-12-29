@@ -108,9 +108,18 @@ window.CENTRAL = {
    "Fim: placar, Maxey e Edgecombe, e o Suns em 23 horas"
   ],
   "fontes": [
-   "PhillyVoice (Adam Aaronson, 28/12)",
-   "AP via Yahoo Sports (prévia)",
-   "ESPN (prévia, gameId 401910218)"
+   {
+    "t": "PhillyVoice (Aaronson, 28/12)",
+    "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-kings-status-joel-embiid-lebron-james-nba-rumors/"
+   },
+   {
+    "t": "AP (prévia)",
+    "u": "https://sports.yahoo.com/nba/articles/sacramento-plays-philadelphia-home-skid-070355261.html"
+   },
+   {
+    "t": "ESPN (prévia)",
+    "u": "https://www.espn.com/nba/preview?gameId=401910218"
+   }
   ],
   "onde": "NBA League Pass"
  },
