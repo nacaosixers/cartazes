@@ -3166,7 +3166,14 @@
       "proximo_marco": "voltar a acertar ou 0 de 20+"
     }
   ],
-  "fila_pautas": [],
+  "fila_pautas": [
+    {
+      "pauta": "Draymond Green: se for liberado pelo Wizards, trocado de novo ou ligado ao 76ers por fonte forte, postar na hora nos três canais (X, Instagram e TikTok) como notícia urgente. Regra em playbook/radar.md, passo 2.",
+      "quando": "assim que acontecer; conferir em toda rodada até o destino dele ser definido",
+      "fonte": "Shams Charania (ESPN), The Athletic, Inquirer, PhillyVoice, NBC Sports Philadelphia",
+      "sugerida_por": "Rodrigo, 29/12 16h39"
+    }
+  ],
   "promovidos": [],
   "aovivo_agenda": [
     {
