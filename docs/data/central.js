@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 29/12, às 08h15",
+ "atualizado": "terça, 29/12, às 17h55",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h15."
+  "texto": "Ligado. Última rodada: radar, 17h55."
  },
  "campanha": "21 vitórias e 11 derrotas, segundo do Leste; hoje, à meia-noite, Kings x 76ers, e quarta, 23h, Suns x 76ers",
  "hoje": {
@@ -97,7 +97,7 @@ window.CENTRAL = {
   "pontos": [
    "Campanha: 76ers 21-11, segundo do Leste; Kings 4-26, 15º do Oeste, 2-15 em casa (AP).",
    "Últimos 10: 76ers 4-6 (106,0 pontos, sofre 113,1); Kings 2-8 (108,5, sofre 117,8) (AP).",
-   "Desfalques: Embiid (tornozelo) e LeBron (lombar) dúvida; Hukporti fora da temporada. Kings: Keegan Murray fora, Ben Simmons fora da temporada (Aquiles), Leaky Black dúvida (PhillyVoice, ESPN).",
+   "Desfalques: Embiid (tornozelo), LeBron (lombar) e Jaylen Brown (posterior da coxa esquerda, acrescentado à tarde) dúvida; Hukporti fora da temporada. Kings: Keegan Murray fora, Ben Simmons fora da temporada (Aquiles), Leaky Black dúvida (PhillyVoice, ESPN).",
    "Destaques: Maxey 23,8 nos últimos 10; Edgecombe 13,4, 5,6 rebotes, 4,5 assistências. Kings: Darius Acuff Jr. 25 pontos e 7,2 assistências (AP).",
    "Última vez em Sacramento: 76ers 139 x 118 em 19/3/2026, Edgecombe 38 e 11 assistências, Edwards 32 (AP)."
   ],
@@ -108,6 +108,10 @@ window.CENTRAL = {
    "Fim: placar, Maxey e Edgecombe, e o Suns em 23 horas"
   ],
   "fontes": [
+   {
+    "t": "PhillyVoice (Aaronson, 29/12, Jaylen Brown)",
+    "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-status-vs-kings-jaylen-brown-lebron-james-joel-embiid-nba-rumors/"
+   },
    {
     "t": "PhillyVoice (Aaronson, 28/12)",
     "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-kings-status-joel-embiid-lebron-james-nba-rumors/"

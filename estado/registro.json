@@ -921,6 +921,12 @@
       "titulo": "RUMOR Draymond Green no 76ers: Charania diz que ele deve ser trocado de novo ou liberado e citou a Filadélfia ('Philly needs a big man', Pat McAfee Show); Aaronson (PhillyVoice): Warriors não pode recontratar, acima do first apron; sem notícia de contato do 76ers",
       "data": "2026-12-29",
       "status": "usado no X 16h37 (fio de 3 a pedido do Rodrigo). Não usado: Evan Sidery (Draymond preferiria o 76ers e aceitaria o banco), sem veículo claro. Acompanhar: liberação ou nova troca pelo Wizards (Jake Fischer: Wizards aberto a ampliar a troca)."
+    },
+    {
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-status-vs-kings-jaylen-brown-lebron-james-joel-embiid-nba-rumors/",
+      "titulo": "Aaronson (PhillyVoice, 29/12): Jaylen Brown (posterior da coxa esquerda) dúvida contra o Kings, com Embiid e LeBron",
+      "data": "2026-12-29",
+      "status": "usado na correção do aquecimento do X e na cola"
     }
   ],
   "curiosidades": [
@@ -2914,7 +2920,7 @@
   ],
   "rodadas": {
     "manha": "2026-12-29 08:12 feito: dia de jogo (Kings x 76ers 0h de 30/12) e terça de vitrine. Pré-jogo 12h nos três (X cartaz, Instagram carrossel de 4, TikTok carrossel de 3); stories 13h30 (Kings 2-15 em casa) e 23h (quem descansa); Instagram reel extra Barkley 15h; X Na Filadélfia 15h30 (Aaronson: folga de Embiid hoje ou quarta) e comparativo 16h30; reel Edgecombe 38 em Sacramento X e Instagram 18h; vitrine Adivinha quem é Moses Malone X, Instagram e TikTok 19h30; aquecimento X 23h. Sem item de promoção (indicado ontem). TikTok sem reel do jogo: o vídeo do dia é a vitrine. Canais conectados. Central no Claude: a versão bateu no limite de 256 MiB do artifact; imagens de hoje subiram reduzidas (360 px). As próximas rodadas devem reduzir as imagens ou o Claude na conversa limpa img/hoje antigos. Fim 08:16.",
-    "radar": "2026-12-29 17:53 em andamento",
+    "radar": "2026-12-29 17:53 feito: sem pauta nova. Draymond: nada novo (sem liberação, nova troca ou contato do 76ers; Aaronson/PhillyVoice e Liberty Ballers só analisam; Charania: 76ers sondou Anthony Davis nos últimos dias, não usado por repetir o tema do fio). Relatório de lesões mudou: Jaylen Brown (posterior da coxa esquerda) dúvida, com Embiid e LeBron (PhillyVoice, 29/12 13h06 ET); aquecimento do X das 23h corrigido com edit_post e cola da central atualizada. Canais conectados. Nada novo agendado. Fim 17:55.",
     "posjogo": "2026-12-28 01:28 feito pelo Claude na conversa (Clippers 117 x 119 76ers)",
     "aovivo": "2026-12-27: Clippers x 76ers completo pela conversa: 8 comentários ao vivo no X (23h09 a 1h11, com cartaz no intervalo; o do meio do 2º quarto não saiu porque o momento passou) e placar 1h28 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
