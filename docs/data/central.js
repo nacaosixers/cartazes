@@ -1,9 +1,9 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quarta, 30/12, às 08h11",
+ "atualizado": "quarta, 30/12, às 17h58",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h11."
+  "texto": "Ligado. Última rodada: radar, 17h58."
  },
  "campanha": "22 vitórias e 11 derrotas, segundo do Leste; 3-0 na viagem de 5 jogos. Hoje, 23h, Suns x 76ers",
  "hoje": {
@@ -97,6 +97,17 @@ window.CENTRAL = {
     "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: 1) vitrine Adivinha quem é Moses Malone (29/12, 19h30); 2) carrossel do placar Kings 85 x 128 76ers (30/12, 2h32); 3) carrossel 16-6 com Embiid (28/12, 18h). Por quê: o vitrine é o primeiro da semana; o placar é o jogo das últimas 24 horas; o 16-6 teve 3,7 s de tempo médio e 129 visualizações, o melhor das últimas 48 horas com métrica.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-moses.mp4",
     "linkTexto": "Ver o vídeo"
+   },
+   {
+    "tipo": "Notícia (radar): LeBron e Embiid fora contra o Suns",
+    "status": "agendado",
+    "quando": "18h15 no X; 21h no Instagram (carrossel com a pergunta)",
+    "img": "img/hoje/3012-manchete-fora-suns.png",
+    "arquivo": "manchete-fora-suns.png",
+    "x": "LeBron James e Joel Embiid estão fora de Suns x 76ers hoje, 23h de Brasília. 🩹\n\nO 76ers poupa os dois no segundo jogo em duas noites: LeBron pelas costas, Embiid pelo tornozelo, segundo Adam Aaronson, do PhillyVoice. Jaylen Brown volta.\n\nQuem resolve sem eles?",
+    "ig": "Carrossel: manchete e pergunta (Maxey, Brown ou Edgecombe); legenda explica o controle de carga.",
+    "obs": "Aquecimento das 22h no X corrigido: sem LeBron e Embiid, Brown volta. TikTok já tem 3 posts hoje: fica de fora.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/manchete-fora-suns.png"
    }
   ]
  },
@@ -105,13 +116,13 @@ window.CENTRAL = {
   "quando": "23h de Brasília (21h ET), no Mortgage Matchup Center, em Phoenix",
   "pontos": [
    "Campanha: 76ers 22-11, segundo do Leste, 11-5 fora; Suns 16-16, 10º do Oeste, 8-9 em casa (ESPN, Hoops Nightly).",
-   "Segundo jogo em duas noites: 128 x 85 no Kings ontem, 3-0 na viagem de 5. LeBron e Embiid jogaram ontem; nenhum dos dois jogou duas noites seguidas nesta temporada (Inquirer, Mizell).",
-   "Desfalques: Jaylen Brown (coxa) dúvida, Hukporti fora da temporada. Suns sem Dillon Brooks (joelho), Koa Peat (tornozelo) e Mark Williams (ombro) (ESPN).",
+   "Segundo jogo em duas noites: 128 x 85 no Kings ontem, 3-0 na viagem de 5. LeBron (costas) e Embiid (tornozelo) estão FORA, poupados pelo controle de carga (PhillyVoice, Aaronson; Bleacher Report).",
+   "Desfalques: LeBron e Embiid fora; Jaylen Brown fora do relatório, joga; Hukporti fora da temporada. Suns sem Dillon Brooks e Koa Peat (PhillyVoice); Mark Williams (ombro) estava fora segundo a ESPN.",
    "Destaques: Maxey 24,7 pontos; Booker 26,8, Bridges 15,3, Jalen Green 13,1 (ESPN, Hoops Nightly).",
    "LeBron faz 42 anos hoje; ontem, triplo-duplo mais velho da história (AP)."
   ],
   "roteiro": [
-   "Bola ao alto: quem joga entre LeBron, Embiid e Brown",
+   "Bola ao alto: quem entra no lugar de LeBron e Embiid; Brown de volta",
    "1º quarto: o cansaço aparece cedo?",
    "Intervalo: cartaz com placar e o número do tempo",
    "Fim: placar, Maxey x Booker e o Bucks na sexta"
@@ -132,6 +143,10 @@ window.CENTRAL = {
    {
     "t": "Inquirer (Mizell, 27/12, back-to-back)",
     "u": "https://www.inquirer.com/sixers/lebron-james-nba-los-angeles-clippers-lakers-christmas-joel-embiid-20261227.html"
+   },
+   {
+    "t": "PhillyVoice (Aaronson, 30/12, lesões)",
+    "u": "https://www.phillyvoice.com/sixers-news-analysis-76ers-vs-suns-injury-report-jaylen-brown-update-joel-embiid-status-lebron-james/"
    }
   ],
   "onde": "NBA League Pass"
