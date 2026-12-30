@@ -1,139 +1,142 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "terça, 29/12, às 17h55",
+ "atualizado": "quarta, 30/12, às 08h11",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 17h55."
+  "texto": "Ligado. Última rodada: manhã, 08h11."
  },
- "campanha": "21 vitórias e 11 derrotas, segundo do Leste; hoje, à meia-noite, Kings x 76ers, e quarta, 23h, Suns x 76ers",
+ "campanha": "22 vitórias e 11 derrotas, segundo do Leste; 3-0 na viagem de 5 jogos. Hoje, 23h, Suns x 76ers",
  "hoje": {
-  "data": "Terça, 29/12",
-  "resumo": "Dia de jogo em Sacramento (meia-noite) e terça de vitrine: pré-jogo ao meio-dia, Edgecombe e os 38 às 18h, Moses Malone às 19h30 e o aquecimento às 23h.",
+  "data": "Quarta, 30/12",
+  "resumo": "Dia seguinte à surra em Sacramento e dia de jogo em Phoenix (23h): Raio-X às 11h30, pré-jogo às 14h, Mutombo na série 2001 às 17h30 e LeBron 42 anos no reel das 19h30.",
   "itens": [
    {
-    "tipo": "Pré-jogo: Kings x 76ers",
+    "tipo": "Raio-X: Kings 85 x 128 76ers",
     "status": "agendado",
-    "quando": "12h no X (cartaz), no Instagram (carrossel de 4 com palpite) e no TikTok (carrossel de 3)",
-    "img": "img/hoje/2912-prejogo-kings.png",
-    "arquivo": "prejogo-kings.png",
-    "x": "Hoje tem 76ers: Kings x 76ers, à meia-noite de Brasília (virada para quarta), no NBA League Pass. 🏀\n\nEmbiid (tornozelo) e LeBron (lombar) são dúvida no relatório da NBA. O Kings tem 4-26 e só 2 vitórias em 17 jogos em casa (AP). O 76ers tem 21-11.\n\nQuem decide?",
-    "ig": "Carrossel: pré-jogo, Embiid e LeBron dúvida (Aaronson), comparativo e Seu palpite; legenda pede o placar.",
-    "obs": "Embiid e LeBron dúvida e Kings sem Murray: PhillyVoice (Aaronson, 28/12). Kings 4-26, 2-15 em casa, AP. Transmissão: NBA League Pass (ESPN).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/prejogo-kings.png"
+    "quando": "11h30 no X (4 imagens) e no Instagram (carrossel de 5); 12h no TikTok (carrossel de 4)",
+    "img": "img/hoje/3012-raiox-capa.png",
+    "arquivo": "raiox-capa.png",
+    "x": "Raio-X de Kings 85 x 128 76ers: o Kings acertou só 32% dos arremessos e 9 de 36 de três (Inquirer). 🔎\n\nO 1º quarto, ponto fraco do 76ers na temporada, terminou 33 x 11. E Dominick Barlow fez 22, o recorde dele no ano.\n\nFoi a melhor defesa do 76ers na temporada?",
+    "ig": "Carrossel: capa azul, 32% do Kings (9 de 36 de três), 33 x 11 no 1º quarto, Barlow 22 (recorde no ano) e O que fica; pergunta quem foi o melhor.",
+    "obs": "Inquirer (Gina Mizell, 30/12) e AP. Box score da ESPN ainda não tinha o jogo completo; usei só números das matérias.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/raiox-capa.png"
    },
    {
-    "tipo": "Stories do Instagram",
+    "tipo": "Pré-jogo: Suns x 76ers",
     "status": "agendado",
-    "quando": "13h30 (Kings 2-15 em casa) e 23h (quem descansa: Embiid ou LeBron)",
-    "img": "img/hoje/2912-story-descanso.png",
-    "arquivo": "story-descanso.png",
-    "obs": "Kings 2-15 em casa (AP).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/story-descanso.png"
+    "quando": "14h no X (cartaz) e no Instagram (carrossel de 4 com palpite); 17h no TikTok (carrossel de 3)",
+    "img": "img/hoje/3012-prejogo-suns.png",
+    "arquivo": "prejogo-suns.png",
+    "x": "Hoje tem 76ers: Suns x 76ers, às 23h de Brasília, no NBA League Pass. 🏀\n\nSegundo jogo em duas noites, depois dos 128 x 85 em Sacramento. O 76ers tem 22-11 e 11-5 fora; o Suns, 16-16, está sem Dillon Brooks e Mark Williams (ESPN). Jaylen Brown é dúvida.",
+    "ig": "Carrossel: pré-jogo, LeBron e Embiid nas duas noites (Mizell), comparativo e Seu palpite; legenda pede o placar.",
+    "obs": "21h ET (Hoops Nightly), sem TV nacional nos EUA; no Brasil, NBA League Pass. Desfalques do Suns: ESPN.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/prejogo-suns.png"
    },
    {
-    "tipo": "Reel extra no Instagram: Adivinha quem é (Barkley)",
-    "status": "agendado",
-    "quando": "15h no Instagram",
-    "img": "img/hoje/2912-reel-barkley.png",
-    "arquivo": "reel-barkley.mp4",
-    "ig": "Adivinha quem é: escolha 5 do draft de 1984 e líder da NBA em rebotes em 1986-87, com 14,6 por jogo. 🤔\n\nAssiste até o fim para ver a resposta, e comenta antes se você acertou.\n\nQual lenda do 76ers você quer ver aqui depois: A) Wilt Chamberlain, B) Maurice Cheeks ou C) Andrew Toney? Comenta a letra.\n\n#Sixers #76ers #NBABrasil #NBA #Philadelphia76ers",
-    "obs": "Vídeo do TikTok de 28/12, com legenda nova.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-28/reel-barkley.mp4"
-   },
-   {
-    "tipo": "Na Filadélfia: quem descansa no back-to-back",
+    "tipo": "Na Filadélfia: LeBron e Embiid na segunda noite",
     "status": "agendado",
     "quando": "15h30 no X",
-    "img": "img/hoje/2912-manchete-duvida.png",
-    "arquivo": "manchete-duvida.png",
-    "x": "Embiid ou LeBron: um dos dois deve descansar nesta viagem. 🩹\n\nAdam Aaronson, do PhillyVoice, espera folga de Embiid hoje ou quarta, contra o Suns. São os únicos jogos em noites seguidas até a 2ª metade de janeiro. Os dois aparecem como dúvida para hoje.\n\nQuem você poupa?",
-    "obs": "Adam Aaronson, PhillyVoice, 28/12 (5 pensamentos e relatório de lesões).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/manchete-duvida.png"
+    "img": "img/hoje/3012-manchete-duasnoites.png",
+    "arquivo": "manchete-duasnoites.png",
+    "x": "LeBron e Embiid jogaram ontem em Sacramento. E hoje, em Phoenix? 🩹\n\nGina Mizell, do Philadelphia Inquirer, lembra: nesta temporada, nenhum dos dois jogou duas noites seguidas. É o controle de carga que o 76ers faz com os dois.\n\nQuem você poupava?",
+    "obs": "Gina Mizell, Inquirer, 27/12: nenhum dos dois jogou as duas noites de um back-to-back nesta temporada. Os dois jogaram ontem.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/manchete-duasnoites.png"
    },
    {
     "tipo": "O confronto em números",
     "status": "agendado",
     "quando": "16h30 no X",
-    "img": "img/hoje/2912-comparativo-kings.png",
-    "arquivo": "comparativo-kings.png",
-    "x": "Kings x 76ers em números: 21-11 contra 4-26. 📊\n\nNos últimos 10 jogos, o 76ers ganhou 4 e o Kings, 2. O 76ers acerta 46,1% dos arremessos; o Kings, 44,9%, e deixa o adversário acertar 48,3% (ESPN e AP).\n\nVitória com folga?",
-    "obs": "Campanhas e acerto de arremessos: prévia da AP e ESPN, 28/12.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/comparativo-kings.png"
+    "img": "img/hoje/3012-comparativo-suns.png",
+    "arquivo": "comparativo-suns.png",
+    "x": "Suns x 76ers em números: 22 vitórias contra 16. 📊\n\nO 76ers tem 11-5 fora de casa; o Suns, 8-9 em Phoenix. E o 76ers dá 4,7 tocos por jogo, contra 3,7 do Suns (ESPN).\n\nO cansaço do segundo jogo seguido pesa mais que isso?",
+    "obs": "ESPN, página do jogo, 30/12.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/comparativo-suns.png"
    },
    {
-    "tipo": "Reel: Edgecombe em Sacramento, os 38",
+    "tipo": "Stories do Instagram",
     "status": "agendado",
-    "quando": "18h no X e no Instagram (gancho amarelo)",
-    "img": "img/hoje/2912-reel-edgecombe.png",
-    "arquivo": "reel-edgecombe.mp4",
-    "x": "Edgecombe em Sacramento? Lembra dos 38. 🔥\n\nEm 19/3/2026, VJ Edgecombe fez 38 pontos e 11 assistências, e o 76ers venceu o Kings por 139 x 118 (AP e Deadspin).\n\nHoje, à meia-noite de Brasília. Quem decide desta vez?",
-    "ig": "Edgecombe 38 e 11 assistências, Edwards 32, 139 x 118 em 19/3/2026; convite para mandar ao amigo; pergunta quem decide.",
-    "obs": "AP (6abc) e Deadspin. Trilha drumline.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-edgecombe.mp4"
+    "quando": "16h30 (Moses, Mutombo ou Embiid?) e 22h (Maxey ou Booker?)",
+    "img": "img/hoje/3012-story-duelo.png",
+    "arquivo": "story-duelo.png",
+    "obs": "Médias: Maxey 24,7 e Booker 26,8 (ESPN).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/story-duelo.png"
    },
    {
-    "tipo": "Vitrine da semana: Adivinha quem é (Moses Malone)",
+    "tipo": "2001: 25 anos: a troca por Mutombo",
     "status": "agendado",
-    "quando": "19h30 no X, no Instagram e no TikTok (gancho azul)",
-    "img": "img/hoje/2912-reel-moses.png",
-    "arquivo": "reel-moses.mp4",
-    "x": "Adivinha quem é: ele previu o título do 76ers e acertou. 🏆\n\nAntes dos playoffs de 1983, disse \"fo, fo, fo\": três varridas. O 76ers foi 12-1 e campeão. Na temporada, 15,3 rebotes por jogo e MVP (NBA.com e Wikipedia).\n\nAcertou? Responde antes do fim do vídeo.",
-    "ig": "Fo, fo, fo, 12-1 em 1983, 24,5 pontos e 15,3 rebotes, MVP e MVP das finais; pergunta o maior pivô da história.",
-    "obs": "NBA.com (ex-jogadores do 76ers) e Wikipedia. Trilha arena. Primeiro da lista de promoção da próxima indicação (quinta).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-moses.mp4"
+    "quando": "17h30 no X",
+    "img": "img/hoje/3012-numero-mutombo.png",
+    "arquivo": "numero-mutombo.png",
+    "x": "2001: 25 anos. Em 22/2/2001, o 76ers tinha a melhor campanha da NBA e mesmo assim trocou. 🔁\n\nTheo Ratliff, com o punho quebrado, Kukoc, Nazr Mohammed e Pepe Sanchez foram para o Hawks. Veio Dikembe Mutombo, e o time foi à final (ESPN e NBA.com).\n\nHoje: o 76ers busca outro pivô?",
+    "obs": "ESPN (23/2/2001) e NBA.com (Celebrating Dikembe Mutombo).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/numero-mutombo.png"
+   },
+   {
+    "tipo": "Reel: LeBron faz 42 anos",
+    "status": "agendado",
+    "quando": "19h30 no X (gancho amarelo), no Instagram e no TikTok (gancho azul)",
+    "img": "img/hoje/3012-reel-lebron42.png",
+    "arquivo": "reel-lebron42-azul.mp4",
+    "x": "LeBron James faz 42 anos hoje. 🎂\n\nE chegou ao aniversário com recorde: o triplo-duplo de ontem (16 pontos, 10 rebotes e 11 assistências) foi o mais velho da história da NBA, aos 41 anos e 364 dias. Ele quebrou a própria marca, de 25/11 (AP).\n\nAté quando ele joga?",
+    "ig": "Triplo-duplo mais velho da história (41 anos e 364 dias), quebrou a própria marca de 25/11, antes era de Karl Malone; convite para mandar ao amigo; pergunta até quando ele joga.",
+    "obs": "AP (ABC News) e Dallas Sports Journal (citando a AP). Trilha pop.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-30/reel-lebron42-azul.mp4"
    },
    {
     "tipo": "Aquecimento",
     "status": "agendado",
-    "quando": "23h no X",
-    "x": "Falta 1 hora: Kings x 76ers, meia-noite de Brasília. ⏰\n\nO 76ers (21-11) vem de vitória em Los Angeles. Embiid e LeBron são dúvida no relatório da NBA. O Kings (4-26) ganhou 2 dos últimos 10 (AP).\n\nPalpite da Nação (opinião): 76ers por 14. Comentários ao vivo aqui.",
-    "obs": "Se o relatório de lesões mudar, o radar corrige com edit_post."
+    "quando": "22h no X",
+    "x": "Falta 1 hora: Suns x 76ers, 23h de Brasília. ⏰\n\nO 76ers (22-11) vem de 3 vitórias seguidas na viagem e joga pela segunda noite seguida. Jaylen Brown (coxa) é dúvida, segundo a ESPN.\n\nPalpite da Nação (opinião): 76ers 112 x 108. Os comentários ao vivo saem aqui.",
+    "obs": "Se o relatório de lesões mudar (LeBron e Embiid), o radar corrige com edit_post."
+   },
+   {
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, entre 18h e 20h",
+    "img": "img/hoje/2912-reel-moses.png",
+    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Posts: 1) vitrine Adivinha quem é Moses Malone (29/12, 19h30); 2) carrossel do placar Kings 85 x 128 76ers (30/12, 2h32); 3) carrossel 16-6 com Embiid (28/12, 18h). Por quê: o vitrine é o primeiro da semana; o placar é o jogo das últimas 24 horas; o 16-6 teve 3,7 s de tempo médio e 129 visualizações, o melhor das últimas 48 horas com métrica.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-29/reel-moses.mp4",
+    "linkTexto": "Ver o vídeo"
    }
   ]
  },
  "cola": {
-  "jogo": "Kings x 76ers",
-  "quando": "Meia-noite de Brasília, na virada de terça para quarta (22h ET), no Golden 1 Center",
+  "jogo": "Suns x 76ers",
+  "quando": "23h de Brasília (21h ET), no Mortgage Matchup Center, em Phoenix",
   "pontos": [
-   "Campanha: 76ers 21-11, segundo do Leste; Kings 4-26, 15º do Oeste, 2-15 em casa (AP).",
-   "Últimos 10: 76ers 4-6 (106,0 pontos, sofre 113,1); Kings 2-8 (108,5, sofre 117,8) (AP).",
-   "Desfalques: Embiid (tornozelo), LeBron (lombar) e Jaylen Brown (posterior da coxa esquerda, acrescentado à tarde) dúvida; Hukporti fora da temporada. Kings: Keegan Murray fora, Ben Simmons fora da temporada (Aquiles), Leaky Black dúvida (PhillyVoice, ESPN).",
-   "Destaques: Maxey 23,8 nos últimos 10; Edgecombe 13,4, 5,6 rebotes, 4,5 assistências. Kings: Darius Acuff Jr. 25 pontos e 7,2 assistências (AP).",
-   "Última vez em Sacramento: 76ers 139 x 118 em 19/3/2026, Edgecombe 38 e 11 assistências, Edwards 32 (AP)."
+   "Campanha: 76ers 22-11, segundo do Leste, 11-5 fora; Suns 16-16, 10º do Oeste, 8-9 em casa (ESPN, Hoops Nightly).",
+   "Segundo jogo em duas noites: 128 x 85 no Kings ontem, 3-0 na viagem de 5. LeBron e Embiid jogaram ontem; nenhum dos dois jogou duas noites seguidas nesta temporada (Inquirer, Mizell).",
+   "Desfalques: Jaylen Brown (coxa) dúvida, Hukporti fora da temporada. Suns sem Dillon Brooks (joelho), Koa Peat (tornozelo) e Mark Williams (ombro) (ESPN).",
+   "Destaques: Maxey 24,7 pontos; Booker 26,8, Bridges 15,3, Jalen Green 13,1 (ESPN, Hoops Nightly).",
+   "LeBron faz 42 anos hoje; ontem, triplo-duplo mais velho da história (AP)."
   ],
   "roteiro": [
-   "Bola ao alto: quem jogou entre Embiid e LeBron",
-   "1º quarto: o 76ers abre vantagem cedo contra o pior do Oeste?",
+   "Bola ao alto: quem joga entre LeBron, Embiid e Brown",
+   "1º quarto: o cansaço aparece cedo?",
    "Intervalo: cartaz com placar e o número do tempo",
-   "Fim: placar, Maxey e Edgecombe, e o Suns em 23 horas"
+   "Fim: placar, Maxey x Booker e o Bucks na sexta"
   ],
   "fontes": [
    {
-    "t": "PhillyVoice (Aaronson, 29/12, Jaylen Brown)",
-    "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-status-vs-kings-jaylen-brown-lebron-james-joel-embiid-nba-rumors/"
+    "t": "Hoops Nightly (prévia)",
+    "u": "https://hoopsnightly.com/games/2026-12-30-phi-at-phx"
    },
    {
-    "t": "PhillyVoice (Aaronson, 28/12)",
-    "u": "https://www.phillyvoice.com/sixers-news-76ers-analysis-injury-report-vs-kings-status-joel-embiid-lebron-james-nba-rumors/"
+    "t": "ESPN (jogo)",
+    "u": "https://www.espn.com/nba/game/_/gameId/401910223/76ers-suns"
    },
    {
-    "t": "AP (prévia)",
-    "u": "https://sports.yahoo.com/nba/articles/sacramento-plays-philadelphia-home-skid-070355261.html"
+    "t": "Inquirer (Mizell, 30/12)",
+    "u": "https://www.inquirer.com/sixers/score-lebron-james-triple-double-sacramento-kings-jaylen-brown-20261230.html"
    },
    {
-    "t": "ESPN (prévia)",
-    "u": "https://www.espn.com/nba/preview?gameId=401910218"
+    "t": "Inquirer (Mizell, 27/12, back-to-back)",
+    "u": "https://www.inquirer.com/sixers/lebron-james-nba-los-angeles-clippers-lakers-christmas-joel-embiid-20261227.html"
    }
   ],
   "onde": "NBA League Pass"
  },
  "jogos": [
-  {
-   "d": "QUA 30/12",
-   "j": "Kings x 76ers",
-   "h": "0h",
-   "o": "virada de terça para quarta, NBA League Pass"
-  },
   {
    "d": "QUA 30/12",
    "j": "Suns x 76ers",
