@@ -145,6 +145,12 @@
       "data_jogo": "2026-12-27",
       "carrossel": "2026-12-28 12h (X 4 imagens, Instagram 5)",
       "tiktok": "2026-12-28 12h (carrossel)"
+    },
+    {
+      "jogo": "Kings 85 x 128 76ers",
+      "data_jogo": "2026-12-29",
+      "carrossel": "2026-12-30 11h30 (X 4 imagens, Instagram 5)",
+      "tiktok": "2026-12-30 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -939,6 +945,30 @@
       "titulo": "Draymond (29/12, noite): David Aldridge (The Athletic) diz que ele não descartou se apresentar ao Wizards, que o time gostaria de tê-lo e que, se pedir liberação, o Wizards quase certamente aceita; Bobby Marks (ESPN): duas regras impedem a volta ao Warriors; Fischer: Wizards aberto a ampliar a troca",
       "data": "2026-12-29",
       "status": "não usado: conferência das 21h30 pela conversa; sem liberação, nova troca nem contato do 76ers. Serve de apoio se virar notícia."
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/score-lebron-james-triple-double-sacramento-kings-jaylen-brown-20261230.html",
+      "titulo": "Gina Mizell (Inquirer, 30/12): 128 x 85; Kings 32% e 9 de 36; 1º quarto era o 27º em saldo; Barlow 22; LeBron triplo-duplo em 23 min; Brown fora",
+      "data": "2026-12-30",
+      "status": "usado no Raio-X"
+    },
+    {
+      "url": "https://abcnews.com/Sports/wireStory/lebron-james-triple-double-leads-76ers-past-kings-139254152",
+      "titulo": "AP: LeBron quebrou a própria marca de triplo-duplo mais velho (25/11, Heat); 33 x 11 no 1º quarto; 3-0 na viagem",
+      "data": "2026-12-30",
+      "status": "usado no Raio-X e no reel"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
+      "titulo": "Kris Rhim (ESPN, 30/12): LeBron diz que Draymond seria trunfo para qualquer candidato e que decidir é da diretoria; sem interesse ou conversa do 76ers noticiados",
+      "data": "2026-12-30",
+      "status": "descartado (sem fato novo para o fio Draymond)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/wizards-hope-keep-draymond-green-035339619.html",
+      "titulo": "HoopsHype/Jake Fischer: Wizards quer manter Draymond se troca com 3 times não sair; 76ers não citado",
+      "data": "2026-12-30",
+      "status": "descartado"
     }
   ],
   "curiosidades": [
@@ -1101,6 +1131,10 @@
     {
       "tema": "História do confronto: Edgecombe 38 em Sacramento, 19/3/2026",
       "data": "2026-12-29"
+    },
+    {
+      "tema": "2001: 25 anos: a troca por Mutombo (22/2/2001)",
+      "data": "2026-12-30"
     }
   ],
   "reels": [
@@ -1243,6 +1277,10 @@
     {
       "tema": "Vitrine: Adivinha quem é, Moses Malone (fo, fo, fo, 1983)",
       "data": "2026-12-29"
+    },
+    {
+      "tema": "LeBron faz 42 anos hoje (triplo-duplo mais velho da história, 41 anos e 364 dias)",
+      "data": "2026-12-30"
     }
   ],
   "prejogos": [
@@ -1310,6 +1348,11 @@
       "jogo": "Kings x 76ers",
       "data": "2026-12-29",
       "publicado": "X, Instagram e TikTok 12h (jogo 0h de 30/12)"
+    },
+    {
+      "jogo": "Suns x 76ers",
+      "data": "2026-12-30",
+      "publicado": "X e Instagram 14h, TikTok 17h"
     }
   ],
   "posjogo": [
@@ -1722,6 +1765,21 @@
       "formato": "Adivinha quem é",
       "tema": "Moses Malone (vitrine)",
       "data": "2026-12-29"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Kings 85 x 128 76ers (3 números)",
+      "data": "2026-12-30"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Pré-jogo Suns x 76ers (prejogo, Na Filadélfia, comparativo)",
+      "data": "2026-12-30"
+    },
+    {
+      "formato": "Reel",
+      "tema": "LeBron faz 42 anos: triplo-duplo mais velho da história",
+      "data": "2026-12-30"
     }
   ],
   "agendas": [
@@ -1936,6 +1994,11 @@
       "estilo": "arena",
       "video": "reel-moses.mp4",
       "data": "2026-12-29"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-lebron42-amarelo.mp4 e reel-lebron42-azul.mp4",
+      "data": "2026-12-30"
     }
   ],
   "fatos": [
@@ -2928,10 +2991,45 @@
       "fato": "Reel extra Instagram: Adivinha quem é Barkley (vídeo do TikTok de 28/12)",
       "canal": "instagram",
       "data": "2026-12-29"
+    },
+    {
+      "fato": "Raio-X Kings 85 x 128: Kings 32% e 9 de 36 de três (Inquirer), 33 x 11 no 1º quarto (AP), Barlow 22 recorde no ano, 3-0 na viagem, vantagem de 51",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "Pré-jogo Suns x 76ers 23h League Pass; 22-11, 11-5 fora; Suns 16-16 sem Brooks, Peat e Williams; Brown dúvida",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "Na Filadélfia: Mizell (Inquirer) diz que LeBron e Embiid não jogaram duas noites seguidas na temporada",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "Comparativo Suns x 76ers: 22 x 16 vitórias, 11-5 fora x 8-9 em casa, tocos 4,7 x 3,7 (ESPN)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "2001: 25 anos: troca por Mutombo em 22/2/2001 (Ratliff, Kukoc, Mohammed e Sanchez ao Hawks), ESPN e NBA.com",
+      "canal": "x",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "Reel LeBron 42 anos: triplo-duplo mais velho da história, 41 anos e 364 dias, quebrou a marca de 25/11; antes, Karl Malone (AP)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-30"
+    },
+    {
+      "fato": "Stories: melhor pivô (Moses, Mutombo ou Embiid); Maxey ou Booker (24,7 x 26,8)",
+      "canal": "instagram story",
+      "data": "2026-12-30"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-30 07:52 em andamento",
+    "manha": "2026-12-30 08:13 feito: dia seguinte ao Kings e dia de jogo (Suns x 76ers 23h, segundo de duas noites). Raio-X 11h30 X e Instagram, 12h TikTok; pré-jogo 14h X e Instagram (carrossel de 4), 17h TikTok; Na Filadélfia 15h30 (Mizell: LeBron e Embiid nunca jogaram duas noites seguidas); comparativo 16h30; 2001 Mutombo 17h30 no X; reel LeBron 42 anos 19h30 nos três; aquecimento 22h; stories 16h30 e 22h. Draymond: nada novo (LeBron comentou à ESPN, sem interesse do 76ers). Item de promoção na central. Canais conectados. Central no Claude: o artifact chegou a 256 MiB; atualizei só o central.js, com as imagens de hoje apontando para a cópia do GitHub Pages; o Claude na conversa precisa limpar img/hoje antigos do artifact. Fim 08:13.",
     "radar": "2026-12-29 17:53 feito: sem pauta nova. Draymond: nada novo (sem liberação, nova troca ou contato do 76ers; Aaronson/PhillyVoice e Liberty Ballers só analisam; Charania: 76ers sondou Anthony Davis nos últimos dias, não usado por repetir o tema do fio). Relatório de lesões mudou: Jaylen Brown (posterior da coxa esquerda) dúvida, com Embiid e LeBron (PhillyVoice, 29/12 13h06 ET); aquecimento do X das 23h corrigido com edit_post e cola da central atualizada. Canais conectados. Nada novo agendado. Fim 17:55.",
     "posjogo": "2026-12-30 02:32 feito pelo Claude na conversa (Kings 85 x 128 76ers)",
     "aovivo": "2026-12-29: Kings x 76ers completo pela conversa: 6 comentários ao vivo no X (0h09 a 2h00, com cartaz no intervalo; meio do 3º, reta final e clutch pulados de propósito, jogo resolvido desde o 1º quarto) e placar 2h32 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação.",
@@ -2943,66 +3041,73 @@
   "plano": [
     {
       "canal": "x, instagram, tiktok",
-      "hora": "12:00",
-      "formato": "pré-jogo (X cartaz; Instagram carrossel prejogo, manchete, comparativo, palpite; TikTok carrossel)",
-      "gancho": "Hoje tem 76ers: Kings x 76ers, meia-noite",
-      "fato": "Embiid e LeBron dúvida; Kings 4-26, 2-15 em casa (AP)"
+      "hora": "11:30 (TikTok 12:00)",
+      "formato": "Raio-X carrossel, capa azul",
+      "gancho": "Raio-X de Kings 85 x 128 76ers: o Kings acertou só 32%",
+      "fato": "32% e 9 de 36 de três (Inquirer); 33 x 11 no 1º quarto (AP); Barlow 22, recorde no ano"
     },
     {
-      "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "numero azul",
-      "gancho": "2-15, o Kings em casa",
-      "fato": "Kings 2-15 em casa (AP)"
-    },
-    {
-      "canal": "instagram",
-      "hora": "15:00",
-      "formato": "reel extra (Adivinha quem é Barkley, do TikTok de 28/12)",
-      "gancho": "Adivinha quem é",
-      "fato": "Barkley"
+      "canal": "x, instagram",
+      "hora": "14:00",
+      "formato": "pré-jogo (X cartaz; Instagram carrossel prejogo, manchete, comparativo, palpite)",
+      "gancho": "Hoje tem 76ers: Suns x 76ers, 23h",
+      "fato": "22-11, 11-5 fora; Suns 16-16 sem Brooks, Peat e Williams (ESPN); Brown dúvida"
     },
     {
       "canal": "x",
       "hora": "15:30",
       "formato": "manchete branca (Na Filadélfia)",
-      "gancho": "Embiid ou LeBron: um dos dois deve descansar",
-      "fato": "Aaronson (PhillyVoice, 28/12): folga de Embiid hoje ou quarta; único back-to-back até a 2ª metade de janeiro"
+      "gancho": "LeBron e Embiid jogaram ontem. E hoje?",
+      "fato": "Mizell (Inquirer): nenhum dos dois jogou duas noites seguidas na temporada"
     },
     {
       "canal": "x",
       "hora": "16:30",
-      "formato": "comparativo azul",
-      "gancho": "Kings x 76ers em números: 21-11 contra 4-26",
-      "fato": "últimos 10 4 x 2; FG 46,1 x 44,9; adversário 47 x 48,3 (ESPN e AP)"
+      "formato": "comparativo branco",
+      "gancho": "Suns x 76ers em números: 22 vitórias contra 16",
+      "fato": "11-5 fora x 8-9 em casa; tocos 4,7 x 3,7 (ESPN)"
     },
     {
-      "canal": "x, instagram",
-      "hora": "18:00",
-      "formato": "reel drumline, gancho amarelo",
-      "gancho": "Edgecombe em Sacramento? Lembra dos 38",
-      "fato": "19/3/2026, 76ers 139 x 118, Edgecombe 38 e 11 ast, Edwards 32 (AP/6abc e Deadspin)"
+      "canal": "instagram story",
+      "hora": "16:30",
+      "formato": "cartaz azul",
+      "gancho": "Moses, Mutombo ou Embiid?",
+      "fato": "melhor pivô da história"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "17:00",
+      "formato": "carrossel pré-jogo (prejogo, manchete, comparativo)",
+      "gancho": "Onde assistir 76ers hoje: Suns x 76ers",
+      "fato": "quem descansa: LeBron ou Embiid"
+    },
+    {
+      "canal": "x",
+      "hora": "17:30",
+      "formato": "numero azul (2001: 25 anos)",
+      "gancho": "2001: o 76ers tinha a melhor campanha e mesmo assim trocou",
+      "fato": "troca por Mutombo em 22/2/2001 (ESPN, NBA.com)"
     },
     {
       "canal": "x, instagram, tiktok",
       "hora": "19:30",
-      "formato": "vitrine Adivinha quem é, arena, gancho azul",
-      "gancho": "Ele previu o título. Quem é?",
-      "fato": "Moses Malone: fo, fo, fo, 12-1 em 1983, 15,3 rebotes, MVP e MVP das finais (NBA.com e Wikipedia)"
+      "formato": "reel pop (X gancho amarelo; Instagram e TikTok azul)",
+      "gancho": "LeBron faz 42 anos hoje",
+      "fato": "triplo-duplo mais velho da história, 41 anos e 364 dias (AP)"
     },
     {
       "canal": "x",
-      "hora": "23:00",
+      "hora": "22:00",
       "formato": "aquecimento (texto)",
-      "gancho": "Falta 1 hora: Kings x 76ers",
-      "fato": "palpite 76ers por 14"
+      "gancho": "Falta 1 hora: Suns x 76ers",
+      "fato": "palpite 76ers 112 x 108"
     },
     {
       "canal": "instagram story",
-      "hora": "23:00",
+      "hora": "22:00",
       "formato": "cartaz amarelo",
-      "gancho": "Quem descansa? Embiid ou LeBron",
-      "fato": "os dois dúvida"
+      "gancho": "Maxey ou Booker?",
+      "fato": "24,7 x 26,8 (ESPN)"
     }
   ],
   "fios": [
@@ -3032,9 +3137,9 @@
     },
     {
       "fio": "Campanha fora de casa",
-      "valor": "8-4 fora (10-5 em casa)",
-      "ate": "jogo de 14/12 (Magic)",
-      "fonte": "Fox Sports (até 13/12) mais o jogo de 14/12",
+      "valor": "11-5 fora",
+      "ate": "jogo de 29/12 (Kings)",
+      "fonte": "ESPN, 30/12",
       "ultimo_post": "19/11 (número do dia no X, Instagram e TikTok)",
       "proximo_marco": "só volta se virar a melhor da liga, com fonte"
     },
@@ -3056,10 +3161,10 @@
     },
     {
       "fio": "Triplos-duplos de LeBron James",
-      "valor": "126 na carreira (quinto da história), 1 pelo 76ers",
-      "ate": "jogo de 25/11 (Heat)",
-      "fonte": "AP, Inquirer e sixers.com",
-      "ultimo_post": "26/11 (número do dia em todos os canais)",
+      "valor": "127 na carreira (Inquirer), 2 pelo 76ers; o mais velho da história com triplo-duplo (41 anos e 364 dias), recorde que já era dele (AP)",
+      "ate": "jogo de 29/12 (Kings)",
+      "fonte": "AP e Inquirer, 30/12",
+      "ultimo_post": "30/12 (reel de aniversário em todos os canais)",
       "proximo_marco": "subir no ranking histórico"
     },
     {
