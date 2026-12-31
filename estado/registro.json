@@ -157,6 +157,12 @@
       "data_jogo": "2026-12-29",
       "carrossel": "2026-12-30 11h30 (X 4 imagens, Instagram 5)",
       "tiktok": "2026-12-30 12h (carrossel)"
+    },
+    {
+      "jogo": "Suns 123 x 117 76ers",
+      "data_jogo": "2026-12-30",
+      "carrossel": "2026-12-31 12h (X 4 imagens, Instagram 5)",
+      "tiktok": "2026-12-31 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -987,6 +993,24 @@
       "titulo": "Draymond (30/12, 21h): David Aldridge (The Athletic): 76ers e/ou Celtics são os destinos favoritos dele se o Wizards aceitar liberá-lo, pelo mínimo de veterano; Shams Charania (ESPN, SportsCenter): em caso de liberação, 76ers, Lakers e Celtics estão entre os favoritos; antes o Wizards tenta ampliar a troca para 3 ou 4 times. Sem contato do 76ers noticiado. Não usados: Woike (Lakers), Iko (Rockets), Fischer (Pistons), HoopsHype (Wizards esgota trocas antes)",
       "data": "2026-12-30",
       "status": "usado: fio de 2 no X 21h02, story no Instagram e foto no TikTok (RUMOR)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-vj-edgecombe-leaves-loss-to-suns-early-after-hard-scary-foul-from-devin-booker-045649046.html",
+      "titulo": "Ryan Young (Yahoo, 31/12): Edgecombe saiu com dor nas costas após flagrante de Booker; raio-X negativo, nova avaliação na quinta (Nurse)",
+      "data": "2026-12-31",
+      "status": "usado no X 10h e no story"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/tyrese-maxey-devin-booker-phoenix-suns-20261231.html",
+      "titulo": "Gina Mizell (Inquirer, 31/12): virada do Suns; 76ers apagou 14 no 4º quarto; Brown 36 recorde no ano; Bucks 5-29",
+      "data": "2026-12-31",
+      "status": "usado no Raio-X e no número do dia"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/observations-sixers-lose-suns-despite-234458626.html",
+      "titulo": "Noah Levick (NBC Sports Philadelphia): 76ers 15-2 no clutch; 111 x 110; raio-X de Edgecombe negativo",
+      "data": "2026-12-31",
+      "status": "usado no Raio-X"
     }
   ],
   "curiosidades": [
@@ -1153,6 +1177,10 @@
     {
       "tema": "2001: 25 anos: a troca por Mutombo (22/2/2001)",
       "data": "2026-12-30"
+    },
+    {
+      "tema": "Adivinha quem é: Wilt Chamberlain",
+      "data": "2026-12-31"
     }
   ],
   "reels": [
@@ -1299,6 +1327,10 @@
     {
       "tema": "LeBron faz 42 anos hoje (triplo-duplo mais velho da história, 41 anos e 364 dias)",
       "data": "2026-12-30"
+    },
+    {
+      "tema": "Adivinha quem é: Wilt Chamberlain (3 MVPs, 68-13 em 1966-67)",
+      "data": "2026-12-31"
     }
   ],
   "prejogos": [
@@ -1798,6 +1830,21 @@
       "formato": "Reel",
       "tema": "LeBron faz 42 anos: triplo-duplo mais velho da história",
       "data": "2026-12-30"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Suns 123 x 117 76ers (3 números)",
+      "data": "2026-12-31"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "22-12 na virada do ano, segundo do Leste",
+      "data": "2026-12-31"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Wilt Chamberlain",
+      "data": "2026-12-31"
     }
   ],
   "agendas": [
@@ -2017,6 +2064,11 @@
       "estilo": "pop",
       "video": "reel-lebron42-amarelo.mp4 e reel-lebron42-azul.mp4",
       "data": "2026-12-30"
+    },
+    {
+      "estilo": "lofi",
+      "video": "reel-wilt.mp4",
+      "data": "2026-12-31"
     }
   ],
   "fatos": [
@@ -3049,10 +3101,35 @@
       "fato": "LeBron e Embiid poupados contra o Suns (controle de carga); Brown volta",
       "canal": "x, instagram",
       "data": "2026-12-30"
+    },
+    {
+      "fato": "Edgecombe saiu com dor nas costas após flagrante de Booker; raio-X negativo, nova avaliação em 31/12 (Nurse, via Yahoo e NBC)",
+      "canal": "x, instagram story",
+      "data": "2026-12-31"
+    },
+    {
+      "fato": "Raio-X Suns 123 x 117: Brown e Maxey 70 (Brown 36, recorde no ano), 14 de desvantagem apagados até 111 x 110, Gillespie a 51 s (118 x 117), clutch 15-2",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-31"
+    },
+    {
+      "fato": "22-12 na virada do ano, segundo do Leste atrás do Celtics (24-8); Bucks 5-29",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-31"
+    },
+    {
+      "fato": "Adivinha quem é: Wilt Chamberlain (3 MVPs pela Filadélfia; 68-13 e título em 1966-67)",
+      "canal": "x, instagram, tiktok",
+      "data": "2026-12-31"
+    },
+    {
+      "fato": "Stories: Edgecombe joga sexta?; Seu pedido para 2027?",
+      "canal": "instagram story",
+      "data": "2026-12-31"
     }
   ],
   "rodadas": {
-    "manha": "2026-12-31 07:51 em andamento",
+    "manha": "2026-12-31 08:05 feito: dia seguinte à derrota em Phoenix, sem jogo hoje (Bucks x 76ers sexta 22h). Edgecombe (costas, raio-X negativo, nova avaliação hoje) no X 10h e story 11h; Raio-X 12h nos três; número 22-12 na virada do ano 16h X e Instagram, 18h TikTok; Adivinha quem é Wilt Chamberlain 19h30 X e Instagram, 21h30 TikTok; story 20h30 pedido para 2027. Sem item de promoção (houve ontem). Draymond: nada novo. Canais conectados. Central atualizada (só central.js no Claude, imagens pelo Pages). Radar: conferir a avaliação de Edgecombe. Fim 08:05.",
     "radar": "2026-12-30 17:58 feito: relatório de lesões mudou (Aaronson, PhillyVoice; Bleacher Report): LeBron (costas) e Embiid (tornozelo) fora contra o Suns, controle de carga; Jaylen Brown fora do relatório, joga. Notícia no X 18h15 (manchete branca) e Instagram 21h (carrossel com pergunta); TikTok já tinha 3 posts. Aquecimento das 22h no X corrigido com edit_post. Cola atualizada na central e no Pages. Draymond: nada novo. Canais conectados. Fim 17:58.",
     "posjogo": "2026-12-31 01:37 feito pelo Claude na conversa (Suns 123 x 117 76ers)",
     "aovivo": "2026-12-30: Suns x 76ers completo pela conversa: 9 comentários ao vivo no X (23h09 a 1h28, com cartaz no intervalo) e placar 1h37 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação. Dois deslizes nos comentários, sem como editar no X: o de 0h39 disse que Brown tinha 4 faltas e a estatística mostrava 3 no fim do 3º (terminou com 4); o de 1h09 disse 14 pontos seguidos do Suns \"no começo do último quarto\", e a sequência foi do fim do 3º ao começo do 4º. Lição: os números individuais oscilam no ao vivo; citar falta e sequência só com o período conferido.",
@@ -3063,90 +3140,69 @@
   },
   "plano": [
     {
-      "canal": "x, instagram, tiktok",
-      "hora": "11:30 (TikTok 12:00)",
-      "formato": "Raio-X carrossel, capa azul",
-      "gancho": "Raio-X de Kings 85 x 128 76ers: o Kings acertou só 32%",
-      "fato": "32% e 9 de 36 de três (Inquirer); 33 x 11 no 1º quarto (AP); Barlow 22, recorde no ano"
-    },
-    {
-      "canal": "x, instagram",
-      "hora": "14:00",
-      "formato": "pré-jogo (X cartaz; Instagram carrossel prejogo, manchete, comparativo, palpite)",
-      "gancho": "Hoje tem 76ers: Suns x 76ers, 23h",
-      "fato": "22-11, 11-5 fora; Suns 16-16 sem Brooks, Peat e Williams (ESPN); Brown dúvida"
-    },
-    {
       "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca (Na Filadélfia)",
-      "gancho": "LeBron e Embiid jogaram ontem. E hoje?",
-      "fato": "Mizell (Inquirer): nenhum dos dois jogou duas noites seguidas na temporada"
-    },
-    {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo branco",
-      "gancho": "Suns x 76ers em números: 22 vitórias contra 16",
-      "fato": "11-5 fora x 8-9 em casa; tocos 4,7 x 3,7 (ESPN)"
+      "hora": "10:00",
+      "formato": "manchete branca Notícia",
+      "gancho": "VJ Edgecombe saiu de Suns x 76ers com dor nas costas",
+      "fato": "falta flagrante de Booker; raio-X negativo, nova avaliação hoje (Nurse via Yahoo e NBC)"
     },
     {
       "canal": "instagram story",
-      "hora": "16:30",
+      "hora": "11:00",
       "formato": "cartaz azul",
-      "gancho": "Moses, Mutombo ou Embiid?",
-      "fato": "melhor pivô da história"
+      "gancho": "Edgecombe joga sexta?",
+      "fato": "dor nas costas, raio-X negativo"
+    },
+    {
+      "canal": "x, instagram, tiktok",
+      "hora": "12:00",
+      "formato": "Raio-X carrossel, capa amarela",
+      "gancho": "Raio-X de Suns 123 x 117 76ers: Brown e Maxey somaram 70",
+      "fato": "70 de Brown (36, recorde no ano) e Maxey (34); 14 de desvantagem apagados até 111 x 110; Gillespie a 51 s, 118 x 117"
+    },
+    {
+      "canal": "x, instagram",
+      "hora": "16:00",
+      "formato": "numero azul (X); carrossel com pergunta amarela (Instagram)",
+      "gancho": "22-12: o 76ers entra em 2027 em segundo no Leste",
+      "fato": "atrás só do Celtics (24-8, ESPN); Bucks 5-29 (Inquirer)"
     },
     {
       "canal": "tiktok",
-      "hora": "17:00",
-      "formato": "carrossel pré-jogo (prejogo, manchete, comparativo)",
-      "gancho": "Onde assistir 76ers hoje: Suns x 76ers",
-      "fato": "quem descansa: LeBron ou Embiid"
-    },
-    {
-      "canal": "x",
-      "hora": "17:30",
-      "formato": "numero azul (2001: 25 anos)",
-      "gancho": "2001: o 76ers tinha a melhor campanha e mesmo assim trocou",
-      "fato": "troca por Mutombo em 22/2/2001 (ESPN, NBA.com)"
-    },
-    {
-      "canal": "x, instagram, tiktok",
-      "hora": "19:30",
-      "formato": "reel pop (X gancho amarelo; Instagram e TikTok azul)",
-      "gancho": "LeBron faz 42 anos hoje",
-      "fato": "triplo-duplo mais velho da história, 41 anos e 364 dias (AP)"
-    },
-    {
-      "canal": "x",
-      "hora": "22:00",
-      "formato": "aquecimento (texto)",
-      "gancho": "Falta 1 hora: Suns x 76ers",
-      "fato": "palpite 76ers 112 x 108"
-    },
-    {
-      "canal": "instagram story",
-      "hora": "22:00",
-      "formato": "cartaz amarelo",
-      "gancho": "Maxey ou Booker?",
-      "fato": "24,7 x 26,8 (ESPN)"
+      "hora": "18:00",
+      "formato": "carrossel de 2 (número azul, pergunta amarela)",
+      "gancho": "76ers 2027: 22-12, segundo do Leste",
+      "fato": "o mesmo"
     },
     {
       "canal": "x, instagram",
-      "hora": "18:15 (Instagram 21:00)",
-      "formato": "manchete branca Notícia (Instagram carrossel com pergunta amarela)",
-      "gancho": "LeBron James e Joel Embiid estão fora de Suns x 76ers hoje",
-      "fato": "poupados no segundo de duas noites; Brown volta (PhillyVoice)"
+      "hora": "19:30",
+      "formato": "reel lofi, gancho amarelo",
+      "gancho": "Adivinha quem é: 3 vezes MVP pelo 76ers",
+      "fato": "Wilt Chamberlain: 68-13 e título em 1966-67 (NBA.com)"
+    },
+    {
+      "canal": "instagram story",
+      "hora": "20:30",
+      "formato": "cartaz amarelo",
+      "gancho": "Seu pedido para 2027?",
+      "fato": "título, Embiid saudável ou Maxey MVP"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "Adivinha quem é (mesmo vídeo)",
+      "gancho": "Adivinha quem é: 3 vezes MVP pelo 76ers",
+      "fato": "Wilt Chamberlain"
     }
   ],
   "fios": [
     {
       "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-      "valor": "15-1",
-      "ate": "jogo de 27/12 (Clippers)",
-      "fonte": "NBC Sports Philadelphia (Noah Levick), 27/12",
-      "ultimo_post": "15-1 em 28/12 (Raio-X)",
+      "valor": "15-2",
+      "ate": "jogo de 30/12 (Suns)",
+      "fonte": "NBC Sports Philadelphia (Noah Levick), 30/12",
+      "ultimo_post": "15-2 em 31/12 (apoio no Raio-X)",
       "proximo_marco": "20 vitórias ou melhor campanha da liga com fonte"
     },
     {
@@ -3263,10 +3319,10 @@
     },
     {
       "fio": "Lugar no Leste",
-      "valor": "21-11, segundo do Leste (AP, 28/12)",
-      "ate": "prévia de 29/12",
-      "fonte": "classificação da ESPN, 26/12",
-      "ultimo_post": "27/12 (story e comparativo)",
+      "valor": "22-12, segundo do Leste, atrás do Celtics (24-8)",
+      "ate": "jogo de 30/12",
+      "fonte": "ESPN (classificação de 30/12)",
+      "ultimo_post": "31/12 (número do dia em todos os canais)",
       "proximo_marco": "voltar ao primeiro lugar"
     },
     {
