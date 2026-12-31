@@ -1,14 +1,14 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 31/12, às 08h05",
+ "atualizado": "quinta, 31/12, às 12h56",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: manhã, 08h05."
+  "texto": "Ligado. Última rodada: radar, 12h56."
  },
  "campanha": "22 vitórias e 12 derrotas, segundo do Leste; 3-1 na viagem de 5 jogos. Sexta, 22h, Bucks x 76ers",
  "hoje": {
   "data": "Quinta, 31/12",
-  "resumo": "Dia seguinte à derrota em Phoenix, sem jogo hoje: Edgecombe às 10h, Raio-X às 12h, 22-12 na virada do ano às 16h e Adivinha quem é (Wilt Chamberlain) às 19h30.",
+  "resumo": "Dia seguinte à derrota em Phoenix, sem jogo hoje: Edgecombe às 10h, Raio-X às 12h, 22-12 na virada do ano às 16h e Adivinha quem é (Wilt Chamberlain) às 19h30. Radar: Nurse sobre a falta de Booker às 13h10 (X) e 18h (Instagram).",
   "itens": [
    {
     "tipo": "Notícia: Edgecombe sai com dor nas costas",
@@ -20,6 +20,17 @@ window.CENTRAL = {
     "ig": "Story às 11h: \"Edgecombe joga sexta?\"",
     "obs": "Nick Nurse: raio-X negativo, nova avaliação hoje (Yahoo Sports, Ryan Young; NBC Sports Philadelphia, Noah Levick). O radar confere a atualização.",
     "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/manchete-edgecombe.png"
+   },
+   {
+    "tipo": "Na Filadélfia: Nurse contesta o flagrante 1 de Booker",
+    "status": "agendado",
+    "quando": "13h10 no X; 18h no Instagram (carrossel com pergunta)",
+    "img": "img/hoje/3112-direto-nurse.png",
+    "arquivo": "direto-nurse.png",
+    "x": "Nick Nurse não engoliu a falta de Devin Booker em VJ Edgecombe. 😤\n\nA arbitragem deu flagrante 1, falta dura sem expulsão. Para o técnico do 76ers, era flagrante 2, que tira o jogador do jogo. Booker disse que \"não quis fazer aquilo\" (Inquirer).\n\nFoi flagrante 2?",
+    "ig": "Carrossel: aspas de Nurse e Foi flagrante 2? (A ou B).",
+    "obs": "Gina Mizell (Inquirer, 31/12). Avaliação de Edgecombe ainda sem resultado às 12h51; Draymond: nada novo.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/direto-nurse.png"
    },
    {
     "tipo": "Raio-X: Suns 123 x 117 76ers",
