@@ -1,84 +1,146 @@
 /* Dados da Central Nação Sixers. O motor (tarefa agendada) reescreve este arquivo a cada execução, sempre neste formato. */
 window.CENTRAL = {
- "atualizado": "quinta, 31/12, às 12h56",
+ "atualizado": "sexta, 01/01, às 08h12",
  "motor": {
   "ligado": true,
-  "texto": "Ligado. Última rodada: radar, 12h56."
+  "texto": "Ligado. Última rodada: manhã, 08h12."
  },
- "campanha": "22 vitórias e 12 derrotas, segundo do Leste; 3-1 na viagem de 5 jogos. Sexta, 22h, Bucks x 76ers",
+ "campanha": "22 vitórias e 12 derrotas, segundo do Leste; 3-1 na viagem de 5 jogos. Hoje, 22h, Bucks x 76ers",
  "hoje": {
-  "data": "Quinta, 31/12",
-  "resumo": "Dia seguinte à derrota em Phoenix, sem jogo hoje: Edgecombe às 10h, Raio-X às 12h, 22-12 na virada do ano às 16h e Adivinha quem é (Wilt Chamberlain) às 19h30. Radar: Nurse sobre a falta de Booker às 13h10 (X) e 18h (Instagram).",
+  "data": "Sexta, 01/01",
+  "resumo": "Dia de jogo em Milwaukee (22h): pré-jogo às 12h, a NBA muda a falta de Booker para flagrante 2 às 15h30, From Brazil às 16h, comparativo às 16h30, reel de 2001 às 18h e aquecimento às 21h.",
   "itens": [
    {
-    "tipo": "Notícia: Edgecombe sai com dor nas costas",
+    "tipo": "Pré-jogo: Bucks x 76ers",
     "status": "agendado",
-    "quando": "10h no X",
-    "img": "img/hoje/3112-manchete-edgecombe.png",
-    "arquivo": "manchete-edgecombe.png",
-    "x": "VJ Edgecombe saiu de Suns x 76ers com dor nas costas. 🩹\n\nEle caiu de costas depois de uma falta flagrante de Devin Booker no último quarto. Segundo o técnico Nick Nurse, o raio-X deu negativo, e ele passa por nova avaliação hoje (Yahoo Sports e NBC Sports Philadelphia).",
-    "ig": "Story às 11h: \"Edgecombe joga sexta?\"",
-    "obs": "Nick Nurse: raio-X negativo, nova avaliação hoje (Yahoo Sports, Ryan Young; NBC Sports Philadelphia, Noah Levick). O radar confere a atualização.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/manchete-edgecombe.png"
+    "quando": "12h no X; 12h no Instagram (carrossel de 4: comparativo, pré-jogo, flagrante, palpite) e no TikTok (carrossel de 4)",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-prejogo-bucks.png",
+    "arquivo": "prejogo-bucks.png",
+    "x": "Hoje tem 76ers: Bucks x 76ers, às 22h de Brasília, no NBA League Pass. 🏀\n\nÚltimo jogo da viagem. O Bucks (5-30) perdeu os 12 últimos; o 76ers (22-12) venceu os 2 duelos do ano. LeBron e Embiid voltam; Edgecombe (costas) é dúvida (Inquirer).",
+    "ig": "Carrossel com capa azul (comparativo), pré-jogo, notícia do flagrante e palpite; legenda pede o placar.",
+    "obs": "Bucks 5-30 e 12 derrotas seguidas (ESPN, Yahoo e Washington Post: Hawks 128 x 111 ontem). Duelos: 127 x 116 (AP) e 132 x 129. Edgecombe e Caldwell-Pope dúvida; LeBron e Embiid fora do relatório (Inquirer, Chris Hine, e NBC Sports).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/prejogo-bucks.png"
    },
    {
-    "tipo": "Na Filadélfia: Nurse contesta o flagrante 1 de Booker",
+    "tipo": "Notícia: flagrante de Booker vira flagrante 2",
     "status": "agendado",
-    "quando": "13h10 no X; 18h no Instagram (carrossel com pergunta)",
-    "img": "img/hoje/3112-direto-nurse.png",
-    "arquivo": "direto-nurse.png",
-    "x": "Nick Nurse não engoliu a falta de Devin Booker em VJ Edgecombe. 😤\n\nA arbitragem deu flagrante 1, falta dura sem expulsão. Para o técnico do 76ers, era flagrante 2, que tira o jogador do jogo. Booker disse que \"não quis fazer aquilo\" (Inquirer).\n\nFoi flagrante 2?",
-    "ig": "Carrossel: aspas de Nurse e Foi flagrante 2? (A ou B).",
-    "obs": "Gina Mizell (Inquirer, 31/12). Avaliação de Edgecombe ainda sem resultado às 12h51; Draymond: nada novo.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/direto-nurse.png"
+    "quando": "15h30 no X; dentro do carrossel do Instagram e do TikTok às 12h",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-manchete-flagrante.png",
+    "arquivo": "manchete-flagrante.png",
+    "x": "NOTÍCIA: a NBA deu razão a Nick Nurse. A falta de Devin Booker em VJ Edgecombe virou flagrante 2, a falta dura que expulsa na hora. 🟥\n\nMarcada assim no jogo, Booker sairia a 5min38 do fim; ele fez mais 8 pontos depois (Inquirer e Chris Haynes).\n\nTarde demais?",
+    "ig": "Foto 3 do carrossel do pré-jogo.",
+    "obs": "Inquirer (Chris Hine, 31/12) e Chris Haynes (via ClutchPoints/Yahoo). Sem suspensão citada em fonte forte; não usei.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/manchete-flagrante.png"
    },
    {
-    "tipo": "Raio-X: Suns 123 x 117 76ers",
+    "tipo": "From Brazil: LeBron, 41 anos e 364 dias",
     "status": "agendado",
-    "quando": "12h no X (4 imagens), no Instagram (carrossel de 5) e no TikTok (carrossel de 4)",
-    "img": "img/hoje/3112-raiox-capa.png",
-    "arquivo": "raiox-capa.png",
-    "x": "Raio-X de Suns 123 x 117 76ers: Jaylen Brown e Tyrese Maxey somaram 70 pontos. 🔎\n\nO 76ers perdia por 14 no último quarto e virou para 111 x 110 (Inquirer). Mas, a 51 segundos do fim, Gillespie acertou de três e o Suns virou de novo (AP).\n\nO que faltou?",
-    "ig": "Carrossel: capa amarela, 70 de Brown e Maxey, 14 de desvantagem apagados, 51 segundos (Gillespie) e O que fica.",
-    "obs": "Inquirer (Mizell), AP, NBC Sports Philadelphia (Levick), On SI, Yahoo. Fontes divergem no placar do intervalo e na corrida do Suns; não usei.",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/raiox-capa.png"
+    "quando": "16h no X e no Instagram, marcando @sixers",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-fb-lebron.png",
+    "arquivo": "fb-lebron.png",
+    "x": "From Brazil 🇧🇷: 41 years and 364 days.\n\nThat's how old LeBron James was when he posted the oldest triple-double in NBA history this week: 16 points, 10 rebounds and 11 assists in a 128-85 win in Sacramento.\n\nHappy 2027, @sixers. Now, Milwaukee.",
+    "ig": "Foto com legenda em inglês e em português; pergunta sobre o melhor momento de 2026.",
+    "obs": "AP (triplo-duplo mais velho da história, 16, 10 e 11 em 23 minutos).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/fb-lebron.png"
    },
    {
-    "tipo": "Número do dia: 22-12 na virada do ano",
+    "tipo": "O confronto em números",
     "status": "agendado",
-    "quando": "16h no X e no Instagram (carrossel com pergunta); 18h no TikTok (carrossel de 2)",
-    "img": "img/hoje/3112-numero-virada.png",
-    "arquivo": "numero-virada.png",
-    "x": "22-12: o 76ers entra em 2027 em segundo no Leste. 📈\n\nAtrás só do Celtics (24-8, ESPN). E o próximo adversário é o último da conferência: o Bucks, com 5-29 (Inquirer). Sexta, 22h de Brasília.\n\nOnde o 76ers termina a temporada?",
-    "ig": "Carrossel: 22-12 e Onde o 76ers termina?; convite para mandar a um amigo.",
-    "obs": "ESPN (classificação: Celtics 24-8) e Inquirer (Bucks 5-29).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/numero-virada.png"
+    "quando": "16h30 no X",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-comparativo-bucks.png",
+    "arquivo": "comparativo-bucks.png",
+    "x": "Bucks x 76ers em números: 22 vitórias contra 5. 📊\n\nO Bucks não venceu nenhum dos últimos 10 jogos (ESPN) e chegou a 12 derrotas seguidas ontem. O 76ers ganhou 4 dos últimos 10.\n\nVitória com folga ou armadilha?",
+    "ig": "Capa do carrossel das 12h.",
+    "obs": "ESPN (classificação; Bucks 0-10 nos últimos 10, 76ers 4-6) e Washington Post (12ª derrota seguida).",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/comparativo-bucks.png"
    },
    {
-    "tipo": "Adivinha quem é: Wilt Chamberlain",
+    "tipo": "Reel: 76ers x Bucks já valeu final (2001)",
     "status": "agendado",
-    "quando": "19h30 no X e no Instagram (reel); 21h30 no TikTok",
-    "img": "img/hoje/3112-reel-wilt.capa.png",
-    "arquivo": "reel-wilt.capa.png",
-    "x": "Adivinha quem é: 3 vezes MVP pelo 76ers. 🤔\n\nA pista: em 1966-67, o time teve 68 vitórias e só 13 derrotas, a melhor campanha da NBA até então, e foi campeão (NBA.com).\n\nAcertou antes do fim do vídeo?",
-    "ig": "Reel lofi, capa_ms 500.",
-    "obs": "NBA.com (68-13 em 1966-67, título; 3 dos 4 MVPs pela Filadélfia).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/reel-wilt.capa.png"
+    "quando": "18h no X, no Instagram (reel azul) e no TikTok (reel amarelo)",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-reel-2001.capa.png",
+    "arquivo": "reel-2001-amarelo.capa.png",
+    "x": "76ers x Bucks já valeu vaga na final da NBA. 🏆\n\nEm 3/6/2001, no jogo 7 da final do Leste, Allen Iverson fez 44 pontos no 108 x 91. Era a primeira final do 76ers desde 1983 (UPI e KYW).\n\nHoje, 22h: quem decide? A) Maxey B) Embiid C) LeBron",
+    "ig": "Reel drumline, capa_ms 500, convite para mandar a um amigo.",
+    "obs": "UPI e KYW: jogo 7 em 3/6/2001, 108 x 91, Iverson 44 (17 de 33), primeira final desde 1983. Mutombo: fontes divergem (22 e 17 ou 23 e 19); fora do post.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/reel-2001-amarelo.mp4"
+   },
+   {
+    "tipo": "Aquecimento",
+    "status": "agendado",
+    "quando": "21h no X",
+    "img": "",
+    "arquivo": "",
+    "x": "Falta 1 hora: Bucks x 76ers, 22h de Brasília. ⏰\n\nO 76ers (22-12) fecha a viagem contra o último do Leste, que perdeu 12 seguidos. LeBron e Embiid voltam; Edgecombe e Caldwell-Pope são dúvida (Inquirer).\n\nPalpite da Nação (opinião): 76ers 124 x 108. Ao vivo aqui.",
+    "ig": "",
+    "obs": "Se o relatório de lesões mudar (Edgecombe, Caldwell-Pope), o radar corrige com edit_post.",
+    "link": ""
    },
    {
     "tipo": "Stories do Instagram",
     "status": "agendado",
-    "quando": "11h e 20h30",
-    "img": "img/hoje/3112-story-2027.png",
-    "arquivo": "story-2027.png",
+    "quando": "13h30 e 21h",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-story-pontos.png",
+    "arquivo": "story-pontos.png",
     "x": "",
-    "ig": "11h: Edgecombe joga sexta?; 20h30: Seu pedido para 2027?",
-    "obs": "Promoção paga: sem item hoje (houve ontem; o pedido é a cada 2 dias).",
-    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/story-2027.png"
+    "ig": "13h30: 2-0 contra o Bucks, vai dar 3 de 3?; 21h: Quem faz mais pontos hoje? Maxey, Brown ou Embiid.",
+    "obs": "",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2027-01-01/story-pontos.png"
+   },
+   {
+    "tipo": "Promoção paga no TikTok (opcional)",
+    "status": "promover",
+    "quando": "hoje, entre 18h e 20h",
+    "img": "https://nacaosixers.github.io/cartazes/img/hoje/0101-promover-wilt.png",
+    "arquivo": "reel-wilt.capa.png",
+    "x": "",
+    "ig": "",
+    "obs": "Os vídeos já estão publicados pelo Buffer. Isto é só o impulso pago, que o TikTok não deixa automatizar: no app, Promover > Mais seguidores > público Nação NBA, no valor da seção Impulsionar. Vídeos: Adivinha quem é, Wilt Chamberlain (31/12, 21h30); carrossel 22-12 na virada do ano (31/12, 18h); carrossel do rumor de Draymond (30/12, 21h02). Por quê: Adivinha quem é é o formato que mais segura gente e não envelhece (ainda sem métricas no Buffer); o carrossel de Draymond teve 3,0 s de tempo médio e 111 visualizações, o melhor das últimas 48 horas. Nenhum vídeo de jogo: o placar do Suns já passou de 24 horas.",
+    "link": "https://raw.githubusercontent.com/nacaosixers/cartazes/main/dias/2026-12-31/reel-wilt.mp4",
+    "linkTexto": "Ver o vídeo"
    }
   ]
  },
- "cola": null,
+ "cola": {
+  "jogo": "Bucks x 76ers",
+  "pontos": [
+   "76ers 22-12, segundo do Leste (Celtics 25-8); 4-6 nos últimos 10; 11-6 fora; último jogo da viagem (3-1 até aqui).",
+   "Bucks 5-30, último do Leste, 12 derrotas seguidas (a última, 128 x 111 no Hawks, ontem); 4-13 em casa.",
+   "Duelos do ano: 76ers 127 x 116 (24/10, triplo-duplo de Embiid sem LeBron) e 132 x 129 (21/11), os dois na Filadélfia.",
+   "Relatório: Edgecombe (pancada na lombar) e Caldwell-Pope (dedo do pé esquerdo) dúvida; Hukporti fora; LeBron e Embiid liberados. Bucks: sem relatório oficial às 8h; site de prévia (IBTimes) cita Turner, Rollins, Kuzma e Jaquez Jr.",
+   "Último jogo: Brown 36 (recorde no ano) e Maxey 34 em Phoenix; clutch 15-2."
+  ],
+  "roteiro": [
+   "Começo: LeBron e Embiid de volta, quem sai do quinteto de Phoenix",
+   "Intervalo: o 76ers resolve cedo contra o pior do Leste?",
+   "Terceiro quarto: minutos de Edgecombe, se jogar",
+   "Fim: 23ª vitória e 4-1 na viagem, ou a zebra que acaba com 12 derrotas do Bucks"
+  ],
+  "fontes": [
+   {
+    "t": "Inquirer (Chris Hine)",
+    "u": "https://www.inquirer.com/sixers/vj-edgecombe-76ers-devin-booker-flagrant-foul-phoenix-suns-20261231.html"
+   },
+   {
+    "t": "ESPN, classificação",
+    "u": "https://www.espn.com/nba/table"
+   },
+   {
+    "t": "IBTimes, prévia",
+    "u": "https://www.ibtimes.com.au/76ers-bucks-preview-odds-injuries-january-1-1882619"
+   },
+   {
+    "t": "Yahoo, Hawks 128 x 111 Bucks",
+    "u": "https://sports.yahoo.com/nba/articles/hawks-end-2026-dominant-128-222842231.html"
+   },
+   {
+    "t": "6abc/AP, 127 x 116",
+    "u": "https://6abc.com/post/embiid-posts-triple-double-lebron-keep-76ers-perfect-127-116-win-bucks/19977046/"
+   }
+  ],
+  "quando": "Hoje, sexta 01/01, 22h de Brasília, em Milwaukee",
+  "onde": "NBA League Pass"
+ },
  "jogos": [
   {
    "d": "SEX 01/01",
@@ -108,6 +170,12 @@ window.CENTRAL = {
    "d": "DOM 10/01",
    "j": "Raptors x 76ers",
    "h": "20h",
+   "o": "NBA League Pass"
+  },
+  {
+   "d": "TER 12/01",
+   "j": "76ers x Wizards",
+   "h": "22h",
    "o": "NBA League Pass"
   }
  ],
