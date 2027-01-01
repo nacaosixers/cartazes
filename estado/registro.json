@@ -963,6 +963,12 @@
       "titulo": "Draymond (B/R, 30/12): Charania e Aldridge repetidos; sem liberação, troca ou assinatura",
       "data": "2027-01-01",
       "status": "descartado (nada novo na manhã de 01/01)"
+    },
+    {
+      "url": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
+      "titulo": "Draymond (01/01, 20h30): Adam Caporn, técnico interino do Wizards, diz que ainda não falou com ele e que ele tem permissão para ficar longe do time (AP/ESPN); The Athletic repete que não há plano de liberação. Sem liberação, troca, assinatura ou conversa do 76ers",
+      "data": "2027-01-01",
+      "status": "descartado (repete o que saiu no X em 31/12; não é gatilho)"
     }
   ],
   "curiosidades": [
@@ -2900,7 +2906,7 @@
     "aovivo": "2026-12-30: Suns x 76ers completo pela conversa: 9 comentários ao vivo no X (23h09 a 1h28, com cartaz no intervalo) e placar 1h37 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação. Dois deslizes nos comentários, sem como editar no X: o de 0h39 disse que Brown tinha 4 faltas e a estatística mostrava 3 no fim do 3º (terminou com 4); o de 1h09 disse 14 pontos seguidos do Suns \"no começo do último quarto\", e a sequência foi do fim do 3º ao começo do 4º. Lição: os números individuais oscilam no ao vivo; citar falta e sequência só com o período conferido.",
     "aovivo_renovacao": "não existe mais desde 01/12: a rodada do dia do ao vivo (trig_01Y656kHSS63x6NYR3cwVPZh, 10h47) acha o jogo e vira a sessão do jogo (aovivo.md). Despertadores antigos na conversa (Grizzlies, Nuggets e renovação) desligados em 01/12.",
     "vigia": "2026-11-29 não rodou",
-    "extra": "2026-12-31 21:31 conferência noturna do Draymond pela conversa: NOTÍCIA só no X (fio de 2): troca oficializada, Draymond é do Wizards; Robbins (The Athletic): Wizards não planeja liberá-lo, pode trocá-lo até 11/02; Charania (ESPN): ele tem permissão para ficar longe do time. Não é o gatilho dos três canais (liberação, nova troca, assinatura ou conversa do 76ers). Não repetir sem fato novo. Conferências noturnas marcadas para 01/01 20h30, 02/01 21h30 e 03/01 21h30; depois disso só renovam se houver sinal forte de liberação ou troca.",
+    "extra": "2027-01-01 20:31 conferência noturna do Draymond pela conversa: nada a postar (só a fala do técnico do Wizards, que repete a permissão para ficar longe do time). Próximas: 02/01 21h30 e 03/01 21h30.",
     "aovivo_despertadores": "2026-12-26 10:08 renovados na conversa (início + 8 min): Clippers x 76ers dom 27/12 23h08 (trig_01GS1tprjVkN8JHDGYbS96Xn); Kings x 76ers qua 30/12 0h08 (trig_01Fsda2o2txKS3AeJWCsktB7); Suns x 76ers qua 30/12 23h08 (trig_01WdNCMSjH5VLNHcXhQpsaCB); Bucks x 76ers sex 01/01 22h08 (trig_01WUtHubP6chWCbv28jrUR7P); 76ers x Hawks seg 04/01 21h08 (trig_01GC133jb6uftwyjNVEUZL4B); 76ers x Thunder qua 06/01 21h38 (trig_012mAT2opoFCUcecibyJMBDH); próxima renovação qui 07/01 10h07 (trig_01JkR2vh1XRTXLRZ98ykSime). Tabela conferida em 25/12 21h46, sem mudança. TikTok do placar de Natal confirmado como enviado."
   },
   "plano": [
