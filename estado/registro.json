@@ -169,6 +169,12 @@
       "data_jogo": "2026-12-30",
       "carrossel": "2026-12-31 12h (X 4 imagens, Instagram 5)",
       "tiktok": "2026-12-31 12h (carrossel)"
+    },
+    {
+      "jogo": "Bucks 101 x 113 76ers",
+      "data_jogo": "2027-01-01",
+      "carrossel": "2027-01-02 12h (X 4 imagens, Instagram 5)",
+      "tiktok": "2027-01-02 12h (carrossel)"
     }
   ],
   "noticias": [
@@ -975,6 +981,24 @@
       "titulo": "Draymond (01/01, 20h30): Adam Caporn, técnico interino do Wizards, diz que ainda não falou com ele e que ele tem permissão para ficar longe do time (AP/ESPN); The Athletic repete que não há plano de liberação. Sem liberação, troca, assinatura ou conversa do 76ers",
       "data": "2027-01-01",
       "status": "descartado (repete o que saiu no X em 31/12; não é gatilho)"
+    },
+    {
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-bucks-analysis-tyrese-maxey-jaylen-brown/777996/",
+      "titulo": "Noah Levick (NBC Sports Philadelphia, 01/01): observações do 113 x 101; Maxey passa 9.000 pontos; 101 de 113 dos quatro astros",
+      "data": "2027-01-02",
+      "status": "usado (Raio-X e número do dia)"
+    },
+    {
+      "url": "https://www.inquirer.com/sixers/sixers-bucks-score-highlights-lebron-james-jaylen-brown-tyrese-maxey-20270101.html",
+      "titulo": "Chris Hine (Inquirer, 01/01): 23 pontos de segunda chance do Bucks, Edgecombe e Caldwell-Pope dia a dia",
+      "data": "2027-01-02",
+      "status": "usado (Raio-X)"
+    },
+    {
+      "url": "https://sports.yahoo.com/nba/articles/rich-paul-pumps-breaks-draymond-181316079.html",
+      "titulo": "Draymond (01/01): Rich Paul diz que ninguém sabe e que a liberação é especulação (ClutchPoints/TMZ)",
+      "data": "2027-01-02",
+      "status": "descartado (sem liberação, troca ou assinatura)"
     }
   ],
   "curiosidades": [
@@ -1133,6 +1157,10 @@
     {
       "tema": "História do confronto: jogo 7 da final do Leste de 2001, 76ers 108 x 91 Bucks",
       "data": "2027-01-01"
+    },
+    {
+      "tema": "Adivinha quem é: Tyrese Maxey",
+      "data": "2027-01-02"
     }
   ],
   "reels": [
@@ -1267,6 +1295,14 @@
     {
       "tema": "76ers x Bucks já valeu final do Leste (jogo 7 de 2001, Iverson 44)",
       "data": "2027-01-01"
+    },
+    {
+      "tema": "4-1 na viagem de 5 jogos",
+      "data": "2027-01-02"
+    },
+    {
+      "tema": "Adivinha quem é: Tyrese Maxey (9.000 pontos)",
+      "data": "2027-01-02"
     }
   ],
   "prejogos": [
@@ -1731,6 +1767,21 @@
       "formato": "Reel",
       "tema": "76ers x Bucks já valeu final (2001, Iverson 44)",
       "data": "2027-01-01"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "Raio-X Bucks 101 x 113 76ers (3 números)",
+      "data": "2027-01-02"
+    },
+    {
+      "formato": "Carrossel",
+      "tema": "4-1 na viagem",
+      "data": "2027-01-02"
+    },
+    {
+      "formato": "Adivinha quem é",
+      "tema": "Tyrese Maxey (9.000 pontos)",
+      "data": "2027-01-02"
     }
   ],
   "agendas": [
@@ -1931,6 +1982,16 @@
       "estilo": "drumline",
       "video": "reel-2001-amarelo.mp4 e reel-2001-azul.mp4",
       "data": "2027-01-01"
+    },
+    {
+      "estilo": "house",
+      "video": "reel-viagem.mp4",
+      "data": "2027-01-02"
+    },
+    {
+      "estilo": "pop",
+      "video": "reel-maxey.mp4",
+      "data": "2027-01-02"
     }
   ],
   "fatos": [
@@ -2903,10 +2964,30 @@
       "fato": "Stories: 2-0 contra o Bucks, vai dar 3 de 3?; Quem faz mais pontos hoje?",
       "canal": "instagram story",
       "data": "2027-01-01"
+    },
+    {
+      "fato": "Raio-X Bucks 101 x 113: Bucks 1 de 14 de três no último quarto, 9 a 0 final a partir de 104 x 101, 101 de 113 dos quatro astros; 14 rebotes de ataque e 23 de segunda chance do Bucks",
+      "canal": "x, instagram, tiktok",
+      "data": "2027-01-02"
+    },
+    {
+      "fato": "Maxey passa de 9.000 pontos na carreira (NBC Sports Philadelphia; StatMuse 422 jogos, 21,4)",
+      "canal": "x, instagram, tiktok",
+      "data": "2027-01-02"
+    },
+    {
+      "fato": "76ers 4-1 na viagem de 5 jogos (Lakers, Clippers, Kings, Suns, Bucks), AP",
+      "canal": "x, instagram, tiktok",
+      "data": "2027-01-02"
+    },
+    {
+      "fato": "Stories: LeBron 42 anos, joga mais quantas temporadas?; quem volta primeiro, Edgecombe ou Caldwell-Pope?",
+      "canal": "instagram story",
+      "data": "2027-01-02"
     }
   ],
   "rodadas": {
-    "manha": "2027-01-02 07:53 em andamento",
+    "manha": "2027-01-02 08:15 feito: dia seguinte a jogo, sem jogo hoje. X 12h Raio-X, 16h Maxey 9.000, 19h30 reel 4-1 na viagem; Instagram story 11h (LeBron), 12h Raio-X (5), 16h Maxey (carrossel), 19h30 reel, story 20h30 (Hawks); TikTok 12h Raio-X, 18h carrossel 4-1, 21h30 Adivinha quem é (Maxey). Sem item de promoção (houve ontem). Draymond: nada novo. Canais conectados. Central atualizada. Fim 08:15.",
     "radar": "2027-01-01 17:51 feito: nada novo. Relatório de lesões igual ao da manhã (Edgecombe e Caldwell-Pope dúvida; Bolavip 01/01 e Sixers Wire 31/12); aquecimento e cola sem correção. Draymond: nada novo (segue no Wizards, sem liberação, troca ou assinatura). Canais conectados. Fim 17:58.",
     "posjogo": "2027-01-02 00:27 feito pelo Claude na conversa (Bucks 101 x 113 76ers)",
     "aovivo": "2027-01-01: Bucks x 76ers completo pela conversa: 8 comentários ao vivo no X (22h09 a 0h04, com cartaz no intervalo; sem post de clutch porque a diferença era de 8 a 1 minuto do fim) e placar 0h27 no X, Instagram (carrossel e story) e TikTok; sem pedido de aprovação. Divergência: o post das 23h48 deu Bucks 82 x 83 a 7 segundos do fim do 3º quarto e a estatística fechou o quarto em 80 x 83 (a fonte corrigiu 2 pontos do Bucks depois); não dá para editar no X.",
@@ -2917,75 +2998,61 @@
   },
   "plano": [
     {
-      "canal": "x",
-      "hora": "12:00",
-      "formato": "prejogo amarelo",
-      "gancho": "Hoje tem 76ers: Bucks x 76ers, às 22h de Brasília",
-      "fato": "Bucks 5-30 e 12 derrotas seguidas; 76ers venceu os 2 duelos; LeBron e Embiid voltam; Edgecombe dúvida"
-    },
-    {
-      "canal": "instagram, tiktok",
-      "hora": "12:00",
-      "formato": "carrossel de 4, capa azul (comparativo, prejogo, manchete, palpite)",
-      "gancho": "Hoje tem 76ers / Onde assistir 76ers hoje",
-      "fato": "o mesmo, com 127 x 116 e 132 x 129"
-    },
-    {
       "canal": "instagram story",
-      "hora": "13:30",
-      "formato": "numero azul",
-      "gancho": "2-0 contra o Bucks: vai dar 3 de 3?",
-      "fato": "127 x 116 e 132 x 129"
+      "hora": "11:00",
+      "formato": "cartaz azul",
+      "gancho": "LeBron, 42 anos: 2 triplos-duplos seguidos",
+      "fato": "joga mais quantas temporadas?"
     },
     {
-      "canal": "x",
-      "hora": "15:30",
-      "formato": "manchete branca Notícia",
-      "gancho": "A NBA deu razão a Nick Nurse",
-      "fato": "falta de Booker em Edgecombe virou flagrante 2 (Inquirer e Chris Haynes)"
+      "canal": "x, instagram, tiktok",
+      "hora": "12:00",
+      "formato": "Raio-X (capa amarela, 1 de 14, 9 a 0, 101, O que fica)",
+      "gancho": "Raio-X: Bucks acertou 1 de 14 de três no último quarto",
+      "fato": "1 de 14 (AP), 9 a 0 a partir de 104 x 101 (AP), 101 de 113 dos quatro astros (Inquirer, NBC)"
     },
     {
       "canal": "x, instagram",
       "hora": "16:00",
-      "formato": "cartaz amarelo From Brazil",
-      "gancho": "From Brazil: 41 years and 364 days",
-      "fato": "LeBron, triplo-duplo mais velho da história (AP), marcando @sixers"
+      "formato": "numero azul + pergunta amarela (IG carrossel)",
+      "gancho": "9.000: Maxey passou a marca de pontos",
+      "fato": "NBC Sports Philadelphia e StatMuse (422 jogos, 21,4); recorde de bolas de três (CBS e AP)"
     },
     {
-      "canal": "x",
-      "hora": "16:30",
-      "formato": "comparativo azul",
-      "gancho": "Bucks x 76ers em números: 22 vitórias contra 5",
-      "fato": "Bucks 0-10 nos últimos 10, 12 seguidas; 76ers 4-6"
-    },
-    {
-      "canal": "x, tiktok (amarelo); instagram (azul)",
+      "canal": "tiktok",
       "hora": "18:00",
-      "formato": "reel drumline",
-      "gancho": "76ers x Bucks já valeu final do Leste",
-      "fato": "jogo 7 de 2001, 108 x 91, Iverson 44 (UPI e KYW)"
+      "formato": "carrossel capa azul",
+      "gancho": "76ers 4-1 na viagem",
+      "fato": "4-1 (AP), 43 de vantagem no Kings"
     },
     {
-      "canal": "x",
-      "hora": "21:00",
-      "formato": "aquecimento (texto)",
-      "gancho": "Falta 1 hora: Bucks x 76ers",
-      "fato": "palpite 76ers 124 x 108; Edgecombe e Caldwell-Pope dúvida"
+      "canal": "x, instagram",
+      "hora": "19:30",
+      "formato": "reel house, gancho amarelo",
+      "gancho": "O 76ers voltou da estrada assim",
+      "fato": "4-1 na viagem de 5 jogos (AP)"
     },
     {
       "canal": "instagram story",
-      "hora": "21:00",
+      "hora": "20:30",
       "formato": "cartaz amarelo",
-      "gancho": "Quem faz mais pontos hoje?",
-      "fato": "Maxey, Brown ou Embiid"
+      "gancho": "Segunda tem Hawks: quem volta primeiro?",
+      "fato": "Edgecombe e Caldwell-Pope dia a dia"
+    },
+    {
+      "canal": "tiktok",
+      "hora": "21:30",
+      "formato": "Adivinha quem é (reel pop)",
+      "gancho": "Só fã raiz acerta este",
+      "fato": "Maxey 9.000 pontos; recordista de bolas de três"
     }
   ],
   "fios": [
     {
       "fio": "Campanha no clutch (diferença de até 5 pontos nos 5 minutos finais)",
-      "valor": "15-2",
-      "ate": "jogo de 30/12 (Suns)",
-      "fonte": "NBC Sports Philadelphia (Noah Levick), 30/12",
+      "valor": "16-2",
+      "ate": "jogo de 01/01 (Bucks)",
+      "fonte": "NBC Sports Philadelphia (Karli Cauley), 01/01",
       "ultimo_post": "15-2 em 31/12 (apoio no Raio-X)",
       "proximo_marco": "20 vitórias ou melhor campanha da liga com fonte"
     },
@@ -3031,9 +3098,9 @@
     },
     {
       "fio": "Triplos-duplos de LeBron James",
-      "valor": "127 na carreira (Inquirer), 2 pelo 76ers; o mais velho da história com triplo-duplo (41 anos e 364 dias), recorde que já era dele (AP)",
-      "ate": "jogo de 29/12 (Kings)",
-      "fonte": "AP e Inquirer, 30/12",
+      "valor": "128 na carreira (127 até 29/12 + Bucks 01/01), 3 pelo 76ers, dois seguidos; o mais velho da história (42 anos)",
+      "ate": "jogo de 01/01 (Bucks)",
+      "fonte": "AP e NBC Sports Philadelphia, 01/01",
       "ultimo_post": "30/12 (reel de aniversário em todos os canais)",
       "proximo_marco": "subir no ranking histórico"
     },
